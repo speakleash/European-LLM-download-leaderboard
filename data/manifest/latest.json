@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-16T13:18:30Z",
+  "generated_at": "2026-11-23T15:37:24Z",
   "config_version": 2,
   "config_path": "european-llm-hf-download-leaderboard.json",
   "config_content_hash": "sha256:f72d690eb8550e885356299af9035f4be55544c6fbced58f6451b7d68aa74cbf",
@@ -33,7 +33,7 @@
     "swiss-ai",
     "utter-project"
   ],
-  "manifest_content_hash": "sha256:0f31684483694cd1d2ad05aa566fc672ec0e0ddcd7c1fa94fe4af5b6fcd96ff4",
+  "manifest_content_hash": "sha256:31a3cba607a8aec379de4099a82483c225794655f60a824d826148f47fd08831",
   "rows": {
     "bielik-11b-v3.1": {
       "display_name": "Bielik-11B v3.1",
@@ -68,7 +68,8 @@
         "speakleash/Bielik-11B-v3.0-Instruct-NVFP4",
         "speakleash/Bielik-11B-v3.0-Instruct-NVFP4A16",
         "speakleash/Bielik-11B-v3.0-Instruct-awq",
-        "speakleash/Bielik-PL-11B-v3.0-Instruct"
+        "speakleash/Bielik-PL-11B-v3.0-Instruct",
+        "speakleash/Bielik-PL-11B-v3.0-Instruct-GGUF"
       ]
     },
     "bielik-minitron-7b-v3.0": {
@@ -86,7 +87,8 @@
         "speakleash/Bielik-Minitron-7B-v3.0-Instruct-MLX-8bit",
         "speakleash/Bielik-Minitron-7B-v3.0-Instruct-NVFP4",
         "speakleash/Bielik-Minitron-7B-v3.0-Instruct-NVFP4A16",
-        "speakleash/Bielik-PL-Minitron-7B-v3.0-Instruct"
+        "speakleash/Bielik-PL-Minitron-7B-v3.0-Instruct",
+        "speakleash/Bielik-PL-Minitron-7B-v3.0-Instruct-GGUF"
       ]
     },
     "bielik-11b-v2.6": {
@@ -982,7 +984,9 @@
       "official_org": "Aleph-Alpha",
       "repos": [
         "Aleph-Alpha/Kolibri-1",
-        "Aleph-Alpha/Kolibri-1-BF16"
+        "Aleph-Alpha/Kolibri-1-BF16",
+        "Aleph-Alpha/Kolibri-1.1",
+        "Aleph-Alpha/Kolibri-1.1-GGUF"
       ]
     },
     "pharia-7b-control": {
@@ -2574,8 +2578,7 @@
       "LumiOpen/llama-hpltv2-edu-classifier-xlm-roberta-large-vie-Latn",
       "LumiOpen/llama-hpltv2-edu-classifier-xlm-roberta-large-zho-Hans",
       "LumiOpen/llama-hpltv2-edu-classifier-xlm-roberta-large-zho-Hant",
-      "LumiOpen/llama-hpltv2-edu-classifier-xlm-roberta-large-zsm-Latn",
-      "LumiOpen/mdlm-en-1.7b-sft"
+      "LumiOpen/llama-hpltv2-edu-classifier-xlm-roberta-large-zsm-Latn"
     ],
     "NorwAI": [
       "NorwAI/NorwAI-Mixtral-8x7B-one-third-epoch"
@@ -2698,6 +2701,7 @@
       "ilsp/CoRM-182M-top1",
       "ilsp/CoRM-182M-top2",
       "ilsp/CoRM-469M-top1",
+      "ilsp/Cypriot_Greek_whisper",
       "ilsp/UD_Greek-Cretan",
       "ilsp/UD_Greek-GUD",
       "ilsp/UD_Greek-Lesbian",
@@ -2915,6 +2919,7 @@
       "openeurollm/datamix-0.7b-SYNTHETIC-1-100bt",
       "openeurollm/datamix-0.7b-Superior-Reasoning-SFT-100bt",
       "openeurollm/datamix-0.7b-Toucan-1.5M-100bt",
+      "openeurollm/datamix-0.7b-UltraData-Stack-v3-L2-100bt",
       "openeurollm/datamix-0.7b-dolma3_dolmino_math-100bt",
       "openeurollm/datamix-0.7b-eai-taxonomy-code-w-dclm-100bt",
       "openeurollm/datamix-0.7b-en_baseline-100bt",
@@ -3040,7 +3045,15 @@
     ],
     "swiss-ai": [
       "swiss-ai/apertus-pretrain-toxicity",
-      "swiss-ai/wavtokenizer-large-unify-40token"
+      "swiss-ai/tiny-processor-apertus1p5",
+      "swiss-ai/wavtokenizer-large-speech-75token-v2",
+      "swiss-ai/wavtokenizer-large-unify-40token",
+      "swiss-ai/wavtokenizer-medium-music-audio-75token",
+      "swiss-ai/wavtokenizer-medium-music-audio-75token-v2",
+      "swiss-ai/wavtokenizer-medium-speech-75token",
+      "swiss-ai/wavtokenizer-medium-speech-75token-v2",
+      "swiss-ai/wavtokenizer-small-speech-40token",
+      "swiss-ai/wavtokenizer-small-speech-75token"
     ],
     "utter-project": [
       "utter-project/EuroFilter-v1",
@@ -3106,6 +3119,8 @@
     "AI-Sweden-Models/tyr",
     "Aleph-Alpha/Kolibri-1",
     "Aleph-Alpha/Kolibri-1-BF16",
+    "Aleph-Alpha/Kolibri-1.1",
+    "Aleph-Alpha/Kolibri-1.1-GGUF",
     "Aleph-Alpha/Pharia-1-LLM-7B-control",
     "Aleph-Alpha/Pharia-1-LLM-7B-control-aligned",
     "Aleph-Alpha/Pharia-1-LLM-7B-control-aligned-hf",
@@ -3549,7 +3564,9 @@
     "speakleash/Bielik-Minitron-7B-v3.0-Instruct-NVFP4",
     "speakleash/Bielik-Minitron-7B-v3.0-Instruct-NVFP4A16",
     "speakleash/Bielik-PL-11B-v3.0-Instruct",
+    "speakleash/Bielik-PL-11B-v3.0-Instruct-GGUF",
     "speakleash/Bielik-PL-Minitron-7B-v3.0-Instruct",
+    "speakleash/Bielik-PL-Minitron-7B-v3.0-Instruct-GGUF",
     "swiss-ai/Apertus-70B-2509",
     "swiss-ai/Apertus-70B-Instruct-2509",
     "swiss-ai/Apertus-8B-2509",
