@@ -1,192 +1,192 @@
 rank,row_id,display_name,version,country,developer,official_org,total_downloads_30d,total_downloads_all_time,momentum_score,momentum_rank,parameters,parameters_source_repo,repo_count,complete,delta_downloads_30d
-1,mistral-7b-v0.3,Mistral 7B v0.3,0.3,FR,Mistral AI,mistralai,2080911,61361266,0.033857,27,7248023552,mistralai/Mistral-7B-Instruct-v0.3,2,True,12247
-2,mistral-7b-v0.2,Mistral 7B v0.2,0.2,FR,Mistral AI,mistralai,934451,67264817,0.013871,60,7241732096,mistralai/Mistral-7B-Instruct-v0.2,1,True,-33638
-3,ministral-3-14b-2512,Ministral 3 14B (2512),2512,FR,Mistral AI,mistralai,672794,4802597,0.137232,5,13945031680,mistralai/Ministral-3-14B-Base-2512,6,True,1317
-4,mistral-7b-v0.1,Mistral 7B v0.1,0.1,FR,Mistral AI,mistralai,530276,46710519,0.011328,69,7241732096,mistralai/Mistral-7B-Instruct-v0.1,2,True,8872
-5,mixtral-8x7b-v0.1,Mixtral 8x7B v0.1,0.1,FR,Mistral AI,mistralai,333355,32960670,0.010083,71,46702792704,mistralai/Mixtral-8x7B-Instruct-v0.1,2,True,-1333
-6,voxtral-3b-2507,Voxtral Mini 3B (2507),2507,FR,Mistral AI,mistralai,327182,6846341,0.047101,13,4676271104,mistralai/Voxtral-Mini-3B-2507,1,True,25616
-7,ministral-3-8b-2512,Ministral 3 8B (2512),2512,FR,Mistral AI,mistralai,271594,2657861,0.09848,7,8918026240,mistralai/Ministral-3-8B-Base-2512,6,True,-1319
-8,gams3-12b,GaMS3 12B,,SI,"CJVT UL (Center za jezikovne vire in tehnologije, University of Ljubljana)",cjvt,223341,392616,0.453377,1,12772912896,cjvt/GaMS3-12B-Instruct-Lex,4,True,-825
-9,ministral-3-3b-2512,Ministral 3 3B (2512),2512,FR,Mistral AI,mistralai,217070,6004370,0.03556,22,3849090048,mistralai/Ministral-3-3B-Base-2512,7,True,5309
-10,mistral-small-3.1-2503,"Mistral Small 3.1 (24B, 2503)",3.1,FR,Mistral AI,mistralai,165462,5101695,0.031809,28,24011361280,mistralai/Mistral-Small-3.1-24B-Base-2503,2,True,4033
-11,bielik-11b-v3.0,Bielik-11B v3.0,3.0,PL,SpeakLeash / ACK Cyfronet AGH,speakleash,135593,4308534,0.030757,31,11339190972,speakleash/Bielik-11B-v3.0-Instruct-awq,11,True,-565
-12,mistral-small-3.2-2506,"Mistral Small 3.2 (24B, 2506)",3.2,FR,Mistral AI,mistralai,110453,5691919,0.01907,45,24011361280,mistralai/Mistral-Small-3.2-24B-Instruct-2506,1,True,499
-13,apertus-8b-2509,Apertus 8B (2509),2509,CH,swiss-ai,swiss-ai,103785,4706811,0.021591,41,8053338176,swiss-ai/Apertus-8B-2509,2,True,35
-14,mistral-nemo-2407,Mistral NeMo (2407),2407,FR,Mistral AI,mistralai,101594,16714184,0.006042,93,12247782400,mistralai/Mistral-Nemo-Base-2407,3,True,-2075
-15,mistral-small-24b-2501,Mistral Small 24B (2501),2501,FR,Mistral AI,mistralai,95793,7759624,0.012188,66,23572403200,mistralai/Mistral-Small-24B-Base-2501,2,True,122
-16,ministral-8b-2410,Ministral 8B Instruct (2410),2410,FR,Mistral AI,mistralai,63377,8625210,0.007264,86,8019808256,mistralai/Ministral-8B-Instruct-2410,1,True,-189
-17,kolibri-1,Kolibri-1,,DE,Aleph Alpha,Aleph-Alpha,48366,74927,0.276492,2,78103074560,Aleph-Alpha/Kolibri-1,4,True,4743
-18,mixtral-8x22b-v0.1,Mixtral 8x22B v0.1,0.1,FR,Mistral AI,mistralai,41419,11312748,0.003629,120,140630071296,mistralai/Mixtral-8x22B-Instruct-v0.1,2,True,-437
-19,mistral-small-4-2603,"Mistral Small 4 (119B, 2603)",2603,FR,Mistral AI,mistralai,35441,760047,0.041208,18,119401317376,mistralai/Mistral-Small-4-119B-2603,3,True,-211
-20,salamandra-7b-instruct,Salamandra 7B Instruct,,ES,BSC-LT,BSC-LT,33388,745068,0.039509,19,7769280512,BSC-LT/salamandra-7b-instruct-fp8,5,True,-558
-21,mistral-large-4,Mistral Large 4 (1T-A52B),4,FR,Mistral AI,mistralai,25089,25235,0.200335,3,,,2,True,982
-22,bielik-4.5b-v3.0,Bielik-4.5B v3.0,3.0,PL,SpeakLeash,speakleash,20715,276936,0.054956,9,4758980608,speakleash/Bielik-4.5B-v3.0-Instruct-FP8-Dynamic,8,True,10838
-23,soofi-s-isar-preview,Soofi S Isar Preview,preview,DE,Soofi Project,Soofi-Project,20683,32834,0.155706,4,31591508800,Soofi-Project/Soofi-S-Isar-Preview-FP8,6,True,3591
-24,magistral-small-2509,Magistral Small (2509),2509,FR,Mistral AI,mistralai,19783,379714,0.041239,17,24011361280,mistralai/Magistral-Small-2509,2,True,821
-25,magistral-small-2506,Magistral Small (2506),2506,FR,Mistral AI,mistralai,18481,809370,0.020323,42,23572403200,mistralai/Magistral-Small-2506,2,True,-1844
-26,bielik-11b-v2.3,Bielik-11B v2.3,2.3,PL,SpeakLeash / ACK Cyfronet AGH,speakleash,17195,807855,0.01894,46,11253994172,speakleash/Bielik-11B-v2.3-Instruct-W4A16,10,True,-336
-27,eurollm-1.7b-base,EuroLLM-1.7B (base),,EU,utter-project,utter-project,16164,254897,0.045546,14,,,1,True,881
-28,mistral-large-instruct-2411,Mistral Large Instruct (2411),2411,FR,Mistral AI,mistralai,14682,4950436,0.002907,125,122610069504,mistralai/Mistral-Large-Instruct-2411,1,True,125
-29,mistral-medium-3.5-128b,Mistral Medium 3.5 (128B),3.5,FR,Mistral AI,mistralai,14612,1128030,0.011899,67,127704210176,mistralai/Mistral-Medium-3.5-128B,2,True,-54
-30,bielik-11b-v3.1,Bielik-11B v3.1,3.1,PL,SpeakLeash / ACK Cyfronet AGH,speakleash,13587,13587,0.119618,6,11168796672,speakleash/Bielik-11B-v3.1-Instruct,8,True,534
-31,eurollm-1.7b-instruct,EuroLLM-1.7B-Instruct,,EU,utter-project,utter-project,13429,951112,0.012776,65,1656850432,utter-project/EuroLLM-1.7B-Instruct,1,True,-1911
-32,apertus-v1.5-8b,Apertus v1.5 8B,1.5,CH,swiss-ai,swiss-ai,13143,753307,0.015402,56,8903547555,swiss-ai/Apertus-v1.5-8B,5,True,-262
-33,eurollm-9b-instruct,EuroLLM-9B-Instruct,,EU,utter-project,utter-project,11349,502849,0.018826,47,9152319488,utter-project/EuroLLM-9B-Instruct,1,True,-93
-34,bielik-7b-v0.1,Bielik-7B v0.1,0.1,PL,SpeakLeash,speakleash,10648,529133,0.016925,52,7243108352,speakleash/Bielik-7B-Instruct-v0.1-GPTQ,8,True,6
-35,mistral-small-instruct-2409,Mistral Small Instruct (2409),2409,FR,Mistral AI,mistralai,9482,5394971,0.001726,131,22247282688,mistralai/Mistral-Small-Instruct-2409,1,True,20
-36,mistral-large-3-2512,"Mistral Large 3 (675B, 2512)",2512,FR,Mistral AI,mistralai,9393,92460,0.048805,11,,,5,True,371
-37,pixtral-12b-2409,Pixtral 12B (2409),2409,FR,Mistral AI,mistralai,8499,146472,0.034483,25,,,2,True,60
-38,apertus-v1.1-4b,Apertus v1.1 4B,1.1,CH,swiss-ai,swiss-ai,7389,25935,0.058673,8,3825361968,swiss-ai/Apertus-v1.1-4B,5,True,-72
-39,eurollm-9b-instruct-2512,EuroLLM-9B-Instruct (2512),2512,EU,utter-project,utter-project,7314,164649,0.027637,32,9152319488,utter-project/EuroLLM-9B-Instruct-2512,1,True,-60
-40,llama-poro-2-8b,Llama-Poro 2 8B,2,FI,LumiOpen,LumiOpen,6934,59079,0.043588,15,8031309824,LumiOpen/Llama-Poro-2-8B-Long-Math-Reasoning-RL-Preview,7,True,-5
-41,voxtral-24b-2507,Voxtral Small 24B (2507),2507,FR,Mistral AI,mistralai,6847,1001030,0.006219,90,24261800960,mistralai/Voxtral-Small-24B-2507,1,True,-471
-42,eurollm-22b-instruct-2512,EuroLLM-22B-Instruct (2512),2512,EU,utter-project,utter-project,6785,607773,0.009586,73,22637328384,utter-project/EuroLLM-22B-Instruct-2512,1,True,-126
-43,eurollm-22b-2512,EuroLLM-22B (2512 base),2512,EU,utter-project,utter-project,6317,32135,0.047807,12,22637328384,utter-project/EuroLLM-22B-2512,1,True,236
-44,apertus-v1.1-1.5b,Apertus v1.1 1.5B,1.1,CH,swiss-ai,swiss-ai,6265,19174,0.05257,10,1510019104,swiss-ai/Apertus-v1.1-1.5B,6,True,-407
-45,llama-krikri-8b,Llama-Krikri 8B,,GR,ILSP,ilsp,6055,121682,0.027314,34,8420895380,ilsp/Llama-Krikri-8B-Instruct-bnb-4bit,7,True,-149
-46,bielik-1.5b-v3.0,Bielik-1.5B v3.0,3.0,PL,SpeakLeash,speakleash,6048,67323,0.036146,20,1597244928,speakleash/Bielik-1.5B-v3.0-Instruct-FP8-Dynamic,9,True,102
-47,salamandra-2b,Salamandra 2B,,ES,BSC-LT,BSC-LT,5998,155149,0.023508,38,2253997056,BSC-LT/salamandra-2b-base-fp8,7,True,-62
-48,minerva-3b-v1.0,Minerva 3B v1.0,1.0,IT,SapienzaNLP,sapienzanlp,5775,140267,0.024036,37,2894236160,sapienzanlp/Minerva-3B-base-v1.0,1,True,8
-49,apertus-70b-2509,Apertus 70B (2509),2509,CH,swiss-ai,swiss-ai,5706,554187,0.008722,77,70599864480,swiss-ai/Apertus-70B-2509,2,True,-124
-50,minerva-350m-v1.0,Minerva 350M v1.0,1.0,IT,SapienzaNLP,sapienzanlp,5649,161270,0.021621,40,351573120,sapienzanlp/Minerva-350M-base-v1.0,1,True,2
-51,apertus-v1.1-0.5b,Apertus v1.1 0.5B,1.1,CH,swiss-ai,swiss-ai,5243,25760,0.041691,16,572567080,swiss-ai/Apertus-v1.1-0.5B-Instruct,5,True,-306
-52,monad,Monad,,FR,PleIAs,PleIAs,4942,40597,0.03515,23,56656128,PleIAs/Monad,1,True,-64
-53,apertus-v1.5-70b,Apertus v1.5 70B,1.5,CH,swiss-ai,swiss-ai,4702,37705,0.034145,26,72005819139,swiss-ai/Apertus-v1.5-70B,4,True,-697
-54,baguettotron,Baguettotron,,FR,PleIAs,PleIAs,4658,47082,0.031669,29,13290474240,PleIAs/Baguettotron-MoE,3,True,-108
-55,maestrale-chat-v0.4,Maestrale Chat v0.4,0.4,IT,mii-llm,mii-llm,4423,156843,0.017221,50,7241748480,mii-llm/maestrale-chat-v0.4-alpha-sft,4,True,7
-56,minerva-7b-v1.0,Minerva 7B v1.0,1.0,IT,SapienzaNLP,sapienzanlp,4293,142596,0.017696,49,7399542784,sapienzanlp/Minerva-7B-instruct-v1.0,3,True,-66
-57,modello-italia-9b,Modello Italia 9B,,IT,SapienzaNLP,sapienzanlp,4056,126370,0.017918,48,8537420800,sapienzanlp/modello-italia-9b,2,True,-37
-58,alia-40b-instruct-2606,ALIA 40B Instruct (2606),2606,ES,BSC-LT,BSC-LT,4054,13019,0.03587,21,40433885248,BSC-LT/ALIA-40b-instruct-2606-GGUF,2,True,10
-59,occiglot-7b-bilingual,Occiglot 7B (bilingual),,EU,occiglot,occiglot,4021,380043,0.008376,80,7241748480,occiglot/occiglot-7b-de-en-instruct,8,True,-82
-60,bielik-minitron-7b-v3.0,Bielik-Minitron 7B v3.0,3.0,PL,SpeakLeash / ACK Cyfronet AGH,speakleash,4008,133020,0.0172,51,7479201792,speakleash/Bielik-Minitron-7B-v3.0-Instruct-FP8-Dynamic,10,True,-2
-61,salamandra-7b-base,Salamandra 7B (base),,ES,BSC-LT,BSC-LT,3821,56049,0.024486,36,7769280512,BSC-LT/salamandra-7b-base-fp8,3,True,-2
-62,euromoe-2.6b-2512,EuroMoE 2.6B-A0.6B (2512),2512,EU,utter-project,utter-project,3708,42757,0.025974,35,2611528704,utter-project/EuroMoE-2.6B-A0.6B-2512,3,True,-3
-63,domyn-edge,Domyn Edge,,IT,Domyn,domyn,3614,4362,0.034629,24,3928787968,domyn/Domyn-Edge-Base,2,True,92
-64,eurollm-9b-2512,EuroLLM-9B (2512),2512,EU,utter-project,utter-project,3548,14011,0.03112,30,9152319488,utter-project/EuroLLM-9B-2512,1,True,25
-65,openeurollm-prelude,OpenEuroLLM Prelude-base 9B,,EU,openeurollm,openeurollm,3489,79619,0.019424,44,9094607872,openeurollm/prelude-base,1,True,-3
-66,mistral-large-instruct-2407,Mistral Large Instruct (2407),2407,FR,Mistral AI,mistralai,3437,5048906,0.000668,169,122610069504,mistralai/Mistral-Large-Instruct-2407,1,True,-27
-67,bggpt-gemma3-27b,BgGPT Gemma 3 27B,,BG,INSAIT,INSAIT-Institute,3390,23441,0.027463,33,27432406640,INSAIT-Institute/BgGPT-Gemma-3-27B-IT,3,True,-51
-68,minerva-chat-v0.1,Minerva Chat v0.1,0.1,IT,mii-llm,mii-llm,3175,97785,0.016053,55,2894246400,mii-llm/minerva-chat-v0.1-alpha-sft,1,True,-85
-69,bielik-11b-v2.2,Bielik-11B v2.2,2.2,PL,SpeakLeash / ACK Cyfronet AGH,speakleash,2964,171450,0.010919,70,11170947072,speakleash/Bielik-11B-v2.2-Instruct-Quanto-8bit,16,True,34
-70,mamaylm-gemma3-12b-v2,MamayLM Gemma 3 12B v2.0,2.0,UA,INSAIT,INSAIT-Institute,2860,22217,0.023401,39,12187325040,INSAIT-Institute/MamayLM-Gemma-3-12B-IT-v2.0,2,True,297
-71,ai-sweden-llama3-8b,AI Sweden Llama 3 8B,3,SE,AI Sweden,AI-Sweden-Models,2831,96607,0.014399,59,8030261248,AI-Sweden-Models/Llama-3-8B,10,True,-46
-72,velvet-14b,Velvet 14B,,IT,Almawave,AlmawaveLabs,2826,71417,0.016486,53,14080271360,AlmawaveLabs/Velvet-14B,1,True,10
-73,eurollm-9b-base,EuroLLM-9B (base),,EU,utter-project,utter-project,2793,87327,0.01491,57,9152319488,utter-project/EuroLLM-9B,1,True,4
-74,velvet-2b,Velvet 2B,,IT,Almawave,AlmawaveLabs,2760,90279,0.014505,58,2223097856,AlmawaveLabs/Velvet-2B,1,True,6
-75,tildeopen-30b,TildeOpen 30B,,LV,Tilde,TildeAI,2649,104002,0.012985,63,30677882880,TildeAI/TildeOpen-30b,1,True,-12
-76,mamaylm-gemma3-4b-v1,MamayLM Gemma 3 4B v1.0,1.0,UA,INSAIT,INSAIT-Institute,2447,24230,0.019697,43,4300079472,INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,2,True,194
-77,pleias-350m-preview,Pleias 350M Preview,preview,FR,PleIAs,PleIAs,2316,421146,0.004444,111,353424384,PleIAs/Pleias-350m-Preview,1,True,-3
-78,pleias-3b-preview,Pleias 3B Preview,preview,FR,PleIAs,PleIAs,2169,402530,0.004316,112,3211926528,PleIAs/Pleias-3b-Preview,1,True,5
-79,pleias-1.2b-preview,Pleias 1.2B Preview,preview,FR,PleIAs,PleIAs,2153,417669,0.004159,114,1195468800,PleIAs/Pleias-1.2b-Preview,1,True,6
-80,gams-9b,GaMS 9B,,SI,"CJVT UL (Center za jezikovne vire in tehnologije, University of Ljubljana)",cjvt,2096,53006,0.013699,62,9241705984,cjvt/GaMS-9B,4,True,-9
-81,teuken-7b-v0.4-research,Teuken 7B v0.4 (research),0.4,DE,openGPT-X,openGPT-X,2091,81927,0.011494,68,7452725248,openGPT-X/Teuken-7B-instruct-research-v0.4,1,True,-2
-82,alia-40b-base,ALIA 40B (base),,ES,BSC-LT,BSC-LT,2077,455267,0.003741,118,40433885184,BSC-LT/ALIA-40b,1,True,45
-83,trurl-2-13b,TRURL 2 13B,2,PL,Voicelab,Voicelab,2044,359552,0.004448,110,,,3,True,6
-84,qra-1b,Qra 1B,,PL,OPI-PG,OPI-PG,1994,161105,0.007637,84,1100048384,OPI-PG/Qra-1b,1,True,4
-85,teuken-7b-v0.4-commercial,Teuken 7B v0.4 (commercial),0.4,DE,openGPT-X,openGPT-X,1992,109446,0.009511,75,7452725248,openGPT-X/Teuken-7B-instruct-commercial-v0.4,1,True,-4
-86,qra-7b,Qra 7B,,PL,OPI-PG,OPI-PG,1902,187820,0.006608,87,6738415616,OPI-PG/Qra-7b,1,True,-1
-87,trurl-2-7b,TRURL 2 7B,2,PL,Voicelab,Voicelab,1896,304493,0.004687,106,6739785728,Voicelab/trurl-2-7b-8bit,2,True,1
-88,eurollm-22b-instruct-preview,EuroLLM-22B-Instruct (Preview),preview,EU,utter-project,utter-project,1886,36055,0.013862,61,22637328384,utter-project/EuroLLM-22B-Instruct-Preview,1,True,5
-89,qra-13b,Qra 13B,,PL,OPI-PG,OPI-PG,1834,148531,0.007379,85,13015864320,OPI-PG/Qra-13b,1,True,2
-90,domyn-small-v1.0,Domyn Small v1.0,1.0,IT,Domyn,domyn,1820,10870,0.016416,54,9815334912,domyn/Domyn-Small-v1.0,1,True,-4
-91,pllum-12b-2412,PLLuM 12B (2412),2412,PL,CYFRAGOVPL / PLLuM consortium,CYFRAGOVPL,1806,180772,0.006432,89,12247782400,CYFRAGOVPL/PLLuM-12B-base-2412,6,True,19
-92,poro-34b,Poro 34B,,FI,LumiOpen,LumiOpen,1793,231474,0.005409,97,35134453760,LumiOpen/Poro-34B-chat-GGUF,4,True,-79
-93,maestrale-chat-v0.3,Maestrale Chat v0.3,0.3,IT,mii-llm,mii-llm,1549,55578,0.009956,72,7241748480,mii-llm/maestrale-chat-v0.3-alpha-GGUF,5,True,3
-94,magistral-small-2507,Magistral Small (2507),2507,FR,Mistral AI,mistralai,1530,158184,0.005926,95,23572403200,mistralai/Magistral-Small-2507,2,True,288
-95,maestrale-chat-v0.2,Maestrale Chat v0.2,0.2,IT,mii-llm,mii-llm,1471,54295,0.009534,74,7241748480,mii-llm/maestrale-chat-v0.2-alpha-sft,1,True,2
-96,leo-hessianai-7b,LeoLM HessianAI 7B,,DE,LeoLM,LeoLM,1446,802966,0.001601,136,,,3,True,-14
-97,eurollm-1.5-9b,EuroLLM 1.5 9B,1.5,EU,utter-project,utter-project,1308,2190,0.0128,64,9152319488,utter-project/EuroLLM1.5-9B-Base,2,True,218
-98,croissantllm-base,CroissantLLM Base,,FR,croissantllm,croissantllm,1239,59451,0.00777,83,1345423360,croissantllm/CroissantLLMBase-GGUF,3,True,57
-99,llama-poro-2-70b,Llama-Poro 2 70B,2,FI,LumiOpen,LumiOpen,1215,41351,0.008596,79,70553706496,LumiOpen/Llama-Poro-2-70B-Instruct,3,True,-66
-100,pllum-12b-2512,PLLuM 12B (2512),2512,PL,CYFRAGOVPL / PLLuM consortium,CYFRAGOVPL,1181,45204,0.008133,82,12247782400,CYFRAGOVPL/PLLuM-12B-base-2512,3,True,-55
-101,bielik-11b-v2.6,Bielik-11B v2.6,2.6,PL,SpeakLeash / ACK Cyfronet AGH,speakleash,1178,175776,0.004272,113,11510465240,speakleash/Bielik-11B-v2.6-Instruct-bnb-4bit,9,True,2
-102,bggpt-gemma3-4b,BgGPT Gemma 3 4B,,BG,INSAIT,INSAIT-Institute,1053,15498,0.009117,76,4325147468,INSAIT-Institute/BgGPT-Gemma-3-4B-IT-GPTQ-W4A16,3,True,-29
-103,croissantllm-chat-v0.1,CroissantLLM Chat v0.1,0.1,FR,croissantllm,croissantllm,1043,97269,0.005287,99,1345431552,croissantllm/CroissantLLMChat-v0.1,8,True,-2
-104,viking-7b,Viking 7B,,FI,LumiOpen,LumiOpen,1021,57249,0.006493,88,7550013440,LumiOpen/Viking-7B,1,True,-80
-105,pllum-4b-2512,PLLuM 4B (2512),2512,PL,CYFRAGOVPL / PLLuM consortium,CYFRAGOVPL,946,10004,0.0086,78,4300079472,CYFRAGOVPL/PLLuM-4B-base-2512,3,True,-20
-106,teuken-7b-v0.6,Teuken 7B v0.6,0.6,DE,openGPT-X,openGPT-X,929,671812,0.001204,149,7453544448,openGPT-X/Teuken-7B-base-v0.6,2,True,-44
-107,bggpt-gemma3-12b,BgGPT Gemma 3 12B,,BG,INSAIT,INSAIT-Institute,879,219512,0.002751,127,12187325040,INSAIT-Institute/BgGPT-Gemma-3-12B-IT,3,True,-7
-108,baguettotron-600m,Baguettotron 600M,600M,FR,PleIAs,PleIAs,847,2059,0.008299,81,608273408,PleIAs/baguettotron-600m,1,True,-7
-109,mamaylm-gemma3-12b-v1,MamayLM Gemma 3 12B v1.0,1.0,UA,INSAIT,INSAIT-Institute,834,45597,0.005728,96,12187325040,INSAIT-Institute/MamayLM-Gemma-3-12B-IT-v1.0,2,True,-4
-110,bielik-11b-v2.0,Bielik-11B v2.0,2.0,PL,SpeakLeash / ACK Cyfronet AGH,speakleash,771,24412,0.006197,91,11168796672,speakleash/Bielik-11B-v2.0-Instruct,5,True,-35
-111,leo-mistral-hessianai-7b,LeoLM Mistral HessianAI 7B,,DE,LeoLM,LeoLM,739,233781,0.002214,129,,,2,True,-72
-112,viking-33b,Viking 33B,,FI,LumiOpen,LumiOpen,696,32103,0.005269,100,33119034368,LumiOpen/Viking-33B,1,True,-134
-113,bggpt-7b-v0.2,BgGPT 7B v0.2,0.2,BG,INSAIT,INSAIT-Institute,688,112668,0.003235,122,7290884096,INSAIT-Institute/BgGPT-7B-Instruct-v0.2,2,True,-3
-114,pharia-7b-control,Pharia-1-LLM-7B-control,,DE,Aleph Alpha,Aleph-Alpha,671,82213,0.003683,119,7041544704,Aleph-Alpha/Pharia-1-LLM-7B-control-aligned-hf,4,True,-17
-115,eurovlm-9b-preview,EuroVLM 9B Preview,preview,EU,UTTER consortium,utter-project,663,8706,0.006099,92,9571583520,utter-project/EuroVLM-9B-Preview,1,True,-10
-116,mamaylm-gemma3-27b-v2,MamayLM Gemma 3 27B v2.0,2.0,UA,INSAIT,INSAIT-Institute,653,9704,0.005952,94,28842037282,INSAIT-Institute/MamayLM-Gemma-3-27B-IT-v2.0-FP8-dynamic,3,True,-130
-117,bielik-11b-v2.1,Bielik-11B v2.1,2.1,PL,SpeakLeash / ACK Cyfronet AGH,speakleash,651,32156,0.004926,104,11168796672,speakleash/Bielik-11B-v2.1-Instruct,5,True,-14
-118,gams-2b,GaMS 2B,,SI,"CJVT UL (Center za jezikovne vire in tehnologije, University of Ljubljana)",cjvt,650,21076,0.005369,98,3204165888,cjvt/GaMS-2B,2,True,1
-119,viking-13b,Viking 13B,,FI,LumiOpen,LumiOpen,636,34922,0.004714,105,14030361600,LumiOpen/Viking-13B,1,True,-12
-120,gams-1b,GaMS 1B,,SI,"CJVT UL (Center za jezikovne vire in tehnologije, University of Ljubljana)",cjvt,612,17305,0.005217,101,1540481024,cjvt/GaMS-1B,4,True,-21
-121,bggpt-gemma2-9b,BgGPT Gemma 2 9B,1.0,BG,INSAIT,INSAIT-Institute,574,28149,0.004479,109,9241705984,INSAIT-Institute/BgGPT-Gemma-2-9B-IT-v1.0,2,True,-9
-122,tildeopen-30b-64k,TildeOpen 30B (64k),,LV,Tilde,TildeAI,533,3959,0.005127,103,30677882880,TildeAI/TildeOpen-30b-64k,1,True,-7
-123,gams2-27b,GaMS2 27B,,SI,"CJVT UL (Center za jezikovne vire in tehnologije, University of Ljubljana)",cjvt,526,1834,0.005165,102,852480,cjvt/GaMS2-27B,2,True,-12
-124,soofi-s-rhine-preview,Soofi S Rhine Preview,preview,DE,Soofi Project,Soofi-Project,475,3312,0.004598,108,31591508800,Soofi-Project/Soofi-S-Rhine-Preview-FP8,6,True,19
-125,openeurollm-prelude-long,OpenEuroLLM Prelude-long 9B,,EU,OpenEuroLLM,openeurollm,469,469,0.004668,107,9093567488,openeurollm/prelude-long,1,True,6
-126,mamaylm-gemma2-9b-v0.1,MamayLM Gemma 2 9B v0.1,0.1,UA,INSAIT,INSAIT-Institute,430,22335,0.003515,121,9241705984,INSAIT-Institute/MamayLM-Gemma-2-9B-IT-v0.1,2,True,-6
-127,bielik-11b-v2.5,Bielik-11B v2.5,2.5,PL,SpeakLeash / ACK Cyfronet AGH,speakleash,409,5878,0.003863,116,11510465234,speakleash/Bielik-11B-v2.5-Instruct-bnb-4bit,5,True,-14
-128,gams-27b,GaMS 27B,,SI,"CJVT UL (Center za jezikovne vire in tehnologije, University of Ljubljana)",cjvt,406,38198,0.002938,124,27227128320,cjvt/GaMS-27B,3,True,-4
-129,llama-pllum-8b-2512,Llama-PLLuM 8B (2512),2512,PL,CYFRAGOVPL / PLLuM consortium,CYFRAGOVPL,400,4653,0.003822,117,8030285824,CYFRAGOVPL/Llama-PLLuM-8B-instruct-2512,3,True,-10
-130,openeurollm-prelude-sft-excellent-v0.2,OpenEuroLLM Prelude SFT Excellent v0.2,0.2,EU,OpenEuroLLM,openeurollm,390,390,0.003885,115,9093567488,openeurollm/Prelude-SFT-Excellent-v0.2,1,True,3
-131,bggpt-gemma2-27b,BgGPT Gemma 2 27B,1.0,BG,INSAIT,INSAIT-Institute,356,12377,0.003168,123,27227128320,INSAIT-Institute/BgGPT-Gemma-2-27B-IT-v1.0,2,True,9
-132,bggpt-gemma2-2.6b,BgGPT Gemma 2 2.6B,1.0,BG,INSAIT,INSAIT-Institute,346,22385,0.002827,126,2614341888,INSAIT-Institute/BgGPT-Gemma-2-2.6B-IT-v1.0,2,True,7
-133,llama-pllum-8b-2412,Llama-PLLuM 8B (2412),2412,PL,CYFRAGOVPL / PLLuM consortium,CYFRAGOVPL,341,70769,0.001997,130,8030277632,CYFRAGOVPL/Llama-PLLuM-8B-chat-2412,3,True,-1
-134,leo-hessianai-13b,LeoLM HessianAI 13B,,DE,LeoLM,LeoLM,264,107431,0.001273,146,,,3,True,-1
-135,mambaoutai-1.6b,Mambaoutai 1.6B,,FR,LightOn,lightonai,236,1433,0.002327,128,1622361216,lightonai/mambaoutai,1,True,-10
-136,bielik-11b-v2-base,Bielik-11B v2 (base),2,PL,SpeakLeash / ACK Cyfronet AGH,speakleash,233,42088,0.00164,134,11168796672,speakleash/Bielik-11B-v2,1,True,3
-137,alia-40b-instruct-2601,ALIA 40B Instruct (2601),2601,ES,BSC-LT,BSC-LT,224,33051,0.001684,133,40433885248,BSC-LT/ALIA-40b-instruct-2601-GGUF,2,True,-22
-138,minerva-1b-v1.0,Minerva 1B v1.0,1.0,IT,SapienzaNLP,sapienzanlp,212,29921,0.001632,135,1006700544,sapienzanlp/Minerva-1B-base-v1.0,1,True,0
-139,bggpt-7b-v0.1,BgGPT 7B v0.1,0.1,BG,INSAIT,INSAIT-Institute,198,16786,0.001695,132,7290884096,INSAIT-Institute/BgGPT-7B-Instruct-v0.1,2,True,3
-140,meltemi-7b-v1.5,Meltemi 7B v1.5,1.5,GR,ILSP,ilsp,193,39547,0.001383,142,7482445824,ilsp/Meltemi-7B-Instruct-v1.5,2,True,4
-141,occiglot-7b-eu5,Occiglot 7B EU5,,EU,occiglot,occiglot,193,322409,0.000457,175,7241748480,occiglot/occiglot-7b-eu5-instruct,2,True,-6
-142,meltemi-7b-v1,Meltemi 7B v1,1,GR,ILSP,ilsp,173,44786,0.001195,150,7702227842,ilsp/Meltemi-7B-Instruct-v1-BnB-4bit,5,True,3
-143,pllum-8x7b-2412,PLLuM 8x7B (2412),2412,PL,CYFRAGOVPL / PLLuM consortium,CYFRAGOVPL,168,28550,0.001307,143,46702817280,CYFRAGOVPL/PLLuM-8x7B-chat-2412,6,True,-5
-144,towervision-2b,TowerVision 2B,,EU,UTTER consortium,utter-project,159,2822,0.001546,138,3020061472,utter-project/TowerVision-2B,1,True,-3
+1,mistral-7b-v0.3,Mistral 7B v0.3,0.3,FR,Mistral AI,mistralai,2081524,61419324,0.033835,27,7248023552,mistralai/Mistral-7B-Instruct-v0.3,2,True,613
+2,mistral-7b-v0.2,Mistral 7B v0.2,0.2,FR,Mistral AI,mistralai,918175,67286243,0.013626,61,7241732096,mistralai/Mistral-7B-Instruct-v0.2,1,True,-16276
+3,ministral-3-14b-2512,Ministral 3 14B (2512),2512,FR,Mistral AI,mistralai,665370,4825816,0.135078,5,13945031680,mistralai/Ministral-3-14B-Base-2512,6,True,-7424
+4,mistral-7b-v0.1,Mistral 7B v0.1,0.1,FR,Mistral AI,mistralai,500331,46728637,0.010684,70,7241732096,mistralai/Mistral-7B-Instruct-v0.1,2,True,-29945
+5,voxtral-3b-2507,Voxtral Mini 3B (2507),2507,FR,Mistral AI,mistralai,346485,6867902,0.049726,11,4676271104,mistralai/Voxtral-Mini-3B-2507,1,True,19303
+6,mixtral-8x7b-v0.1,Mixtral 8x7B v0.1,0.1,FR,Mistral AI,mistralai,332238,32971483,0.010046,71,46702792704,mistralai/Mixtral-8x7B-Instruct-v0.1,2,True,-1117
+7,ministral-3-8b-2512,Ministral 3 8B (2512),2512,FR,Mistral AI,mistralai,258739,2664560,0.093591,7,8918026240,mistralai/Ministral-3-8B-Base-2512,6,True,-12855
+8,gams3-12b,GaMS3 12B,,SI,"CJVT UL (Center za jezikovne vire in tehnologije, University of Ljubljana)",cjvt,220739,400349,0.44117,1,12772912896,cjvt/GaMS3-12B-Instruct-Lex,4,True,-2602
+9,ministral-3-3b-2512,Ministral 3 3B (2512),2512,FR,Mistral AI,mistralai,219066,6013233,0.035835,21,3849090048,mistralai/Ministral-3-3B-Base-2512,7,True,1996
+10,mistral-small-3.1-2503,"Mistral Small 3.1 (24B, 2503)",3.1,FR,Mistral AI,mistralai,168743,5109141,0.032394,28,24011361280,mistralai/Mistral-Small-3.1-24B-Base-2503,2,True,3281
+11,bielik-11b-v3.0,Bielik-11B v3.0,3.0,PL,SpeakLeash / ACK Cyfronet AGH,speakleash,134848,4309149,0.030584,31,11339190972,speakleash/Bielik-11B-v3.0-Instruct-awq,11,True,-745
+12,mistral-small-3.2-2506,"Mistral Small 3.2 (24B, 2506)",3.2,FR,Mistral AI,mistralai,110693,5694788,0.019102,43,24011361280,mistralai/Mistral-Small-3.2-24B-Instruct-2506,1,True,240
+13,apertus-8b-2509,Apertus 8B (2509),2509,CH,swiss-ai,swiss-ai,102236,4707620,0.021265,40,8053338176,swiss-ai/Apertus-8B-2509,2,True,-1549
+14,mistral-nemo-2407,Mistral NeMo (2407),2407,FR,Mistral AI,mistralai,97738,16716319,0.005812,94,12247782400,mistralai/Mistral-Nemo-Base-2407,3,True,-3856
+15,mistral-small-24b-2501,Mistral Small 24B (2501),2501,FR,Mistral AI,mistralai,94407,7762301,0.012008,65,23572403200,mistralai/Mistral-Small-24B-Base-2501,2,True,-1386
+16,ministral-8b-2410,Ministral 8B Instruct (2410),2410,FR,Mistral AI,mistralai,63956,8627091,0.007328,86,8019808256,mistralai/Ministral-8B-Instruct-2410,1,True,579
+17,kolibri-1,Kolibri-1,,DE,Aleph Alpha,Aleph-Alpha,48366,74927,0.276492,2,78103074560,Aleph-Alpha/Kolibri-1,4,True,0
+18,mixtral-8x22b-v0.1,Mixtral 8x22B v0.1,0.1,FR,Mistral AI,mistralai,40531,11313184,0.003551,119,140630071296,mistralai/Mixtral-8x22B-Instruct-v0.1,2,True,-888
+19,salamandra-7b-instruct,Salamandra 7B Instruct,,ES,BSC-LT,BSC-LT,32411,745820,0.038319,18,7769280512,BSC-LT/salamandra-7b-instruct-fp8,5,True,-977
+20,mistral-small-4-2603,"Mistral Small 4 (119B, 2603)",2603,FR,Mistral AI,mistralai,29975,760897,0.034818,22,119401317376,mistralai/Mistral-Small-4-119B-2603,3,True,-5466
+21,mistral-large-4,Mistral Large 4 (1T-A52B),4,FR,Mistral AI,mistralai,25089,25235,0.200335,3,,,2,True,0
+22,bielik-4.5b-v3.0,Bielik-4.5B v3.0,3.0,PL,SpeakLeash,speakleash,20942,277288,0.055507,9,4758980608,speakleash/Bielik-4.5B-v3.0-Instruct-FP8-Dynamic,8,True,227
+23,soofi-s-isar-preview,Soofi S Isar Preview,preview,DE,Soofi Project,Soofi-Project,20683,32834,0.155706,4,31591508800,Soofi-Project/Soofi-S-Isar-Preview-FP8,6,True,0
+24,magistral-small-2509,Magistral Small (2509),2509,FR,Mistral AI,mistralai,20302,380639,0.04224,16,24011361280,mistralai/Magistral-Small-2509,2,True,519
+25,bielik-11b-v2.3,Bielik-11B v2.3,2.3,PL,SpeakLeash / ACK Cyfronet AGH,speakleash,17134,808377,0.018862,44,11253994172,speakleash/Bielik-11B-v2.3-Instruct-W4A16,10,True,-61
+26,eurollm-1.7b-base,EuroLLM-1.7B (base),,EU,utter-project,utter-project,16266,255863,0.045709,14,,,1,True,102
+27,magistral-small-2506,Magistral Small (2506),2506,FR,Mistral AI,mistralai,16227,809538,0.017841,49,23572403200,mistralai/Magistral-Small-2506,2,True,-2254
+28,mistral-large-instruct-2411,Mistral Large Instruct (2411),2411,FR,Mistral AI,mistralai,14787,4950935,0.002928,124,122610069504,mistralai/Mistral-Large-Instruct-2411,1,True,105
+29,mistral-medium-3.5-128b,Mistral Medium 3.5 (128B),3.5,FR,Mistral AI,mistralai,14499,1128583,0.011801,66,127704210176,mistralai/Mistral-Medium-3.5-128B,2,True,-113
+30,bielik-11b-v3.1,Bielik-11B v3.1,3.1,PL,SpeakLeash / ACK Cyfronet AGH,speakleash,13587,13587,0.119618,6,11168796672,speakleash/Bielik-11B-v3.1-Instruct,8,True,0
+31,apertus-v1.5-8b,Apertus v1.5 8B,1.5,CH,swiss-ai,swiss-ai,13143,753307,0.015402,56,8903547555,swiss-ai/Apertus-v1.5-8B,5,True,0
+32,eurollm-1.7b-instruct,EuroLLM-1.7B-Instruct,,EU,utter-project,utter-project,12083,951422,0.011492,67,1656850432,utter-project/EuroLLM-1.7B-Instruct,1,True,-1346
+33,eurollm-9b-instruct,EuroLLM-9B-Instruct,,EU,utter-project,utter-project,11119,502975,0.01844,45,9152319488,utter-project/EuroLLM-9B-Instruct,1,True,-230
+34,bielik-7b-v0.1,Bielik-7B v0.1,0.1,PL,SpeakLeash,speakleash,10706,529527,0.017006,52,7243108352,speakleash/Bielik-7B-Instruct-v0.1-GPTQ,8,True,58
+35,mistral-large-3-2512,"Mistral Large 3 (675B, 2512)",2512,FR,Mistral AI,mistralai,9564,92887,0.049583,12,,,5,True,171
+36,mistral-small-instruct-2409,Mistral Small Instruct (2409),2409,FR,Mistral AI,mistralai,9425,5395237,0.001715,132,22247282688,mistralai/Mistral-Small-Instruct-2409,1,True,-57
+37,pixtral-12b-2409,Pixtral 12B (2409),2409,FR,Mistral AI,mistralai,8500,146730,0.034451,25,,,2,True,1
+38,apertus-v1.1-4b,Apertus v1.1 4B,1.1,CH,swiss-ai,swiss-ai,7386,26020,0.05861,8,3825361968,swiss-ai/Apertus-v1.1-4B,5,True,-3
+39,eurollm-9b-instruct-2512,EuroLLM-9B-Instruct (2512),2512,EU,utter-project,utter-project,7365,164808,0.027813,32,9152319488,utter-project/EuroLLM-9B-Instruct-2512,1,True,51
+40,llama-poro-2-8b,Llama-Poro 2 8B,2,FI,LumiOpen,LumiOpen,7073,59290,0.044403,15,8031309824,LumiOpen/Llama-Poro-2-8B-Long-Math-Reasoning-RL-Preview,7,True,139
+41,voxtral-24b-2507,Voxtral Small 24B (2507),2507,FR,Mistral AI,mistralai,6836,1001214,0.006208,90,24261800960,mistralai/Voxtral-Small-24B-2507,1,True,-11
+42,eurollm-22b-instruct-2512,EuroLLM-22B-Instruct (2512),2512,EU,utter-project,utter-project,6750,607940,0.009535,74,22637328384,utter-project/EuroLLM-22B-Instruct-2512,1,True,-35
+43,eurollm-22b-2512,EuroLLM-22B (2512 base),2512,EU,utter-project,utter-project,6385,32279,0.048269,13,22637328384,utter-project/EuroLLM-22B-2512,1,True,68
+44,apertus-v1.1-1.5b,Apertus v1.1 1.5B,1.1,CH,swiss-ai,swiss-ai,6280,19202,0.052684,10,1510019104,swiss-ai/Apertus-v1.1-1.5B,6,True,15
+45,bielik-1.5b-v3.0,Bielik-1.5B v3.0,3.0,PL,SpeakLeash,speakleash,6194,67748,0.036924,19,1597244928,speakleash/Bielik-1.5B-v3.0-Instruct-FP8-Dynamic,9,True,146
+46,llama-krikri-8b,Llama-Krikri 8B,,GR,ILSP,ilsp,6050,121798,0.027277,33,8420895380,ilsp/Llama-Krikri-8B-Instruct-bnb-4bit,7,True,-5
+47,minerva-3b-v1.0,Minerva 3B v1.0,1.0,IT,SapienzaNLP,sapienzanlp,5810,140483,0.02416,37,2894236160,sapienzanlp/Minerva-3B-base-v1.0,1,True,35
+48,apertus-70b-2509,Apertus 70B (2509),2509,CH,swiss-ai,swiss-ai,5638,554350,0.008616,77,70599864480,swiss-ai/Apertus-70B-2509,2,True,-68
+49,minerva-350m-v1.0,Minerva 350M v1.0,1.0,IT,SapienzaNLP,sapienzanlp,5630,161436,0.021535,39,351573120,sapienzanlp/Minerva-350M-base-v1.0,1,True,-19
+50,apertus-v1.1-0.5b,Apertus v1.1 0.5B,1.1,CH,swiss-ai,swiss-ai,5259,25800,0.041804,17,572567080,swiss-ai/Apertus-v1.1-0.5B-Instruct,5,True,16
+51,salamandra-2b,Salamandra 2B,,ES,BSC-LT,BSC-LT,4980,155282,0.019508,41,2253997056,BSC-LT/salamandra-2b-base-fp8,7,True,-1018
+52,monad,Monad,,FR,PleIAs,PleIAs,4863,40735,0.034554,24,56656128,PleIAs/Monad,1,True,-79
+53,apertus-v1.5-70b,Apertus v1.5 70B,1.5,CH,swiss-ai,swiss-ai,4702,37705,0.034145,26,72005819139,swiss-ai/Apertus-v1.5-70B,4,True,0
+54,baguettotron,Baguettotron,,FR,PleIAs,PleIAs,4658,47179,0.031649,30,13290474240,PleIAs/Baguettotron-MoE,3,True,0
+55,minerva-7b-v1.0,Minerva 7B v1.0,1.0,IT,SapienzaNLP,sapienzanlp,4414,142841,0.018177,46,7399542784,sapienzanlp/Minerva-7B-instruct-v1.0,3,True,121
+56,maestrale-chat-v0.4,Maestrale Chat v0.4,0.4,IT,mii-llm,mii-llm,4412,156985,0.017168,51,7241748480,mii-llm/maestrale-chat-v0.4-alpha-sft,4,True,-11
+57,alia-40b-instruct-2606,ALIA 40B Instruct (2606),2606,ES,BSC-LT,BSC-LT,4054,13019,0.03587,20,40433885248,BSC-LT/ALIA-40b-instruct-2606-GGUF,2,True,0
+58,modello-italia-9b,Modello Italia 9B,,IT,SapienzaNLP,sapienzanlp,4043,126499,0.01785,48,8537420800,sapienzanlp/modello-italia-9b,2,True,-13
+59,bielik-minitron-7b-v3.0,Bielik-Minitron 7B v3.0,3.0,PL,SpeakLeash / ACK Cyfronet AGH,speakleash,4031,133156,0.017289,50,7479201792,speakleash/Bielik-Minitron-7B-v3.0-Instruct-FP8-Dynamic,10,True,23
+60,occiglot-7b-bilingual,Occiglot 7B (bilingual),,EU,occiglot,occiglot,3969,380159,0.008266,81,7241748480,occiglot/occiglot-7b-de-en-instruct,8,True,-52
+61,salamandra-7b-base,Salamandra 7B (base),,ES,BSC-LT,BSC-LT,3824,56125,0.024493,36,7769280512,BSC-LT/salamandra-7b-base-fp8,3,True,3
+62,euromoe-2.6b-2512,EuroMoE 2.6B-A0.6B (2512),2512,EU,utter-project,utter-project,3721,42895,0.02604,35,2611528704,utter-project/EuroMoE-2.6B-A0.6B-2512,3,True,13
+63,eurollm-9b-2512,EuroLLM-9B (2512),2512,EU,utter-project,utter-project,3618,14112,0.031706,29,9152319488,utter-project/EuroLLM-9B-2512,1,True,70
+64,domyn-edge,Domyn Edge,,IT,Domyn,domyn,3614,4362,0.034629,23,3928787968,domyn/Domyn-Edge-Base,2,True,0
+65,openeurollm-prelude,OpenEuroLLM Prelude-base 9B,,EU,openeurollm,openeurollm,3489,79619,0.019424,42,9093567488,openeurollm/prelude-base,1,True,0
+66,mistral-large-instruct-2407,Mistral Large Instruct (2407),2407,FR,Mistral AI,mistralai,3396,5048997,0.00066,169,122610069504,mistralai/Mistral-Large-Instruct-2407,1,True,-41
+67,bggpt-gemma3-27b,BgGPT Gemma 3 27B,,BG,INSAIT,INSAIT-Institute,3347,23455,0.027111,34,27432406640,INSAIT-Institute/BgGPT-Gemma-3-27B-IT,3,True,-43
+68,minerva-chat-v0.1,Minerva Chat v0.1,0.1,IT,mii-llm,mii-llm,3169,97884,0.016014,55,2894246400,mii-llm/minerva-chat-v0.1-alpha-sft,1,True,-6
+69,bielik-11b-v2.2,Bielik-11B v2.2,2.2,PL,SpeakLeash / ACK Cyfronet AGH,speakleash,2928,171551,0.010783,69,11170947072,speakleash/Bielik-11B-v2.2-Instruct-Quanto-8bit,16,True,-36
+70,ai-sweden-llama3-8b,AI Sweden Llama 3 8B,3,SE,AI Sweden,AI-Sweden-Models,2888,96742,0.014679,58,8030261248,AI-Sweden-Models/Llama-3-8B,10,True,57
+71,mamaylm-gemma3-12b-v2,MamayLM Gemma 3 12B v2.0,2.0,UA,INSAIT,INSAIT-Institute,2860,22217,0.023401,38,12187325040,INSAIT-Institute/MamayLM-Gemma-3-12B-IT-v2.0,2,True,0
+72,velvet-14b,Velvet 14B,,IT,Almawave,AlmawaveLabs,2818,71503,0.016431,53,14080271360,AlmawaveLabs/Velvet-14B,1,True,-8
+73,eurollm-9b-base,EuroLLM-9B (base),,EU,utter-project,utter-project,2802,87345,0.014956,57,9152319488,utter-project/EuroLLM-9B,1,True,9
+74,velvet-2b,Velvet 2B,,IT,Almawave,AlmawaveLabs,2754,90365,0.014467,59,2223097856,AlmawaveLabs/Velvet-2B,1,True,-6
+75,tildeopen-30b,TildeOpen 30B,,LV,Tilde,TildeAI,2664,104090,0.013053,63,30677882880,TildeAI/TildeOpen-30b,1,True,15
+76,pleias-350m-preview,Pleias 350M Preview,preview,FR,PleIAs,PleIAs,2412,421267,0.004627,108,353424384,PleIAs/Pleias-350m-Preview,1,True,96
+77,pleias-3b-preview,Pleias 3B Preview,preview,FR,PleIAs,PleIAs,2268,402652,0.004512,110,3211926528,PleIAs/Pleias-3b-Preview,1,True,99
+78,pleias-1.2b-preview,Pleias 1.2B Preview,preview,FR,PleIAs,PleIAs,2256,417794,0.004357,113,1195468800,PleIAs/Pleias-1.2b-Preview,1,True,103
+79,mamaylm-gemma3-4b-v1,MamayLM Gemma 3 4B v1.0,1.0,UA,INSAIT,INSAIT-Institute,2244,24296,0.018054,47,4300079472,INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,2,True,-203
+80,alia-40b-base,ALIA 40B (base),,ES,BSC-LT,BSC-LT,2104,455341,0.003789,118,40433885184,BSC-LT/ALIA-40b,1,True,27
+81,teuken-7b-v0.4-research,Teuken 7B v0.4 (research),0.4,DE,openGPT-X,openGPT-X,2080,81992,0.011429,68,7452725248,openGPT-X/Teuken-7B-instruct-research-v0.4,1,True,-11
+82,gams-9b,GaMS 9B,,SI,"CJVT UL (Center za jezikovne vire in tehnologije, University of Ljubljana)",cjvt,2075,53066,0.013556,62,9241705984,cjvt/GaMS-9B,4,True,-21
+83,trurl-2-13b,TRURL 2 13B,2,PL,Voicelab,Voicelab,2041,359626,0.004441,111,,,3,True,-3
+84,qra-1b,Qra 1B,,PL,OPI-PG,OPI-PG,1987,161169,0.007608,84,1100048384,OPI-PG/Qra-1b,1,True,-7
+85,teuken-7b-v0.4-commercial,Teuken 7B v0.4 (commercial),0.4,DE,openGPT-X,openGPT-X,1986,109512,0.009479,75,7452725248,openGPT-X/Teuken-7B-instruct-commercial-v0.4,1,True,-6
+86,qra-7b,Qra 7B,,PL,OPI-PG,OPI-PG,1898,187882,0.006593,87,6738415616,OPI-PG/Qra-7b,1,True,-4
+87,trurl-2-7b,TRURL 2 7B,2,PL,Voicelab,Voicelab,1893,304557,0.004679,106,6739785728,Voicelab/trurl-2-7b-8bit,2,True,-3
+88,eurollm-22b-instruct-preview,EuroLLM-22B-Instruct (Preview),preview,EU,utter-project,utter-project,1882,36119,0.013826,60,22637328384,utter-project/EuroLLM-22B-Instruct-Preview,1,True,-4
+89,qra-13b,Qra 13B,,PL,OPI-PG,OPI-PG,1831,148591,0.007366,85,13015864320,OPI-PG/Qra-13b,1,True,-3
+90,domyn-small-v1.0,Domyn Small v1.0,1.0,IT,Domyn,domyn,1820,10870,0.016416,54,9815334912,domyn/Domyn-Small-v1.0,1,True,0
+91,pllum-12b-2412,PLLuM 12B (2412),2412,PL,CYFRAGOVPL / PLLuM consortium,CYFRAGOVPL,1811,180832,0.006449,89,12247782400,CYFRAGOVPL/PLLuM-12B-base-2412,6,True,5
+92,poro-34b,Poro 34B,,FI,LumiOpen,LumiOpen,1722,231531,0.005194,100,35134453760,LumiOpen/Poro-34B-chat-GGUF,4,True,-71
+93,maestrale-chat-v0.3,Maestrale Chat v0.3,0.3,IT,mii-llm,mii-llm,1550,55632,0.009959,72,7241748480,mii-llm/maestrale-chat-v0.3-alpha-GGUF,5,True,1
+94,magistral-small-2507,Magistral Small (2507),2507,FR,Mistral AI,mistralai,1486,158223,0.005755,95,23572403200,mistralai/Magistral-Small-2507,2,True,-44
+95,maestrale-chat-v0.2,Maestrale Chat v0.2,0.2,IT,mii-llm,mii-llm,1474,54347,0.00955,73,7241748480,mii-llm/maestrale-chat-v0.2-alpha-sft,1,True,3
+96,leo-hessianai-7b,LeoLM HessianAI 7B,,DE,LeoLM,LeoLM,1428,803013,0.001581,136,,,3,True,-18
+97,eurollm-1.5-9b,EuroLLM 1.5 9B,1.5,EU,utter-project,utter-project,1308,2190,0.0128,64,9152319488,utter-project/EuroLLM1.5-9B-Base,2,True,0
+98,croissantllm-base,CroissantLLM Base,,FR,croissantllm,croissantllm,1252,59500,0.00785,83,1345423360,croissantllm/CroissantLLMBase-GGUF,3,True,13
+99,pllum-12b-2512,PLLuM 12B (2512),2512,PL,CYFRAGOVPL / PLLuM consortium,CYFRAGOVPL,1178,45235,0.008111,82,12247782400,CYFRAGOVPL/PLLuM-12B-base-2512,3,True,-3
+100,bielik-11b-v2.6,Bielik-11B v2.6,2.6,PL,SpeakLeash / ACK Cyfronet AGH,speakleash,1171,175799,0.004246,114,11510465240,speakleash/Bielik-11B-v2.6-Instruct-bnb-4bit,9,True,-7
+101,llama-poro-2-70b,Llama-Poro 2 70B,2,FI,LumiOpen,LumiOpen,1169,41379,0.008269,80,70553706496,LumiOpen/Llama-Poro-2-70B-Instruct,3,True,-46
+102,croissantllm-chat-v0.1,CroissantLLM Chat v0.1,0.1,FR,croissantllm,croissantllm,1083,97326,0.005488,97,1345431552,croissantllm/CroissantLLMChat-v0.1,8,True,40
+103,bggpt-gemma3-4b,BgGPT Gemma 3 4B,,BG,INSAIT,INSAIT-Institute,1073,15532,0.009287,76,4325147468,INSAIT-Institute/BgGPT-Gemma-3-4B-IT-GPTQ-W4A16,3,True,20
+104,viking-7b,Viking 7B,,FI,LumiOpen,LumiOpen,1029,57278,0.006543,88,7550013440,LumiOpen/Viking-7B,1,True,8
+105,pllum-4b-2512,PLLuM 4B (2512),2512,PL,CYFRAGOVPL / PLLuM consortium,CYFRAGOVPL,937,10031,0.008516,78,4300079472,CYFRAGOVPL/PLLuM-4B-base-2512,3,True,-9
+106,teuken-7b-v0.6,Teuken 7B v0.6,0.6,DE,openGPT-X,openGPT-X,925,671843,0.001198,151,7453544448,openGPT-X/Teuken-7B-base-v0.6,2,True,-4
+107,bggpt-gemma3-12b,BgGPT Gemma 3 12B,,BG,INSAIT,INSAIT-Institute,903,219544,0.002826,127,12187325040,INSAIT-Institute/BgGPT-Gemma-3-12B-IT,3,True,24
+108,baguettotron-600m,Baguettotron 600M,600M,FR,PleIAs,PleIAs,847,2059,0.008299,79,608273408,PleIAs/baguettotron-600m,1,True,0
+109,mamaylm-gemma3-12b-v1,MamayLM Gemma 3 12B v1.0,1.0,UA,INSAIT,INSAIT-Institute,830,45621,0.0057,96,12187325040,INSAIT-Institute/MamayLM-Gemma-3-12B-IT-v1.0,2,True,-4
+110,bielik-11b-v2.0,Bielik-11B v2.0,2.0,PL,SpeakLeash / ACK Cyfronet AGH,speakleash,772,24444,0.006204,91,11168796672,speakleash/Bielik-11B-v2.0-Instruct,5,True,1
+111,leo-mistral-hessianai-7b,LeoLM Mistral HessianAI 7B,,DE,LeoLM,LeoLM,698,233794,0.002091,129,,,2,True,-41
+112,viking-33b,Viking 33B,,FI,LumiOpen,LumiOpen,694,32123,0.005253,99,33119034368,LumiOpen/Viking-33B,1,True,-2
+113,eurovlm-9b-preview,EuroVLM 9B Preview,preview,EU,UTTER consortium,utter-project,659,8723,0.006061,92,9571583520,utter-project/EuroVLM-9B-Preview,1,True,-4
+114,mamaylm-gemma3-27b-v2,MamayLM Gemma 3 27B v2.0,2.0,UA,INSAIT,INSAIT-Institute,653,9704,0.005952,93,28842037282,INSAIT-Institute/MamayLM-Gemma-3-27B-IT-v2.0-FP8-dynamic,3,True,0
+115,gams-2b,GaMS 2B,,SI,"CJVT UL (Center za jezikovne vire in tehnologije, University of Ljubljana)",cjvt,649,21090,0.00536,98,3204165888,cjvt/GaMS-2B,2,True,-1
+116,bielik-11b-v2.1,Bielik-11B v2.1,2.1,PL,SpeakLeash / ACK Cyfronet AGH,speakleash,644,32187,0.004872,104,11168796672,speakleash/Bielik-11B-v2.1-Instruct,5,True,-7
+117,pharia-7b-control,Pharia-1-LLM-7B-control,,DE,Aleph Alpha,Aleph-Alpha,639,82227,0.003507,120,7041544704,Aleph-Alpha/Pharia-1-LLM-7B-control-aligned-hf,4,True,-32
+118,viking-13b,Viking 13B,,FI,LumiOpen,LumiOpen,635,34944,0.004706,105,14030361600,LumiOpen/Viking-13B,1,True,-1
+119,bggpt-7b-v0.2,BgGPT 7B v0.2,0.2,BG,INSAIT,INSAIT-Institute,610,112678,0.002868,126,7290884096,INSAIT-Institute/BgGPT-7B-Instruct-v0.2,2,True,-78
+120,gams-1b,GaMS 1B,,SI,"CJVT UL (Center za jezikovne vire in tehnologije, University of Ljubljana)",cjvt,603,17322,0.00514,101,1540481024,cjvt/GaMS-1B,4,True,-9
+121,bggpt-gemma2-9b,BgGPT Gemma 2 9B,1.0,BG,INSAIT,INSAIT-Institute,567,28155,0.004424,112,9241705984,INSAIT-Institute/BgGPT-Gemma-2-9B-IT-v1.0,2,True,-7
+122,tildeopen-30b-64k,TildeOpen 30B (64k),,LV,Tilde,TildeAI,530,3990,0.005097,103,30677882880,TildeAI/TildeOpen-30b-64k,1,True,-3
+123,gams2-27b,GaMS2 27B,,SI,"CJVT UL (Center za jezikovne vire in tehnologije, University of Ljubljana)",cjvt,522,1834,0.005126,102,852480,cjvt/GaMS2-27B,2,True,-4
+124,soofi-s-rhine-preview,Soofi S Rhine Preview,preview,DE,Soofi Project,Soofi-Project,475,3312,0.004598,109,31591508800,Soofi-Project/Soofi-S-Rhine-Preview-FP8,6,True,0
+125,openeurollm-prelude-long,OpenEuroLLM Prelude-long 9B,,EU,OpenEuroLLM,openeurollm,469,469,0.004668,107,9093567488,openeurollm/prelude-long,1,True,0
+126,mamaylm-gemma2-9b-v0.1,MamayLM Gemma 2 9B v0.1,0.1,UA,INSAIT,INSAIT-Institute,420,22340,0.003433,121,9241705984,INSAIT-Institute/MamayLM-Gemma-2-9B-IT-v0.1,2,True,-10
+127,llama-pllum-8b-2512,Llama-PLLuM 8B (2512),2512,PL,CYFRAGOVPL / PLLuM consortium,CYFRAGOVPL,411,4669,0.003927,115,8030285824,CYFRAGOVPL/Llama-PLLuM-8B-instruct-2512,3,True,11
+128,gams-27b,GaMS 27B,,SI,"CJVT UL (Center za jezikovne vire in tehnologije, University of Ljubljana)",cjvt,406,38203,0.002938,123,27227128320,cjvt/GaMS-27B,3,True,0
+129,bielik-11b-v2.5,Bielik-11B v2.5,2.5,PL,SpeakLeash / ACK Cyfronet AGH,speakleash,403,5887,0.003806,117,11510465234,speakleash/Bielik-11B-v2.5-Instruct-bnb-4bit,5,True,-6
+130,openeurollm-prelude-sft-excellent-v0.2,OpenEuroLLM Prelude SFT Excellent v0.2,0.2,EU,OpenEuroLLM,openeurollm,390,390,0.003885,116,9093567488,openeurollm/Prelude-SFT-Excellent-v0.2,1,True,0
+131,bggpt-gemma2-27b,BgGPT Gemma 2 27B,1.0,BG,INSAIT,INSAIT-Institute,355,12383,0.003159,122,27227128320,INSAIT-Institute/BgGPT-Gemma-2-27B-IT-v1.0,2,True,-1
+132,bggpt-gemma2-2.6b,BgGPT Gemma 2 2.6B,1.0,BG,INSAIT,INSAIT-Institute,354,22407,0.002892,125,2614341888,INSAIT-Institute/BgGPT-Gemma-2-2.6B-IT-v1.0,2,True,8
+133,llama-pllum-8b-2412,Llama-PLLuM 8B (2412),2412,PL,CYFRAGOVPL / PLLuM consortium,CYFRAGOVPL,343,70780,0.002008,130,8030277632,CYFRAGOVPL/Llama-PLLuM-8B-chat-2412,3,True,2
+134,leo-hessianai-13b,LeoLM HessianAI 13B,,DE,LeoLM,LeoLM,258,107439,0.001244,147,,,3,True,-6
+135,bielik-11b-v2-base,Bielik-11B v2 (base),2,PL,SpeakLeash / ACK Cyfronet AGH,speakleash,240,42099,0.001689,133,11168796672,speakleash/Bielik-11B-v2,1,True,7
+136,mambaoutai-1.6b,Mambaoutai 1.6B,,FR,LightOn,lightonai,233,1438,0.002297,128,1622361216,lightonai/mambaoutai,1,True,-3
+137,alia-40b-instruct-2601,ALIA 40B Instruct (2601),2601,ES,BSC-LT,BSC-LT,223,33061,0.001676,134,40433885248,BSC-LT/ALIA-40b-instruct-2601-GGUF,2,True,-1
+138,minerva-1b-v1.0,Minerva 1B v1.0,1.0,IT,SapienzaNLP,sapienzanlp,210,29929,0.001616,135,1006700544,sapienzanlp/Minerva-1B-base-v1.0,1,True,-2
+139,bggpt-7b-v0.1,BgGPT 7B v0.1,0.1,BG,INSAIT,INSAIT-Institute,202,16792,0.00173,131,7290884096,INSAIT-Institute/BgGPT-7B-Instruct-v0.1,2,True,4
+140,meltemi-7b-v1.5,Meltemi 7B v1.5,1.5,GR,ILSP,ilsp,198,39569,0.001419,141,7482445824,ilsp/Meltemi-7B-Instruct-v1.5,2,True,5
+141,occiglot-7b-eu5,Occiglot 7B EU5,,EU,occiglot,occiglot,197,322414,0.000466,175,7241748480,occiglot/occiglot-7b-eu5-instruct,2,True,4
+142,meltemi-7b-v1,Meltemi 7B v1,1,GR,ILSP,ilsp,186,44805,0.001284,146,7702227842,ilsp/Meltemi-7B-Instruct-v1-BnB-4bit,5,True,13
+143,pllum-8x7b-2412,PLLuM 8x7B (2412),2412,PL,CYFRAGOVPL / PLLuM consortium,CYFRAGOVPL,169,28557,0.001315,143,46702817280,CYFRAGOVPL/PLLuM-8x7B-chat-2412,6,True,1
+144,towervision-2b,TowerVision 2B,,EU,UTTER consortium,utter-project,158,2825,0.001537,138,3020061472,utter-project/TowerVision-2B,1,True,-1
 145,velvet2-3b-speech,Velvet2 3B Speech,,IT,Almawave,AlmawaveLabs,157,209,0.001567,137,4553887744,AlmawaveLabs/Velvet2-3B-Speech,1,True,0
-146,leo-hessianai-70b,LeoLM HessianAI 70B,,DE,LeoLM,LeoLM,156,19797,0.001302,144,68976648192,LeoLM/leo-hessianai-70b,2,True,-3
-147,velvet2-3b,Velvet2 3B,2,IT,Almawave,AlmawaveLabs,149,170,0.001487,139,3887792640,AlmawaveLabs/Velvet2-3B,1,True,11
-148,alfred-40b-1023,Alfred 40B (1023),1023,FR,LightOn,lightonai,146,78666,0.000817,162,,,1,True,-2
-149,nesso-4b,Nesso 4B,,IT,mii-llm,mii-llm,144,2909,0.001399,140,4022468096,mii-llm/nesso-4B,2,True,2
-150,pagnol-xl,PAGnol xl,,FR,LightOn / Inria,lightonai,141,1654,0.001387,141,1636401536,lightonai/pagnol-xl,1,True,-3
-151,llama-pllum-70b-2512,Llama-PLLuM 70B (2512),2512,PL,CYFRAGOVPL / PLLuM consortium,CYFRAGOVPL,138,12831,0.001223,148,70553755648,CYFRAGOVPL/Llama-PLLuM-70B-chat-2512,2,True,-1
-152,pixtral-large-2411,Pixtral Large (2411),2411,FR,Mistral AI,mistralai,136,4517,0.001301,145,,,1,True,1
-153,gpt-sw3-1.3b,GPT-SW3 1.3B,,SE,AI Sweden,AI-Sweden-Models,132,306790,0.000324,182,1474940928,AI-Sweden-Models/gpt-sw3-1.3b-gguf,4,True,-2
-154,alia-40b-instruct-2605,ALIA 40B Instruct (2605),2605,ES,BSC-LT,BSC-LT,126,2988,0.001223,147,40433885248,BSC-LT/ALIA-40b-instruct-2605-GGUF,2,True,-2
-155,zagreus-0.4b-ita,Zagreus 0.4B (ITA),0.4B,IT,mii-llm,mii-llm,123,5270,0.001168,151,437760960,mii-llm/zagreus-0.4B-ita,1,True,-1
-156,eurollm-22b-preview,EuroLLM-22B (Preview base),preview,EU,utter-project,utter-project,112,2637,0.001091,152,,,1,True,-2
-157,norwai-mistral-7b,NorwAI Mistral-7B,,NO,NorwAI / NTNU,NorwAI,111,111754,0.000524,172,7536586752,NorwAI/NorwAI-Mistral-7B,3,True,1
-158,gpt-sl-base,GPT-sl Base,,SI,CJVT UL,cjvt,110,1862,0.00108,153,,,1,True,3
-159,llama-pllum-70b-2412,Llama-PLLuM 70B (2412),2412,PL,CYFRAGOVPL / PLLuM consortium,CYFRAGOVPL,105,38809,0.000756,164,70553739264,CYFRAGOVPL/Llama-PLLuM-70B-chat-2412,3,True,-2
-160,soofi-s-instruct-preview,Soofi S Instruct Preview,preview,DE,Soofi Project,Soofi-Project,104,7539,0.000967,155,31591508800,Soofi-Project/Soofi-S-Instruct-Preview-FP8,6,True,9
-161,towervision-9b,TowerVision 9B,,EU,UTTER consortium,utter-project,99,1422,0.000976,154,9656441888,utter-project/TowerVision-9B,1,True,0
-162,eurovlm-1.7b-preview,EuroVLM 1.7B Preview,preview,EU,UTTER consortium,utter-project,97,3074,0.000941,157,2061162016,utter-project/EuroVLM-1.7B-Preview,1,True,-5
-163,open-zagreus-0.4b,Open Zagreus 0.4B,0.4B,IT,mii-llm,mii-llm,95,495,0.000945,156,437768640,mii-llm/open-zagreus-0.4B,1,True,-6
-164,llama-pllum-70b-2508,Llama-PLLuM 70B (2508),2508,PL,CYFRAGOVPL / PLLuM consortium,CYFRAGOVPL,93,5137,0.000885,158,70553788416,CYFRAGOVPL/Llama-PLLuM-70B-chat-2508,3,True,-18
-165,alfred-40b-0723,Alfred 40B (0723),0723,FR,LightOn,lightonai,88,5561,0.000834,161,,,1,True,1
-166,salamandra-vl-7b-2512,Salamandra VL 7B (2512),,ES,Barcelona Supercomputing Center,BSC-LT,88,2115,0.000862,159,8898196480,BSC-LT/Salamandra-VL-7B-2512,1,True,-6
-167,pagnol-medium,PAGnol medium,,FR,LightOn / Inria,lightonai,86,1174,0.00085,160,379994112,lightonai/pagnol-medium,1,True,-3
-168,croissantcool-v0.2,CroissantCool v0.2,0.2,FR,CroissantLLM consortium,croissantllm,84,14831,0.000732,166,1345423360,croissantllm/CroissantCool-v0.2,1,True,-4
-169,zagreus-0.4b-fra,Zagreus 0.4B (FRA),0.4B,IT,mii-llm,mii-llm,77,232,0.000768,163,437760960,mii-llm/zagreus-0.4B-fra,1,True,-1
-170,zagreus-0.4b-spa,Zagreus 0.4B (SPA),0.4B,IT,mii-llm,mii-llm,75,294,0.000748,165,437760960,mii-llm/zagreus-0.4B-spa,1,True,-2
-171,pagnol-small,PAGnol small,,FR,LightOn / Inria,lightonai,73,4684,0.000697,168,,,1,True,-1
-172,velvet2-3b-vision,Velvet2 3B Vision,2,IT,Almawave,AlmawaveLabs,72,127,0.000719,167,4330374592,AlmawaveLabs/Velvet2-3B-Vision,1,True,0
-173,towervideo-9b,TowerVideo 9B,,EU,UTTER consortium,utter-project,66,510,0.000657,170,9656667680,utter-project/TowerVideo-9B,1,True,1
-174,zagreus-0.4b-por,Zagreus 0.4B (POR),0.4B,IT,mii-llm,mii-llm,58,332,0.000578,171,437760960,mii-llm/zagreus-0.4B-por,1,True,-3
-175,pagnol-large,PAGnol large,,FR,LightOn / Inria,lightonai,50,902,0.000496,173,,,1,True,-1
-176,flor-6.3b,Flor 6.3B,,ES,BSC-LT,BSC-LT,49,642,0.000487,174,6247272448,BSC-LT/Flor-6.3B-Instruct,2,True,4
-177,nesso-0.4b-instruct,Nesso 0.4B Instruct,0.4B,IT,mii-llm,mii-llm,43,1348,0.000424,177,560898240,mii-llm/nesso-0.4B-instruct,1,True,-4
-178,norwai-magistral-24b-reasoning,NorwAI Magistral 24B reasoning,,NO,NorwAI / NTNU,NorwAI,43,547904,6.6e-05,187,23850910720,NorwAI/NorwAI-Magistral-24B-reasoning,1,True,0
-179,towervideo-2b,TowerVideo 2B,,EU,UTTER consortium,utter-project,43,1140,0.000425,176,3020206624,utter-project/TowerVideo-2B,1,True,1
-180,salamandra-7b-vision,Salamandra 7B Vision,,ES,Barcelona Supercomputing Center,BSC-LT,42,3729,0.000405,179,8187373088,BSC-LT/salamandra-7b-vision,1,True,-1
-181,openeurollm-prelude-sft-excellent-v0.1,OpenEuroLLM Prelude SFT Excellent v0.1,0.1,EU,OpenEuroLLM,openeurollm,41,68,0.00041,178,9101947904,openeurollm/Prelude-SFT-Excellent-v0.1,1,True,0
-182,tyr-7b,Tyr 7B,,SE,AI Sweden,AI-Sweden-Models,39,937,0.000386,180,7241732096,AI-Sweden-Models/tyr,1,True,4
-183,llama-pllum-8b-2508,Llama-PLLuM 8B (2508),2508,PL,CYFRAGOVPL / PLLuM consortium,CYFRAGOVPL,33,1477,0.000325,181,8030261248,CYFRAGOVPL/Llama-PLLuM-8B-base-2508,1,True,-9
-184,maestrale-chat-v0.1,Maestrale Chat v0.1,0.1,IT,mii-llm,mii-llm,32,163,0.000319,183,7241748480,mii-llm/maestrale-chat-v0.1-alpha-sft,1,True,0
-185,croissantcool-v0.1,CroissantCool v0.1,0.1,FR,CroissantLLM consortium,croissantllm,29,613,0.000288,184,1345423360,croissantllm/CroissantCool-v0.1,1,True,-1
-186,pllum-12b-2508,PLLuM 12B (2508),2508,PL,CYFRAGOVPL / PLLuM consortium,CYFRAGOVPL,27,393,0.000269,185,12247782400,CYFRAGOVPL/PLLuM-12B-base-2508,1,True,0
+146,leo-hessianai-70b,LeoLM HessianAI 70B,,DE,LeoLM,LeoLM,156,19805,0.001302,145,68976648192,LeoLM/leo-hessianai-70b,2,True,0
+147,velvet2-3b,Velvet2 3B,2,IT,Almawave,AlmawaveLabs,149,170,0.001487,139,3887792640,AlmawaveLabs/Velvet2-3B,1,True,0
+148,nesso-4b,Nesso 4B,,IT,mii-llm,mii-llm,148,2914,0.001438,140,4022468096,mii-llm/nesso-4B,2,True,4
+149,pagnol-xl,PAGnol xl,,FR,LightOn / Inria,lightonai,141,1657,0.001387,142,1636401536,lightonai/pagnol-xl,1,True,0
+150,alfred-40b-1023,Alfred 40B (1023),1023,FR,LightOn,lightonai,140,78669,0.000784,162,,,1,True,-6
+151,llama-pllum-70b-2512,Llama-PLLuM 70B (2512),2512,PL,CYFRAGOVPL / PLLuM consortium,CYFRAGOVPL,139,12836,0.001232,148,70553755648,CYFRAGOVPL/Llama-PLLuM-70B-chat-2512,2,True,1
+152,pixtral-large-2411,Pixtral Large (2411),2411,FR,Mistral AI,mistralai,137,4520,0.001311,144,,,1,True,1
+153,gpt-sw3-1.3b,GPT-SW3 1.3B,,SE,AI Sweden,AI-Sweden-Models,132,306790,0.000324,183,1474940928,AI-Sweden-Models/gpt-sw3-1.3b-gguf,4,True,0
+154,zagreus-0.4b-ita,Zagreus 0.4B (ITA),0.4B,IT,mii-llm,mii-llm,128,5276,0.001216,150,437760960,mii-llm/zagreus-0.4B-ita,1,True,5
+155,alia-40b-instruct-2605,ALIA 40B Instruct (2605),2605,ES,BSC-LT,BSC-LT,126,2988,0.001223,149,40433885248,BSC-LT/ALIA-40b-instruct-2605-GGUF,2,True,0
+156,gpt-sl-base,GPT-sl Base,,SI,CJVT UL,cjvt,117,1869,0.001149,152,,,1,True,7
+157,norwai-mistral-7b,NorwAI Mistral-7B,,NO,NorwAI / NTNU,NorwAI,110,111754,0.000519,173,7536586752,NorwAI/NorwAI-Mistral-7B,3,True,-1
+158,eurollm-22b-preview,EuroLLM-22B (Preview base),preview,EU,utter-project,utter-project,108,2638,0.001052,153,,,1,True,-4
+159,llama-pllum-70b-2412,Llama-PLLuM 70B (2412),2412,PL,CYFRAGOVPL / PLLuM consortium,CYFRAGOVPL,104,38811,0.000749,165,70553739264,CYFRAGOVPL/Llama-PLLuM-70B-chat-2412,3,True,-1
+160,soofi-s-instruct-preview,Soofi S Instruct Preview,preview,DE,Soofi Project,Soofi-Project,104,7539,0.000967,156,31591508800,Soofi-Project/Soofi-S-Instruct-Preview-FP8,6,True,0
+161,towervision-9b,TowerVision 9B,,EU,UTTER consortium,utter-project,100,1426,0.000986,154,9656441888,utter-project/TowerVision-9B,1,True,1
+162,open-zagreus-0.4b,Open Zagreus 0.4B,0.4B,IT,mii-llm,mii-llm,99,499,0.000985,155,437768640,mii-llm/open-zagreus-0.4B,1,True,4
+163,eurovlm-1.7b-preview,EuroVLM 1.7B Preview,preview,EU,UTTER consortium,utter-project,98,3079,0.000951,157,2061162016,utter-project/EuroVLM-1.7B-Preview,1,True,1
+164,llama-pllum-70b-2508,Llama-PLLuM 70B (2508),2508,PL,CYFRAGOVPL / PLLuM consortium,CYFRAGOVPL,98,5142,0.000932,158,70553788416,CYFRAGOVPL/Llama-PLLuM-70B-chat-2508,3,True,5
+165,pagnol-medium,PAGnol medium,,FR,LightOn / Inria,lightonai,89,1178,0.00088,159,379994112,lightonai/pagnol-medium,1,True,3
+166,salamandra-vl-7b-2512,Salamandra VL 7B (2512),,ES,Barcelona Supercomputing Center,BSC-LT,85,2116,0.000832,160,8898196480,BSC-LT/Salamandra-VL-7B-2512,1,True,-3
+167,alfred-40b-0723,Alfred 40B (0723),0723,FR,LightOn,lightonai,84,5562,0.000796,161,,,1,True,-4
+168,croissantcool-v0.2,CroissantCool v0.2,0.2,FR,CroissantLLM consortium,croissantllm,82,14832,0.000714,167,1345423360,croissantllm/CroissantCool-v0.2,1,True,-2
+169,zagreus-0.4b-fra,Zagreus 0.4B (FRA),0.4B,IT,mii-llm,mii-llm,77,234,0.000768,163,437760960,mii-llm/zagreus-0.4B-fra,1,True,0
+170,zagreus-0.4b-spa,Zagreus 0.4B (SPA),0.4B,IT,mii-llm,mii-llm,77,297,0.000768,164,437760960,mii-llm/zagreus-0.4B-spa,1,True,2
+171,pagnol-small,PAGnol small,,FR,LightOn / Inria,lightonai,72,4687,0.000688,168,,,1,True,-1
+172,velvet2-3b-vision,Velvet2 3B Vision,2,IT,Almawave,AlmawaveLabs,72,127,0.000719,166,4330374592,AlmawaveLabs/Velvet2-3B-Vision,1,True,0
+173,towervideo-9b,TowerVideo 9B,,EU,UTTER consortium,utter-project,66,511,0.000657,170,9656667680,utter-project/TowerVideo-9B,1,True,0
+174,zagreus-0.4b-por,Zagreus 0.4B (POR),0.4B,IT,mii-llm,mii-llm,60,334,0.000598,171,437760960,mii-llm/zagreus-0.4B-por,1,True,2
+175,flor-6.3b,Flor 6.3B,,ES,BSC-LT,BSC-LT,56,649,0.000556,172,6247272448,BSC-LT/Flor-6.3B-Instruct,2,True,7
+176,pagnol-large,PAGnol large,,FR,LightOn / Inria,lightonai,52,905,0.000515,174,,,1,True,2
+177,nesso-0.4b-instruct,Nesso 0.4B Instruct,0.4B,IT,mii-llm,mii-llm,46,1351,0.000454,176,560898240,mii-llm/nesso-0.4B-instruct,1,True,3
+178,norwai-magistral-24b-reasoning,NorwAI Magistral 24B reasoning,,NO,NorwAI / NTNU,NorwAI,45,547906,6.9e-05,187,23850910720,NorwAI/NorwAI-Magistral-24B-reasoning,1,True,2
+179,tyr-7b,Tyr 7B,,SE,AI Sweden,AI-Sweden-Models,44,943,0.000436,177,7241732096,AI-Sweden-Models/tyr,1,True,5
+180,salamandra-7b-vision,Salamandra 7B Vision,,ES,Barcelona Supercomputing Center,BSC-LT,42,3730,0.000405,180,8187373088,BSC-LT/salamandra-7b-vision,1,True,0
+181,towervideo-2b,TowerVideo 2B,,EU,UTTER consortium,utter-project,42,1140,0.000415,178,3020206624,utter-project/TowerVideo-2B,1,True,-1
+182,openeurollm-prelude-sft-excellent-v0.1,OpenEuroLLM Prelude SFT Excellent v0.1,0.1,EU,OpenEuroLLM,openeurollm,41,68,0.00041,179,9101947904,openeurollm/Prelude-SFT-Excellent-v0.1,1,True,0
+183,llama-pllum-8b-2508,Llama-PLLuM 8B (2508),2508,PL,CYFRAGOVPL / PLLuM consortium,CYFRAGOVPL,35,1479,0.000345,181,8030261248,CYFRAGOVPL/Llama-PLLuM-8B-base-2508,1,True,2
+184,maestrale-chat-v0.1,Maestrale Chat v0.1,0.1,IT,mii-llm,mii-llm,33,164,0.000329,182,7241748480,mii-llm/maestrale-chat-v0.1-alpha-sft,1,True,1
+185,croissantcool-v0.1,CroissantCool v0.1,0.1,FR,CroissantLLM consortium,croissantllm,29,613,0.000288,185,1345423360,croissantllm/CroissantCool-v0.1,1,True,0
+186,pllum-12b-2508,PLLuM 12B (2508),2508,PL,CYFRAGOVPL / PLLuM consortium,CYFRAGOVPL,29,395,0.000289,184,12247782400,CYFRAGOVPL/PLLuM-12B-base-2508,1,True,2
 187,gpt-sw3-20b,GPT-SW3 20B,,SE,AI Sweden,AI-Sweden-Models,26,141987,0.000107,186,20918423552,AI-Sweden-Models/gpt-sw3-20b,5,True,0
-188,gpt-sw3-126m,GPT-SW3 126M,,SE,AI Sweden,AI-Sweden-Models,8,893762,8e-06,193,186112512,AI-Sweden-Models/gpt-sw3-126m,4,True,-2
+188,gpt-sw3-126m,GPT-SW3 126M,,SE,AI Sweden,AI-Sweden-Models,8,893762,8e-06,193,186112512,AI-Sweden-Models/gpt-sw3-126m,4,True,0
 189,gpt-sw3-6.7b-v2,GPT-SW3 6.7B v2,2,SE,AI Sweden,AI-Sweden-Models,7,262851,1.9e-05,192,7111057408,AI-Sweden-Models/gpt-sw3-6.7b-v2,5,True,0
 190,soofi-s-base,Soofi S Base,,DE,Soofi Project,Soofi-Project,6,1509,5.9e-05,188,31577937344,Soofi-Project/Soofi-S-Base,2,True,0
 191,pllum-12b-nc-2507,PLLuM 12B nc (2507),2507,PL,CYFRAGOVPL / PLLuM consortium,CYFRAGOVPL,5,6176,4.7e-05,189,12247802880,CYFRAGOVPL/PLLuM-12b-nc-chat-2507,3,True,0
