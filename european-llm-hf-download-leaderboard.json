@@ -13,6 +13,16 @@
     "comment": "List narrower version rows before broader ones (e.g. bielik-11b-v2.6 before any accidental broad pattern)."
   },
   "models": {
+    "bielik-11b-v3.2": {
+      "display_name": "Bielik-11B v3.2",
+      "version": "3.2",
+      "country": "PL",
+      "developer": "SpeakLeash / ACK Cyfronet AGH",
+      "official_org": "speakleash",
+      "regex": [
+        "^speakleash/Bielik-11B-v3\\.2-Instruct(?:-|$)"
+      ]
+    },
     "bielik-11b-v3.1": {
       "display_name": "Bielik-11B v3.1",
       "version": "3.1",

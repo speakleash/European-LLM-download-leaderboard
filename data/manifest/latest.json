@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-23T15:37:24Z",
+  "generated_at": "2026-11-30T11:36:55Z",
   "config_version": 2,
   "config_path": "european-llm-hf-download-leaderboard.json",
-  "config_content_hash": "sha256:f72d690eb8550e885356299af9035f4be55544c6fbced58f6451b7d68aa74cbf",
+  "config_content_hash": "sha256:700928fd6d14c8c571ad411cb5aac838cfac363ab3e9b5653cbbab47215ea80d",
   "organizations_scanned": [
     "AI-Sweden-Models",
     "Aleph-Alpha",
@@ -33,8 +33,25 @@
     "swiss-ai",
     "utter-project"
   ],
-  "manifest_content_hash": "sha256:31a3cba607a8aec379de4099a82483c225794655f60a824d826148f47fd08831",
+  "manifest_content_hash": "sha256:e95c3a0475538c1e6268047fde418b138aa64a7ec61231c28cf8c09ba01d8c85",
   "rows": {
+    "bielik-11b-v3.2": {
+      "display_name": "Bielik-11B v3.2",
+      "version": "3.2",
+      "country": "PL",
+      "developer": "SpeakLeash / ACK Cyfronet AGH",
+      "official_org": "speakleash",
+      "repos": [
+        "speakleash/Bielik-11B-v3.2-Instruct",
+        "speakleash/Bielik-11B-v3.2-Instruct-AWQ",
+        "speakleash/Bielik-11B-v3.2-Instruct-FP8-Dynamic",
+        "speakleash/Bielik-11B-v3.2-Instruct-GGUF",
+        "speakleash/Bielik-11B-v3.2-Instruct-MLX-4bit",
+        "speakleash/Bielik-11B-v3.2-Instruct-MLX-8bit",
+        "speakleash/Bielik-11B-v3.2-Instruct-NVFP4",
+        "speakleash/Bielik-11B-v3.2-Instruct-NVFP4A16"
+      ]
+    },
     "bielik-11b-v3.1": {
       "display_name": "Bielik-11B v3.1",
       "version": "3.1",
@@ -120,6 +137,7 @@
         "speakleash/Bielik-11B-v2.5-Instruct-AWQ",
         "speakleash/Bielik-11B-v2.5-Instruct-FP8-Dynamic",
         "speakleash/Bielik-11B-v2.5-Instruct-GGUF",
+        "speakleash/Bielik-11B-v2.5-Instruct-RC042025",
         "speakleash/Bielik-11B-v2.5-Instruct-bnb-4bit"
       ]
     },
@@ -2099,9 +2117,7 @@
       "country": "EU",
       "developer": "OpenEuroLLM",
       "official_org": "openeurollm",
-      "repos": [
-        "openeurollm/Prelude-SFT-Excellent-v0.1"
-      ]
+      "repos": []
     },
     "openeurollm-prelude-sft-excellent-v0.2": {
       "display_name": "OpenEuroLLM Prelude SFT Excellent v0.2",
@@ -2109,9 +2125,7 @@
       "country": "EU",
       "developer": "OpenEuroLLM",
       "official_org": "openeurollm",
-      "repos": [
-        "openeurollm/Prelude-SFT-Excellent-v0.2"
-      ]
+      "repos": []
     },
     "pixtral-12b-2409": {
       "display_name": "Pixtral 12B (2409)",
@@ -2625,7 +2639,9 @@
     ],
     "cjvt": [
       "cjvt/BERTic-cro-word-spelling-annotator",
+      "cjvt/Cvetka-R1-27B",
       "cjvt/GaMS-DPO-Translator",
+      "cjvt/Micka-65k",
       "cjvt/SloBERTa-slo-word-spelling-annotator",
       "cjvt/crosloengual-bert-si-nli",
       "cjvt/gemma-3-27b-it-dassle-gec",
@@ -2880,7 +2896,10 @@
       "openeurollm/OLMo-3-7B-Dolci-Translated-A-75EN",
       "openeurollm/OLMo-3-7B-Instruct-SFT",
       "openeurollm/OLMo-3-7B-Think-SFT",
-      "openeurollm/Prelude-Marianna-midtrain-SFT-Excellent-v0.2",
+      "openeurollm/Prelude-9B-EU-Synthetic-SFT",
+      "openeurollm/Prelude-Marianna-midtrain-SFT-Propella-Excellent-v0.2",
+      "openeurollm/Prelude-SFT-Propella-Excellent-v0.1",
+      "openeurollm/Prelude-SFT-Propella-Excellent-v0.2",
       "openeurollm/bsc-edu-annotator",
       "openeurollm/complex-kda-1.3B-100B",
       "openeurollm/complex-kda-hybrid-1.3B-100B",
@@ -2910,12 +2929,14 @@
       "openeurollm/datamix-0.7b-Math-Reasoning-math-thinking-oss-100bt",
       "openeurollm/datamix-0.7b-Math-Reasoning-math-thinking-qwen-100bt",
       "openeurollm/datamix-0.7b-Math-Reasoning-socratic-math-dialogue-100bt",
+      "openeurollm/datamix-0.7b-Nemotron-Agentic-v1-100bt",
       "openeurollm/datamix-0.7b-Nemotron-Math-Proofs-v1-100bt",
       "openeurollm/datamix-0.7b-Nemotron-Math-v2-high-100bt",
       "openeurollm/datamix-0.7b-Nemotron-Math-v2-high-medium-100bt",
       "openeurollm/datamix-0.7b-Nemotron-Pretraining-Code-Concepts-100bt",
       "openeurollm/datamix-0.7b-Nemotron-SFT-Agentic-v2-100bt",
       "openeurollm/datamix-0.7b-Nemotron-Terminal-Corpus-100bt",
+      "openeurollm/datamix-0.7b-Open-SWE-Traces-100bt",
       "openeurollm/datamix-0.7b-SYNTHETIC-1-100bt",
       "openeurollm/datamix-0.7b-Superior-Reasoning-SFT-100bt",
       "openeurollm/datamix-0.7b-Toucan-1.5M-100bt",
@@ -2973,6 +2994,7 @@
       "openeurollm/oellm-9b-yarn-multilingual-v2-32k",
       "openeurollm/prelude-anneal300b-256k-rope20m-cont",
       "openeurollm/prelude-experiments",
+      "openeurollm/prelude-reward-models",
       "openeurollm/prelude-wsm-merges",
       "openeurollm/tokenizer-128k",
       "openeurollm/tokenizer-128k-v2",
@@ -3041,7 +3063,12 @@
       "speakleash/Bielik-One-4B-r1",
       "speakleash/Bielik-One-4B-r1-Adapter",
       "speakleash/Bielik-One-7B-v3.0-r1",
-      "speakleash/Bielik-One-7B-v3.0-r1-Adapter"
+      "speakleash/Bielik-One-7B-v3.0-r1-Adapter",
+      "speakleash/Bielik-SPLADE-50M-v1.0",
+      "speakleash/Bielik-SPLADE-50M-v1.0-ONNX-INT8",
+      "speakleash/Bielik-SPLADE-82M-v1.0",
+      "speakleash/Bielik-SPLADE-82M-v1.0-ONNX-INT8",
+      "speakleash/Bielik-SPLADE-static-v1.0"
     ],
     "swiss-ai": [
       "swiss-ai/apertus-pretrain-toxicity",
@@ -3450,8 +3477,6 @@
     "openGPT-X/Teuken-7B-instruct-commercial-v0.4",
     "openGPT-X/Teuken-7B-instruct-research-v0.4",
     "openGPT-X/Teuken-7B-instruct-v0.6",
-    "openeurollm/Prelude-SFT-Excellent-v0.1",
-    "openeurollm/Prelude-SFT-Excellent-v0.2",
     "openeurollm/prelude-base",
     "openeurollm/prelude-long",
     "sapienzanlp/Minerva-1B-base-v1.0",
@@ -3512,6 +3537,7 @@
     "speakleash/Bielik-11B-v2.5-Instruct-AWQ",
     "speakleash/Bielik-11B-v2.5-Instruct-FP8-Dynamic",
     "speakleash/Bielik-11B-v2.5-Instruct-GGUF",
+    "speakleash/Bielik-11B-v2.5-Instruct-RC042025",
     "speakleash/Bielik-11B-v2.5-Instruct-bnb-4bit",
     "speakleash/Bielik-11B-v2.6-Instruct",
     "speakleash/Bielik-11B-v2.6-Instruct-AWQ",
@@ -3539,6 +3565,14 @@
     "speakleash/Bielik-11B-v3.1-Instruct-MLX-8bit",
     "speakleash/Bielik-11B-v3.1-Instruct-NVFP4",
     "speakleash/Bielik-11B-v3.1-Instruct-NVFP4A16",
+    "speakleash/Bielik-11B-v3.2-Instruct",
+    "speakleash/Bielik-11B-v3.2-Instruct-AWQ",
+    "speakleash/Bielik-11B-v3.2-Instruct-FP8-Dynamic",
+    "speakleash/Bielik-11B-v3.2-Instruct-GGUF",
+    "speakleash/Bielik-11B-v3.2-Instruct-MLX-4bit",
+    "speakleash/Bielik-11B-v3.2-Instruct-MLX-8bit",
+    "speakleash/Bielik-11B-v3.2-Instruct-NVFP4",
+    "speakleash/Bielik-11B-v3.2-Instruct-NVFP4A16",
     "speakleash/Bielik-4.5B-v3",
     "speakleash/Bielik-4.5B-v3.0-Instruct",
     "speakleash/Bielik-4.5B-v3.0-Instruct-AWQ",
