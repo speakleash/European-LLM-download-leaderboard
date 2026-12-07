@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T16:30:20Z",
+  "generated_at": "2026-12-07T16:36:11Z",
   "config_version": 2,
   "config_path": "european-llm-hf-download-leaderboard.json",
   "config_content_hash": "sha256:700928fd6d14c8c571ad411cb5aac838cfac363ab3e9b5653cbbab47215ea80d",
@@ -33,7 +33,7 @@
     "swiss-ai",
     "utter-project"
   ],
-  "manifest_content_hash": "sha256:78d50922bc34d03e5879f731ce58c97e4ba690e23a498daa5b5efa09b72aa588",
+  "manifest_content_hash": "sha256:10e4fcb8c700009609cdb63b4b3f52a820eca05a30cd830c72bf3b088cb8b6f9",
   "rows": {
     "bielik-11b-v3.2": {
       "display_name": "Bielik-11B v3.2",
@@ -251,6 +251,7 @@
         "speakleash/Bielik-1.5B-v3.0-Instruct-AWQ",
         "speakleash/Bielik-1.5B-v3.0-Instruct-FP8-Dynamic",
         "speakleash/Bielik-1.5B-v3.0-Instruct-GGUF",
+        "speakleash/Bielik-1.5B-v3.0-Instruct-LiteRT-LM",
         "speakleash/Bielik-1.5B-v3.0-Instruct-MLX-4bit",
         "speakleash/Bielik-1.5B-v3.0-Instruct-MLX-8bit",
         "speakleash/Bielik-1.5B-v3.0-Instruct-NVFP4",
@@ -999,12 +1000,7 @@
       "country": "DE",
       "developer": "Aleph Alpha",
       "official_org": "Aleph-Alpha",
-      "repos": [
-        "Aleph-Alpha/Kolibri-1",
-        "Aleph-Alpha/Kolibri-1-BF16",
-        "Aleph-Alpha/Kolibri-1.1",
-        "Aleph-Alpha/Kolibri-1.1-GGUF"
-      ]
+      "repos": []
     },
     "pharia-7b-control": {
       "display_name": "Pharia-1-LLM-7B-control",
@@ -2370,6 +2366,10 @@
       "Aleph-Alpha/Aleph-Alpha-GermanWeb-Grammar-Classifier-fastText",
       "Aleph-Alpha/Aleph-Alpha-GermanWeb-Quality-Classifier-BERT",
       "Aleph-Alpha/Aleph-Alpha-GermanWeb-Quality-Classifier-fastText",
+      "Aleph-Alpha/Bienenelfe-1",
+      "Aleph-Alpha/Bienenelfe-1-BF16",
+      "Aleph-Alpha/Bienenelfe-1.1",
+      "Aleph-Alpha/Bienenelfe-1.1-GGUF",
       "Aleph-Alpha/Pharia-1-Embedding-4608-control",
       "Aleph-Alpha/Pharia-1-Embedding-4608-control-256",
       "Aleph-Alpha/Pharia-1-Embedding-4608-control-hf",
@@ -2418,6 +2418,8 @@
       "BSC-LT/PL-ModernBERT-wp-es",
       "BSC-LT/RoBERTa-ca",
       "BSC-LT/RoBERTalex",
+      "BSC-LT/SwitchXL-Think-OpenThinker3-7B",
+      "BSC-LT/SwitchXL-Think-SmolLM3-3B",
       "BSC-LT/catalan-verification-model-pkt-a",
       "BSC-LT/catalan-verification-model-pkt-b",
       "BSC-LT/experimental7b-rag",
@@ -2469,6 +2471,8 @@
       "BSC-LT/whisper-timestamped-cs"
     ],
     "INSAIT-Institute": [
+      "INSAIT-Institute/ARP-1B-DynBump",
+      "INSAIT-Institute/ARP-3B-DROID",
       "INSAIT-Institute/BatchOnline-GRPO-1.5B",
       "INSAIT-Institute/BatchOnline-GRPO-14B",
       "INSAIT-Institute/BatchOnline-GRPO-7B",
@@ -2708,6 +2712,8 @@
       "domyn/Domyn-Edge-Teacher-Agentic",
       "domyn/Domyn-Edge-Teacher-Code",
       "domyn/Domyn-Edge-Teacher-IF",
+      "domyn/Domyn-Edge-Teacher-IF-GGUF",
+      "domyn/Domyn-Edge-Teacher-IF-delooped",
       "domyn/Domyn-Edge-Teacher-Math",
       "domyn/Domyn-Edge-Teacher-STEM"
     ],
@@ -2904,6 +2910,9 @@
       "openeurollm/complex-kda-1.3B-100B",
       "openeurollm/complex-kda-hybrid-1.3B-100B",
       "openeurollm/complex-kda-ladder",
+      "openeurollm/datamix-0.1b-8020-100bt",
+      "openeurollm/datamix-0.1b-prelude-100bt",
+      "openeurollm/datamix-0.4b-8020-100bt",
       "openeurollm/datamix-0.7B-bsc-edu-gt1.0-100bt-por_Latn",
       "openeurollm/datamix-0.7B-bsc-edu-gt2.0-100bt-fra_Latn",
       "openeurollm/datamix-0.7B-bsc-edu-gt2.0-100bt-ita_Latn",
@@ -2941,6 +2950,8 @@
       "openeurollm/datamix-0.7b-Superior-Reasoning-SFT-100bt",
       "openeurollm/datamix-0.7b-Toucan-1.5M-100bt",
       "openeurollm/datamix-0.7b-UltraData-Stack-v3-L2-100bt",
+      "openeurollm/datamix-0.7b-aioli-init-lp2-100bt",
+      "openeurollm/datamix-0.7b-aioli-init-lp4-100bt",
       "openeurollm/datamix-0.7b-dolma3_dolmino_math-100bt",
       "openeurollm/datamix-0.7b-eai-taxonomy-code-w-dclm-100bt",
       "openeurollm/datamix-0.7b-en_baseline-100bt",
@@ -2962,6 +2973,7 @@
       "openeurollm/datamix-0.7b-swallow_code_v2-100bt",
       "openeurollm/datamix-0.7b-swallow_math_v2_qa-100bt",
       "openeurollm/datamix-0.7b-swallow_math_v2_textbook-100bt",
+      "openeurollm/datamix-1.4b-8020-100bt",
       "openeurollm/datamix-2b-50-50",
       "openeurollm/datamix-2b-60-40",
       "openeurollm/datamix-2b-70-30",
@@ -2993,6 +3005,10 @@
       "openeurollm/oellm-9b-256k-theta64m-prelude-anneal300b",
       "openeurollm/oellm-9b-yarn-multilingual-v2-32k",
       "openeurollm/prelude-anneal300b-256k-rope20m-cont",
+      "openeurollm/prelude-dpo-ablation-all-data",
+      "openeurollm/prelude-dpo-ablation-minus-dolci-instruct",
+      "openeurollm/prelude-dpo-ablation-minus-dolci-instruct-antidegen",
+      "openeurollm/prelude-dpo-ablation-minus-dolci-think",
       "openeurollm/prelude-experiments",
       "openeurollm/prelude-reward-models",
       "openeurollm/prelude-sft-ablation-all-data",
@@ -3148,10 +3164,6 @@
     "AI-Sweden-Models/gpt-sw3-6.7b-v2-instruct-4bit-gptq",
     "AI-Sweden-Models/gpt-sw3-6.7b-v2-instruct-gguf",
     "AI-Sweden-Models/tyr",
-    "Aleph-Alpha/Kolibri-1",
-    "Aleph-Alpha/Kolibri-1-BF16",
-    "Aleph-Alpha/Kolibri-1.1",
-    "Aleph-Alpha/Kolibri-1.1-GGUF",
     "Aleph-Alpha/Pharia-1-LLM-7B-control",
     "Aleph-Alpha/Pharia-1-LLM-7B-control-aligned",
     "Aleph-Alpha/Pharia-1-LLM-7B-control-aligned-hf",
@@ -3496,6 +3508,7 @@
     "speakleash/Bielik-1.5B-v3.0-Instruct-AWQ",
     "speakleash/Bielik-1.5B-v3.0-Instruct-FP8-Dynamic",
     "speakleash/Bielik-1.5B-v3.0-Instruct-GGUF",
+    "speakleash/Bielik-1.5B-v3.0-Instruct-LiteRT-LM",
     "speakleash/Bielik-1.5B-v3.0-Instruct-MLX-4bit",
     "speakleash/Bielik-1.5B-v3.0-Instruct-MLX-8bit",
     "speakleash/Bielik-1.5B-v3.0-Instruct-NVFP4",
