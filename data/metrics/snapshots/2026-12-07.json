@@ -1,0 +1,5226 @@
+{
+  "snapshot_date": "2026-12-07",
+  "fetched_at": "2026-12-07T18:55:02Z",
+  "manifest_content_hash": "sha256:10e4fcb8c700009609cdb63b4b3f52a820eca05a30cd830c72bf3b088cb8b6f9",
+  "config_version": 2,
+  "fetch_concurrency": 8,
+  "repos": {
+    "AI-Sweden-Models/Llama-3-8B": {
+      "downloads_30d": 162,
+      "downloads_all_time": 44798,
+      "parameters": 8030261248,
+      "parameters_source": "safetensors"
+    },
+    "AI-Sweden-Models/Llama-3-8B-Q3_K_M-gguf": {
+      "downloads_30d": 66,
+      "downloads_all_time": 316,
+      "parameters": 8030261248,
+      "parameters_source": "gguf"
+    },
+    "AI-Sweden-Models/Llama-3-8B-Q4_K_M-gguf": {
+      "downloads_30d": 60,
+      "downloads_all_time": 231,
+      "parameters": 8030261248,
+      "parameters_source": "gguf"
+    },
+    "AI-Sweden-Models/Llama-3-8B-bf16-gguf": {
+      "downloads_30d": 15,
+      "downloads_all_time": 543,
+      "parameters": 8030261248,
+      "parameters_source": "gguf"
+    },
+    "AI-Sweden-Models/Llama-3-8B-instruct": {
+      "downloads_30d": 2032,
+      "downloads_all_time": 37898,
+      "parameters": 8030261248,
+      "parameters_source": "safetensors"
+    },
+    "AI-Sweden-Models/Llama-3-8B-instruct-Q3_K_M-gguf": {
+      "downloads_30d": 27,
+      "downloads_all_time": 757,
+      "parameters": 8030261248,
+      "parameters_source": "gguf"
+    },
+    "AI-Sweden-Models/Llama-3-8B-instruct-Q4_K_M-gguf": {
+      "downloads_30d": 181,
+      "downloads_all_time": 2459,
+      "parameters": 8030261248,
+      "parameters_source": "gguf"
+    },
+    "AI-Sweden-Models/Llama-3-8B-instruct-bf16-gguf": {
+      "downloads_30d": 65,
+      "downloads_all_time": 5145,
+      "parameters": 8030261248,
+      "parameters_source": "gguf"
+    },
+    "AI-Sweden-Models/Llama-3-8B-instruct-q8-gguf": {
+      "downloads_30d": 110,
+      "downloads_all_time": 5018,
+      "parameters": 8030261248,
+      "parameters_source": "gguf"
+    },
+    "AI-Sweden-Models/Llama-3-8B-q8-gguf": {
+      "downloads_30d": 16,
+      "downloads_all_time": 542,
+      "parameters": 8030261248,
+      "parameters_source": "gguf"
+    },
+    "AI-Sweden-Models/gpt-sw3-1.3b": {
+      "downloads_30d": 14,
+      "downloads_all_time": 222625,
+      "parameters": 1444532224,
+      "parameters_source": "safetensors"
+    },
+    "AI-Sweden-Models/gpt-sw3-1.3b-gguf": {
+      "downloads_30d": 0,
+      "downloads_all_time": 2452,
+      "parameters": 1474940928,
+      "parameters_source": "gguf"
+    },
+    "AI-Sweden-Models/gpt-sw3-1.3b-instruct": {
+      "downloads_30d": 0,
+      "downloads_all_time": 77928,
+      "parameters": 1444532224,
+      "parameters_source": "safetensors"
+    },
+    "AI-Sweden-Models/gpt-sw3-1.3b-instruct-gguf": {
+      "downloads_30d": 3,
+      "downloads_all_time": 3785,
+      "parameters": 1474940928,
+      "parameters_source": "gguf"
+    },
+    "AI-Sweden-Models/gpt-sw3-126m": {
+      "downloads_30d": 0,
+      "downloads_all_time": 805423,
+      "parameters": 186112512,
+      "parameters_source": "safetensors"
+    },
+    "AI-Sweden-Models/gpt-sw3-126m-gguf": {
+      "downloads_30d": 0,
+      "downloads_all_time": 2509,
+      "parameters": 184932864,
+      "parameters_source": "gguf"
+    },
+    "AI-Sweden-Models/gpt-sw3-126m-instruct": {
+      "downloads_30d": 6,
+      "downloads_all_time": 82691,
+      "parameters": 186112512,
+      "parameters_source": "safetensors"
+    },
+    "AI-Sweden-Models/gpt-sw3-126m-instruct-gguf": {
+      "downloads_30d": 0,
+      "downloads_all_time": 3139,
+      "parameters": 184932864,
+      "parameters_source": "gguf"
+    },
+    "AI-Sweden-Models/gpt-sw3-20b": {
+      "downloads_30d": 19,
+      "downloads_all_time": 74738,
+      "parameters": 20918423552,
+      "parameters_source": "safetensors"
+    },
+    "AI-Sweden-Models/gpt-sw3-20b-gguf": {
+      "downloads_30d": 0,
+      "downloads_all_time": 693,
+      "parameters": 20733874176,
+      "parameters_source": "gguf"
+    },
+    "AI-Sweden-Models/gpt-sw3-20b-instruct": {
+      "downloads_30d": 16,
+      "downloads_all_time": 63408,
+      "parameters": 20918423552,
+      "parameters_source": "safetensors"
+    },
+    "AI-Sweden-Models/gpt-sw3-20b-instruct-4bit-gptq": {
+      "downloads_30d": 13,
+      "downloads_all_time": 1461,
+      "parameters": 20340658176,
+      "parameters_source": "safetensors"
+    },
+    "AI-Sweden-Models/gpt-sw3-20b-instruct-gguf": {
+      "downloads_30d": 0,
+      "downloads_all_time": 1716,
+      "parameters": 20733874176,
+      "parameters_source": "gguf"
+    },
+    "AI-Sweden-Models/gpt-sw3-356m": {
+      "downloads_30d": 0,
+      "downloads_all_time": 259774,
+      "parameters": 470607872,
+      "parameters_source": "safetensors"
+    },
+    "AI-Sweden-Models/gpt-sw3-356m-gguf": {
+      "downloads_30d": 0,
+      "downloads_all_time": 2892,
+      "parameters": 435480576,
+      "parameters_source": "gguf"
+    },
+    "AI-Sweden-Models/gpt-sw3-356m-instruct": {
+      "downloads_30d": 0,
+      "downloads_all_time": 68804,
+      "parameters": 470607872,
+      "parameters_source": "safetensors"
+    },
+    "AI-Sweden-Models/gpt-sw3-356m-instruct-gguf": {
+      "downloads_30d": 0,
+      "downloads_all_time": 3041,
+      "parameters": 435480576,
+      "parameters_source": "gguf"
+    },
+    "AI-Sweden-Models/gpt-sw3-40b": {
+      "downloads_30d": 2,
+      "downloads_all_time": 58907,
+      "parameters": 39926513664,
+      "parameters_source": "safetensors"
+    },
+    "AI-Sweden-Models/gpt-sw3-40b-gguf": {
+      "downloads_30d": 0,
+      "downloads_all_time": 891,
+      "parameters": 39725187072,
+      "parameters_source": "gguf"
+    },
+    "AI-Sweden-Models/gpt-sw3-6.7b": {
+      "downloads_30d": 0,
+      "downloads_all_time": 68906,
+      "parameters": 7111057408,
+      "parameters_source": "safetensors"
+    },
+    "AI-Sweden-Models/gpt-sw3-6.7b-v2": {
+      "downloads_30d": 4,
+      "downloads_all_time": 179164,
+      "parameters": 7111057408,
+      "parameters_source": "safetensors"
+    },
+    "AI-Sweden-Models/gpt-sw3-6.7b-v2-gguf": {
+      "downloads_30d": 0,
+      "downloads_all_time": 3318,
+      "parameters": 6976839680,
+      "parameters_source": "gguf"
+    },
+    "AI-Sweden-Models/gpt-sw3-6.7b-v2-instruct": {
+      "downloads_30d": 0,
+      "downloads_all_time": 70058,
+      "parameters": 7111057408,
+      "parameters_source": "safetensors"
+    },
+    "AI-Sweden-Models/gpt-sw3-6.7b-v2-instruct-4bit-gptq": {
+      "downloads_30d": 0,
+      "downloads_all_time": 4484,
+      "parameters": null,
+      "parameters_source": null
+    },
+    "AI-Sweden-Models/gpt-sw3-6.7b-v2-instruct-gguf": {
+      "downloads_30d": 0,
+      "downloads_all_time": 5827,
+      "parameters": 6976839680,
+      "parameters_source": "gguf"
+    },
+    "AI-Sweden-Models/tyr": {
+      "downloads_30d": 111,
+      "downloads_all_time": 1017,
+      "parameters": 7241732096,
+      "parameters_source": "safetensors"
+    },
+    "Aleph-Alpha/Pharia-1-LLM-7B-control": {
+      "downloads_30d": 0,
+      "downloads_all_time": 0,
+      "parameters": null,
+      "parameters_source": null
+    },
+    "Aleph-Alpha/Pharia-1-LLM-7B-control-aligned": {
+      "downloads_30d": 0,
+      "downloads_all_time": 0,
+      "parameters": null,
+      "parameters_source": null
+    },
+    "Aleph-Alpha/Pharia-1-LLM-7B-control-aligned-hf": {
+      "downloads_30d": 103,
+      "downloads_all_time": 4124,
+      "parameters": 7041544704,
+      "parameters_source": "safetensors"
+    },
+    "Aleph-Alpha/Pharia-1-LLM-7B-control-hf": {
+      "downloads_30d": 250,
+      "downloads_all_time": 78176,
+      "parameters": 7041544704,
+      "parameters_source": "safetensors"
+    },
+    "AlmawaveLabs/Velvet-14B": {
+      "downloads_30d": 2904,
+      "downloads_all_time": 72647,
+      "parameters": 14080271360,
+      "parameters_source": "safetensors"
+    },
+    "AlmawaveLabs/Velvet-2B": {
+      "downloads_30d": 2733,
+      "downloads_all_time": 91403,
+      "parameters": 2223097856,
+      "parameters_source": "safetensors"
+    },
+    "AlmawaveLabs/Velvet2-3B": {
+      "downloads_30d": 133,
+      "downloads_all_time": 214,
+      "parameters": 3887792640,
+      "parameters_source": "safetensors"
+    },
+    "AlmawaveLabs/Velvet2-3B-Speech": {
+      "downloads_30d": 25,
+      "downloads_all_time": 225,
+      "parameters": 4553887744,
+      "parameters_source": "safetensors"
+    },
+    "AlmawaveLabs/Velvet2-3B-Vision": {
+      "downloads_30d": 63,
+      "downloads_all_time": 131,
+      "parameters": 4330374592,
+      "parameters_source": "safetensors"
+    },
+    "BSC-LT/ALIA-40b": {
+      "downloads_30d": 2108,
+      "downloads_all_time": 455725,
+      "parameters": 40433885184,
+      "parameters_source": "safetensors"
+    },
+    "BSC-LT/ALIA-40b-instruct-2601": {
+      "downloads_30d": 309,
+      "downloads_all_time": 31682,
+      "parameters": 40433885184,
+      "parameters_source": "safetensors"
+    },
+    "BSC-LT/ALIA-40b-instruct-2601-GGUF": {
+      "downloads_30d": 103,
+      "downloads_all_time": 1623,
+      "parameters": 40433885248,
+      "parameters_source": "gguf"
+    },
+    "BSC-LT/ALIA-40b-instruct-2605": {
+      "downloads_30d": 283,
+      "downloads_all_time": 3002,
+      "parameters": 40433885184,
+      "parameters_source": "safetensors"
+    },
+    "BSC-LT/ALIA-40b-instruct-2605-GGUF": {
+      "downloads_30d": 27,
+      "downloads_all_time": 208,
+      "parameters": 40433885248,
+      "parameters_source": "gguf"
+    },
+    "BSC-LT/ALIA-40b-instruct-2606": {
+      "downloads_30d": 1211,
+      "downloads_all_time": 10370,
+      "parameters": 40433885184,
+      "parameters_source": "safetensors"
+    },
+    "BSC-LT/ALIA-40b-instruct-2606-GGUF": {
+      "downloads_30d": 2998,
+      "downloads_all_time": 3252,
+      "parameters": 40433885248,
+      "parameters_source": "gguf"
+    },
+    "BSC-LT/Flor-6.3B-Instruct": {
+      "downloads_30d": 29,
+      "downloads_all_time": 341,
+      "parameters": 6247272448,
+      "parameters_source": "safetensors"
+    },
+    "BSC-LT/Flor-6.3B-Instruct-4096": {
+      "downloads_30d": 23,
+      "downloads_all_time": 320,
+      "parameters": 6247272448,
+      "parameters_source": "safetensors"
+    },
+    "BSC-LT/Salamandra-VL-7B-2512": {
+      "downloads_30d": 66,
+      "downloads_all_time": 2134,
+      "parameters": 8898196480,
+      "parameters_source": "safetensors"
+    },
+    "BSC-LT/salamandra-2b": {
+      "downloads_30d": 2889,
+      "downloads_all_time": 72153,
+      "parameters": 2253490176,
+      "parameters_source": "safetensors"
+    },
+    "BSC-LT/salamandra-2b-base-fp8": {
+      "downloads_30d": 28,
+      "downloads_all_time": 448,
+      "parameters": 2253997056,
+      "parameters_source": "safetensors"
+    },
+    "BSC-LT/salamandra-2b-base-gptq": {
+      "downloads_30d": 22,
+      "downloads_all_time": 679,
+      "parameters": 2253490176,
+      "parameters_source": "safetensors"
+    },
+    "BSC-LT/salamandra-2b-instruct": {
+      "downloads_30d": 2062,
+      "downloads_all_time": 81539,
+      "parameters": 2253490176,
+      "parameters_source": "safetensors"
+    },
+    "BSC-LT/salamandra-2b-instruct-aina-hack": {
+      "downloads_30d": 63,
+      "downloads_all_time": 1044,
+      "parameters": 2253490176,
+      "parameters_source": "safetensors"
+    },
+    "BSC-LT/salamandra-2b-instruct-fp8": {
+      "downloads_30d": 34,
+      "downloads_all_time": 598,
+      "parameters": 2253997056,
+      "parameters_source": "safetensors"
+    },
+    "BSC-LT/salamandra-2b-instruct-gptq": {
+      "downloads_30d": 22,
+      "downloads_all_time": 500,
+      "parameters": 2253490176,
+      "parameters_source": "safetensors"
+    },
+    "BSC-LT/salamandra-7b": {
+      "downloads_30d": 3819,
+      "downloads_all_time": 56167,
+      "parameters": 7768117248,
+      "parameters_source": "safetensors"
+    },
+    "BSC-LT/salamandra-7b-base-fp8": {
+      "downloads_30d": 35,
+      "downloads_all_time": 456,
+      "parameters": 7769280512,
+      "parameters_source": "safetensors"
+    },
+    "BSC-LT/salamandra-7b-base-gptq": {
+      "downloads_30d": 36,
+      "downloads_all_time": 487,
+      "parameters": 7768117248,
+      "parameters_source": "safetensors"
+    },
+    "BSC-LT/salamandra-7b-instruct": {
+      "downloads_30d": 24077,
+      "downloads_all_time": 736950,
+      "parameters": 7768117248,
+      "parameters_source": "safetensors"
+    },
+    "BSC-LT/salamandra-7b-instruct-2606": {
+      "downloads_30d": 1502,
+      "downloads_all_time": 14406,
+      "parameters": 7768117248,
+      "parameters_source": "safetensors"
+    },
+    "BSC-LT/salamandra-7b-instruct-aina-hack": {
+      "downloads_30d": 37,
+      "downloads_all_time": 760,
+      "parameters": 7768117248,
+      "parameters_source": "safetensors"
+    },
+    "BSC-LT/salamandra-7b-instruct-fp8": {
+      "downloads_30d": 54,
+      "downloads_all_time": 1110,
+      "parameters": 7769280512,
+      "parameters_source": "safetensors"
+    },
+    "BSC-LT/salamandra-7b-instruct-gptq": {
+      "downloads_30d": 25,
+      "downloads_all_time": 1446,
+      "parameters": 7768117248,
+      "parameters_source": "safetensors"
+    },
+    "BSC-LT/salamandra-7b-vision": {
+      "downloads_30d": 39,
+      "downloads_all_time": 3742,
+      "parameters": 8187373088,
+      "parameters_source": "safetensors"
+    },
+    "CYFRAGOVPL/Llama-PLLuM-70B-base-2412": {
+      "downloads_30d": 30,
+      "downloads_all_time": 1336,
+      "parameters": 70553706496,
+      "parameters_source": "safetensors"
+    },
+    "CYFRAGOVPL/Llama-PLLuM-70B-base-2508": {
+      "downloads_30d": 29,
+      "downloads_all_time": 325,
+      "parameters": 70553706496,
+      "parameters_source": "safetensors"
+    },
+    "CYFRAGOVPL/Llama-PLLuM-70B-chat-2412": {
+      "downloads_30d": 42,
+      "downloads_all_time": 11640,
+      "parameters": 70553739264,
+      "parameters_source": "safetensors"
+    },
+    "CYFRAGOVPL/Llama-PLLuM-70B-chat-2508": {
+      "downloads_30d": 30,
+      "downloads_all_time": 1683,
+      "parameters": 70553788416,
+      "parameters_source": "safetensors"
+    },
+    "CYFRAGOVPL/Llama-PLLuM-70B-chat-2512": {
+      "downloads_30d": 136,
+      "downloads_all_time": 8541,
+      "parameters": 70553755648,
+      "parameters_source": "safetensors"
+    },
+    "CYFRAGOVPL/Llama-PLLuM-70B-instruct-2412": {
+      "downloads_30d": 42,
+      "downloads_all_time": 25862,
+      "parameters": 70553739264,
+      "parameters_source": "safetensors"
+    },
+    "CYFRAGOVPL/Llama-PLLuM-70B-instruct-2508": {
+      "downloads_30d": 25,
+      "downloads_all_time": 3151,
+      "parameters": 70553788416,
+      "parameters_source": "safetensors"
+    },
+    "CYFRAGOVPL/Llama-PLLuM-70B-instruct-2512": {
+      "downloads_30d": 79,
+      "downloads_all_time": 4399,
+      "parameters": 70553755648,
+      "parameters_source": "safetensors"
+    },
+    "CYFRAGOVPL/Llama-PLLuM-8B-base-2412": {
+      "downloads_30d": 86,
+      "downloads_all_time": 13284,
+      "parameters": 8030261248,
+      "parameters_source": "safetensors"
+    },
+    "CYFRAGOVPL/Llama-PLLuM-8B-base-2508": {
+      "downloads_30d": 36,
+      "downloads_all_time": 1487,
+      "parameters": 8030261248,
+      "parameters_source": "safetensors"
+    },
+    "CYFRAGOVPL/Llama-PLLuM-8B-base-2512": {
+      "downloads_30d": 48,
+      "downloads_all_time": 545,
+      "parameters": 8030261248,
+      "parameters_source": "safetensors"
+    },
+    "CYFRAGOVPL/Llama-PLLuM-8B-chat-2412": {
+      "downloads_30d": 119,
+      "downloads_all_time": 18757,
+      "parameters": 8030277632,
+      "parameters_source": "safetensors"
+    },
+    "CYFRAGOVPL/Llama-PLLuM-8B-chat-2512": {
+      "downloads_30d": 90,
+      "downloads_all_time": 1626,
+      "parameters": 266240,
+      "parameters_source": "safetensors"
+    },
+    "CYFRAGOVPL/Llama-PLLuM-8B-instruct-2412": {
+      "downloads_30d": 67,
+      "downloads_all_time": 38810,
+      "parameters": 8030277632,
+      "parameters_source": "safetensors"
+    },
+    "CYFRAGOVPL/Llama-PLLuM-8B-instruct-2512": {
+      "downloads_30d": 222,
+      "downloads_all_time": 2615,
+      "parameters": 8030285824,
+      "parameters_source": "safetensors"
+    },
+    "CYFRAGOVPL/PLLuM-12B-base-2412": {
+      "downloads_30d": 75,
+      "downloads_all_time": 1316,
+      "parameters": 12247782400,
+      "parameters_source": "safetensors"
+    },
+    "CYFRAGOVPL/PLLuM-12B-base-2508": {
+      "downloads_30d": 40,
+      "downloads_all_time": 410,
+      "parameters": 12247782400,
+      "parameters_source": "safetensors"
+    },
+    "CYFRAGOVPL/PLLuM-12B-base-2512": {
+      "downloads_30d": 151,
+      "downloads_all_time": 2224,
+      "parameters": 12247782400,
+      "parameters_source": "safetensors"
+    },
+    "CYFRAGOVPL/PLLuM-12B-chat-2412": {
+      "downloads_30d": 1503,
+      "downloads_all_time": 41815,
+      "parameters": 12247782400,
+      "parameters_source": "safetensors"
+    },
+    "CYFRAGOVPL/PLLuM-12B-chat-2512": {
+      "downloads_30d": 402,
+      "downloads_all_time": 38705,
+      "parameters": 414720,
+      "parameters_source": "safetensors"
+    },
+    "CYFRAGOVPL/PLLuM-12B-instruct-2412": {
+      "downloads_30d": 93,
+      "downloads_all_time": 105385,
+      "parameters": 12247782400,
+      "parameters_source": "safetensors"
+    },
+    "CYFRAGOVPL/PLLuM-12B-instruct-2512": {
+      "downloads_30d": 322,
+      "downloads_all_time": 4587,
+      "parameters": 12247782400,
+      "parameters_source": "safetensors"
+    },
+    "CYFRAGOVPL/PLLuM-12B-nc-base-2412": {
+      "downloads_30d": 1,
+      "downloads_all_time": 422,
+      "parameters": 12247782400,
+      "parameters_source": "safetensors"
+    },
+    "CYFRAGOVPL/PLLuM-12B-nc-chat-2412": {
+      "downloads_30d": 15,
+      "downloads_all_time": 30150,
+      "parameters": 12247782400,
+      "parameters_source": "safetensors"
+    },
+    "CYFRAGOVPL/PLLuM-12B-nc-instruct-2412": {
+      "downloads_30d": 7,
+      "downloads_all_time": 2337,
+      "parameters": 12247782400,
+      "parameters_source": "safetensors"
+    },
+    "CYFRAGOVPL/PLLuM-12b-nc-base-2507": {
+      "downloads_30d": 0,
+      "downloads_all_time": 20,
+      "parameters": 12247782400,
+      "parameters_source": "safetensors"
+    },
+    "CYFRAGOVPL/PLLuM-12b-nc-chat-2507": {
+      "downloads_30d": 0,
+      "downloads_all_time": 4245,
+      "parameters": 12247802880,
+      "parameters_source": "safetensors"
+    },
+    "CYFRAGOVPL/PLLuM-12b-nc-instruct-2507": {
+      "downloads_30d": 5,
+      "downloads_all_time": 1911,
+      "parameters": 12247802880,
+      "parameters_source": "safetensors"
+    },
+    "CYFRAGOVPL/PLLuM-4B-base-2512": {
+      "downloads_30d": 50,
+      "downloads_all_time": 1199,
+      "parameters": 4300079472,
+      "parameters_source": "safetensors"
+    },
+    "CYFRAGOVPL/PLLuM-4B-chat-2512": {
+      "downloads_30d": 421,
+      "downloads_all_time": 3604,
+      "parameters": 4299923312,
+      "parameters_source": "safetensors"
+    },
+    "CYFRAGOVPL/PLLuM-4B-instruct-2512": {
+      "downloads_30d": 142,
+      "downloads_all_time": 5383,
+      "parameters": 4299923312,
+      "parameters_source": "safetensors"
+    },
+    "CYFRAGOVPL/PLLuM-8x7B-base-2412": {
+      "downloads_30d": 31,
+      "downloads_all_time": 640,
+      "parameters": 46702792704,
+      "parameters_source": "safetensors"
+    },
+    "CYFRAGOVPL/PLLuM-8x7B-chat-2412": {
+      "downloads_30d": 93,
+      "downloads_all_time": 9002,
+      "parameters": 46702817280,
+      "parameters_source": "safetensors"
+    },
+    "CYFRAGOVPL/PLLuM-8x7B-instruct-2412": {
+      "downloads_30d": 41,
+      "downloads_all_time": 7768,
+      "parameters": 46702817280,
+      "parameters_source": "safetensors"
+    },
+    "CYFRAGOVPL/PLLuM-8x7B-nc-base-2412": {
+      "downloads_30d": 0,
+      "downloads_all_time": 302,
+      "parameters": 46702792704,
+      "parameters_source": "safetensors"
+    },
+    "CYFRAGOVPL/PLLuM-8x7B-nc-chat-2412": {
+      "downloads_30d": 0,
+      "downloads_all_time": 5791,
+      "parameters": 46702817280,
+      "parameters_source": "safetensors"
+    },
+    "CYFRAGOVPL/PLLuM-8x7B-nc-instruct-2412": {
+      "downloads_30d": 0,
+      "downloads_all_time": 5102,
+      "parameters": 46702817280,
+      "parameters_source": "safetensors"
+    },
+    "INSAIT-Institute/BgGPT-7B-Instruct-v0.1": {
+      "downloads_30d": 84,
+      "downloads_all_time": 13162,
+      "parameters": 7290884096,
+      "parameters_source": "safetensors"
+    },
+    "INSAIT-Institute/BgGPT-7B-Instruct-v0.1-GGUF": {
+      "downloads_30d": 189,
+      "downloads_all_time": 3782,
+      "parameters": 7290884096,
+      "parameters_source": "gguf"
+    },
+    "INSAIT-Institute/BgGPT-7B-Instruct-v0.2": {
+      "downloads_30d": 194,
+      "downloads_all_time": 105438,
+      "parameters": 7290884096,
+      "parameters_source": "safetensors"
+    },
+    "INSAIT-Institute/BgGPT-7B-Instruct-v0.2-GGUF": {
+      "downloads_30d": 164,
+      "downloads_all_time": 7398,
+      "parameters": 7290884096,
+      "parameters_source": "gguf"
+    },
+    "INSAIT-Institute/BgGPT-Gemma-2-2.6B-IT-v1.0": {
+      "downloads_30d": 104,
+      "downloads_all_time": 15260,
+      "parameters": 2614341888,
+      "parameters_source": "safetensors"
+    },
+    "INSAIT-Institute/BgGPT-Gemma-2-2.6B-IT-v1.0-GGUF": {
+      "downloads_30d": 358,
+      "downloads_all_time": 7383,
+      "parameters": 2614341888,
+      "parameters_source": "gguf"
+    },
+    "INSAIT-Institute/BgGPT-Gemma-2-27B-IT-v1.0": {
+      "downloads_30d": 138,
+      "downloads_all_time": 5576,
+      "parameters": 27227128320,
+      "parameters_source": "safetensors"
+    },
+    "INSAIT-Institute/BgGPT-Gemma-2-27B-IT-v1.0-GGUF": {
+      "downloads_30d": 152,
+      "downloads_all_time": 6951,
+      "parameters": 27227128320,
+      "parameters_source": "gguf"
+    },
+    "INSAIT-Institute/BgGPT-Gemma-2-9B-IT-v1.0": {
+      "downloads_30d": 104,
+      "downloads_all_time": 18851,
+      "parameters": 9241705984,
+      "parameters_source": "safetensors"
+    },
+    "INSAIT-Institute/BgGPT-Gemma-2-9B-IT-v1.0-GGUF": {
+      "downloads_30d": 294,
+      "downloads_all_time": 9538,
+      "parameters": 9241705984,
+      "parameters_source": "gguf"
+    },
+    "INSAIT-Institute/BgGPT-Gemma-3-12B-IT": {
+      "downloads_30d": 142,
+      "downloads_all_time": 214002,
+      "parameters": 12187325040,
+      "parameters_source": "safetensors"
+    },
+    "INSAIT-Institute/BgGPT-Gemma-3-12B-IT-GGUF": {
+      "downloads_30d": 468,
+      "downloads_all_time": 3998,
+      "parameters": 11766034176,
+      "parameters_source": "gguf"
+    },
+    "INSAIT-Institute/BgGPT-Gemma-3-12B-IT-GPTQ-W4A16": {
+      "downloads_30d": 33,
+      "downloads_all_time": 1812,
+      "parameters": 3864663312,
+      "parameters_source": "safetensors"
+    },
+    "INSAIT-Institute/BgGPT-Gemma-3-27B-IT": {
+      "downloads_30d": 211,
+      "downloads_all_time": 7201,
+      "parameters": 27432406640,
+      "parameters_source": "safetensors"
+    },
+    "INSAIT-Institute/BgGPT-Gemma-3-27B-IT-GGUF": {
+      "downloads_30d": 3092,
+      "downloads_all_time": 16132,
+      "parameters": 27009346304,
+      "parameters_source": "gguf"
+    },
+    "INSAIT-Institute/BgGPT-Gemma-3-27B-IT-GPTQ-W4A16": {
+      "downloads_30d": 152,
+      "downloads_all_time": 2612,
+      "parameters": 6643458516,
+      "parameters_source": "safetensors"
+    },
+    "INSAIT-Institute/BgGPT-Gemma-3-4B-IT": {
+      "downloads_30d": 253,
+      "downloads_all_time": 6947,
+      "parameters": 4300079472,
+      "parameters_source": "safetensors"
+    },
+    "INSAIT-Institute/BgGPT-Gemma-3-4B-IT-GGUF": {
+      "downloads_30d": 1409,
+      "downloads_all_time": 4901,
+      "parameters": 3880263168,
+      "parameters_source": "gguf"
+    },
+    "INSAIT-Institute/BgGPT-Gemma-3-4B-IT-GPTQ-W4A16": {
+      "downloads_30d": 32,
+      "downloads_all_time": 4572,
+      "parameters": 4325147468,
+      "parameters_source": "safetensors"
+    },
+    "INSAIT-Institute/MamayLM-Gemma-2-9B-IT-v0.1": {
+      "downloads_30d": 147,
+      "downloads_all_time": 14496,
+      "parameters": 9241705984,
+      "parameters_source": "safetensors"
+    },
+    "INSAIT-Institute/MamayLM-Gemma-2-9B-IT-v0.1-GGUF": {
+      "downloads_30d": 183,
+      "downloads_all_time": 8007,
+      "parameters": 9241705984,
+      "parameters_source": "gguf"
+    },
+    "INSAIT-Institute/MamayLM-Gemma-3-12B-IT-v1.0": {
+      "downloads_30d": 567,
+      "downloads_all_time": 40116,
+      "parameters": 12187325040,
+      "parameters_source": "safetensors"
+    },
+    "INSAIT-Institute/MamayLM-Gemma-3-12B-IT-v1.0-GGUF": {
+      "downloads_30d": 307,
+      "downloads_all_time": 5806,
+      "parameters": 11766034176,
+      "parameters_source": "gguf"
+    },
+    "INSAIT-Institute/MamayLM-Gemma-3-12B-IT-v2.0": {
+      "downloads_30d": 663,
+      "downloads_all_time": 17865,
+      "parameters": 12187325040,
+      "parameters_source": "safetensors"
+    },
+    "INSAIT-Institute/MamayLM-Gemma-3-12B-IT-v2.0-GGUF": {
+      "downloads_30d": 2531,
+      "downloads_all_time": 5800,
+      "parameters": 11766034176,
+      "parameters_source": "gguf"
+    },
+    "INSAIT-Institute/MamayLM-Gemma-3-27B-IT-v2.0": {
+      "downloads_30d": 150,
+      "downloads_all_time": 3868,
+      "parameters": 27432406640,
+      "parameters_source": "safetensors"
+    },
+    "INSAIT-Institute/MamayLM-Gemma-3-27B-IT-v2.0-FP8-dynamic": {
+      "downloads_30d": 45,
+      "downloads_all_time": 2809,
+      "parameters": 28842037282,
+      "parameters_source": "safetensors"
+    },
+    "INSAIT-Institute/MamayLM-Gemma-3-27B-IT-v2.0-GGUF": {
+      "downloads_30d": 1300,
+      "downloads_all_time": 4095,
+      "parameters": 27009346304,
+      "parameters_source": "gguf"
+    },
+    "INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0": {
+      "downloads_30d": 1535,
+      "downloads_all_time": 19108,
+      "parameters": 4300079472,
+      "parameters_source": "safetensors"
+    },
+    "INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0-GGUF": {
+      "downloads_30d": 2171,
+      "downloads_all_time": 7265,
+      "parameters": 3880263168,
+      "parameters_source": "gguf"
+    },
+    "LeoLM/leo-hessianai-13b": {
+      "downloads_30d": 69,
+      "downloads_all_time": 73213,
+      "parameters": null,
+      "parameters_source": null
+    },
+    "LeoLM/leo-hessianai-13b-chat": {
+      "downloads_30d": 109,
+      "downloads_all_time": 32110,
+      "parameters": null,
+      "parameters_source": null
+    },
+    "LeoLM/leo-hessianai-13b-chat-bilingual": {
+      "downloads_30d": 26,
+      "downloads_all_time": 2185,
+      "parameters": null,
+      "parameters_source": null
+    },
+    "LeoLM/leo-hessianai-70b": {
+      "downloads_30d": 31,
+      "downloads_all_time": 9970,
+      "parameters": 68976648192,
+      "parameters_source": "safetensors"
+    },
+    "LeoLM/leo-hessianai-70b-chat": {
+      "downloads_30d": 90,
+      "downloads_all_time": 9870,
+      "parameters": null,
+      "parameters_source": null
+    },
+    "LeoLM/leo-hessianai-7b": {
+      "downloads_30d": 565,
+      "downloads_all_time": 315684,
+      "parameters": null,
+      "parameters_source": null
+    },
+    "LeoLM/leo-hessianai-7b-chat": {
+      "downloads_30d": 524,
+      "downloads_all_time": 418833,
+      "parameters": null,
+      "parameters_source": null
+    },
+    "LeoLM/leo-hessianai-7b-chat-bilingual": {
+      "downloads_30d": 128,
+      "downloads_all_time": 68906,
+      "parameters": null,
+      "parameters_source": null
+    },
+    "LeoLM/leo-mistral-hessianai-7b": {
+      "downloads_30d": 203,
+      "downloads_all_time": 88310,
+      "parameters": null,
+      "parameters_source": null
+    },
+    "LeoLM/leo-mistral-hessianai-7b-chat": {
+      "downloads_30d": 91,
+      "downloads_all_time": 145587,
+      "parameters": null,
+      "parameters_source": null
+    },
+    "LumiOpen/Llama-Poro-2-70B-Instruct": {
+      "downloads_30d": 579,
+      "downloads_all_time": 38532,
+      "parameters": 70553706496,
+      "parameters_source": "safetensors"
+    },
+    "LumiOpen/Llama-Poro-2-70B-SFT": {
+      "downloads_30d": 40,
+      "downloads_all_time": 872,
+      "parameters": 70553706496,
+      "parameters_source": "safetensors"
+    },
+    "LumiOpen/Llama-Poro-2-70B-base": {
+      "downloads_30d": 44,
+      "downloads_all_time": 2178,
+      "parameters": 70553706496,
+      "parameters_source": "safetensors"
+    },
+    "LumiOpen/Llama-Poro-2-8B-Instruct": {
+      "downloads_30d": 4144,
+      "downloads_all_time": 37735,
+      "parameters": 8030261248,
+      "parameters_source": "safetensors"
+    },
+    "LumiOpen/Llama-Poro-2-8B-Long-Base": {
+      "downloads_30d": 40,
+      "downloads_all_time": 188,
+      "parameters": null,
+      "parameters_source": null
+    },
+    "LumiOpen/Llama-Poro-2-8B-Long-Instruct": {
+      "downloads_30d": 104,
+      "downloads_all_time": 603,
+      "parameters": 8030261248,
+      "parameters_source": "safetensors"
+    },
+    "LumiOpen/Llama-Poro-2-8B-Long-Math-Reasoning-RL-Preview": {
+      "downloads_30d": 47,
+      "downloads_all_time": 1025,
+      "parameters": 8031309824,
+      "parameters_source": "safetensors"
+    },
+    "LumiOpen/Llama-Poro-2-8B-Long-Math-Reasoning-SFT-Preview": {
+      "downloads_30d": 38,
+      "downloads_all_time": 1497,
+      "parameters": null,
+      "parameters_source": null
+    },
+    "LumiOpen/Llama-Poro-2-8B-SFT": {
+      "downloads_30d": 35,
+      "downloads_all_time": 1889,
+      "parameters": 8030261248,
+      "parameters_source": "safetensors"
+    },
+    "LumiOpen/Llama-Poro-2-8B-base": {
+      "downloads_30d": 775,
+      "downloads_all_time": 17271,
+      "parameters": 8030261248,
+      "parameters_source": "safetensors"
+    },
+    "LumiOpen/Poro-34B": {
+      "downloads_30d": 633,
+      "downloads_all_time": 195293,
+      "parameters": 34216949760,
+      "parameters_source": "safetensors"
+    },
+    "LumiOpen/Poro-34B-chat": {
+      "downloads_30d": 563,
+      "downloads_all_time": 30280,
+      "parameters": 34216949760,
+      "parameters_source": "safetensors"
+    },
+    "LumiOpen/Poro-34B-chat-GGUF": {
+      "downloads_30d": 71,
+      "downloads_all_time": 5978,
+      "parameters": 35134453760,
+      "parameters_source": "gguf"
+    },
+    "LumiOpen/Poro-34B-chat-OpenAssistant": {
+      "downloads_30d": 20,
+      "downloads_all_time": 427,
+      "parameters": 34216949760,
+      "parameters_source": "safetensors"
+    },
+    "LumiOpen/Viking-13B": {
+      "downloads_30d": 582,
+      "downloads_all_time": 35155,
+      "parameters": 14030361600,
+      "parameters_source": "safetensors"
+    },
+    "LumiOpen/Viking-33B": {
+      "downloads_30d": 605,
+      "downloads_all_time": 32361,
+      "parameters": 33119034368,
+      "parameters_source": "safetensors"
+    },
+    "LumiOpen/Viking-7B": {
+      "downloads_30d": 760,
+      "downloads_all_time": 57526,
+      "parameters": 7550013440,
+      "parameters_source": "safetensors"
+    },
+    "NorwAI/NorwAI-Llama2-7B": {
+      "downloads_30d": 0,
+      "downloads_all_time": 65548,
+      "parameters": 7033270272,
+      "parameters_source": "safetensors"
+    },
+    "NorwAI/NorwAI-Magistral-24B-reasoning": {
+      "downloads_30d": 48,
+      "downloads_all_time": 547909,
+      "parameters": 23850910720,
+      "parameters_source": "safetensors"
+    },
+    "NorwAI/NorwAI-Mistral-7B": {
+      "downloads_30d": 0,
+      "downloads_all_time": 43603,
+      "parameters": 7536586752,
+      "parameters_source": "safetensors"
+    },
+    "NorwAI/NorwAI-Mistral-7B-instruct": {
+      "downloads_30d": 121,
+      "downloads_all_time": 66967,
+      "parameters": 7536586752,
+      "parameters_source": "safetensors"
+    },
+    "NorwAI/NorwAI-Mistral-7B-pretrain": {
+      "downloads_30d": 0,
+      "downloads_all_time": 1197,
+      "parameters": 7536586752,
+      "parameters_source": "safetensors"
+    },
+    "NorwAI/NorwAI-Mixtral-8x7B": {
+      "downloads_30d": 3,
+      "downloads_all_time": 1522,
+      "parameters": 46997647360,
+      "parameters_source": "safetensors"
+    },
+    "NorwAI/NorwAI-Mixtral-8x7B-instruct": {
+      "downloads_30d": 0,
+      "downloads_all_time": 653,
+      "parameters": 46997647360,
+      "parameters_source": "safetensors"
+    },
+    "OPI-PG/Qra-13b": {
+      "downloads_30d": 1751,
+      "downloads_all_time": 149211,
+      "parameters": 13015864320,
+      "parameters_source": "safetensors"
+    },
+    "OPI-PG/Qra-1b": {
+      "downloads_30d": 1841,
+      "downloads_all_time": 161852,
+      "parameters": 1100048384,
+      "parameters_source": "safetensors"
+    },
+    "OPI-PG/Qra-7b": {
+      "downloads_30d": 1777,
+      "downloads_all_time": 188516,
+      "parameters": 6738415616,
+      "parameters_source": "safetensors"
+    },
+    "PleIAs/Baguettotron": {
+      "downloads_30d": 1414,
+      "downloads_all_time": 37530,
+      "parameters": 320956992,
+      "parameters_source": "safetensors"
+    },
+    "PleIAs/Baguettotron-GGUF": {
+      "downloads_30d": 3479,
+      "downloads_all_time": 11342,
+      "parameters": 320956992,
+      "parameters_source": "gguf"
+    },
+    "PleIAs/Baguettotron-MoE": {
+      "downloads_30d": 401,
+      "downloads_all_time": 860,
+      "parameters": 13290474240,
+      "parameters_source": "safetensors"
+    },
+    "PleIAs/Monad": {
+      "downloads_30d": 4139,
+      "downloads_all_time": 41915,
+      "parameters": 56656128,
+      "parameters_source": "safetensors"
+    },
+    "PleIAs/Pleias-1.2b-Preview": {
+      "downloads_30d": 2269,
+      "downloads_all_time": 418245,
+      "parameters": 1195468800,
+      "parameters_source": "safetensors"
+    },
+    "PleIAs/Pleias-350m-Preview": {
+      "downloads_30d": 2402,
+      "downloads_all_time": 421790,
+      "parameters": 353424384,
+      "parameters_source": "safetensors"
+    },
+    "PleIAs/Pleias-3b-Preview": {
+      "downloads_30d": 2267,
+      "downloads_all_time": 403095,
+      "parameters": 3211926528,
+      "parameters_source": "safetensors"
+    },
+    "PleIAs/baguettotron-600m": {
+      "downloads_30d": 778,
+      "downloads_all_time": 2356,
+      "parameters": 608273408,
+      "parameters_source": "safetensors"
+    },
+    "Soofi-Project/Soofi-S-Base": {
+      "downloads_30d": 8,
+      "downloads_all_time": 1517,
+      "parameters": 31577937344,
+      "parameters_source": "safetensors"
+    },
+    "Soofi-Project/Soofi-S-Base-Megatron": {
+      "downloads_30d": 0,
+      "downloads_all_time": 0,
+      "parameters": null,
+      "parameters_source": null
+    },
+    "Soofi-Project/Soofi-S-Instruct-Preview": {
+      "downloads_30d": 50,
+      "downloads_all_time": 5869,
+      "parameters": 31577937344,
+      "parameters_source": "safetensors"
+    },
+    "Soofi-Project/Soofi-S-Instruct-Preview-EntQuant-2bit": {
+      "downloads_30d": 0,
+      "downloads_all_time": 65,
+      "parameters": 11567668736,
+      "parameters_source": "safetensors"
+    },
+    "Soofi-Project/Soofi-S-Instruct-Preview-EntQuant-3bit": {
+      "downloads_30d": 24,
+      "downloads_all_time": 24,
+      "parameters": 14284662560,
+      "parameters_source": "safetensors"
+    },
+    "Soofi-Project/Soofi-S-Instruct-Preview-EntQuant-4bit": {
+      "downloads_30d": 0,
+      "downloads_all_time": 35,
+      "parameters": 17168769616,
+      "parameters_source": "safetensors"
+    },
+    "Soofi-Project/Soofi-S-Instruct-Preview-FP8": {
+      "downloads_30d": 48,
+      "downloads_all_time": 1346,
+      "parameters": 31577940288,
+      "parameters_source": "safetensors"
+    },
+    "Soofi-Project/Soofi-S-Instruct-Preview-GGUF": {
+      "downloads_30d": 0,
+      "downloads_all_time": 249,
+      "parameters": 31577940288,
+      "parameters_source": "gguf"
+    },
+    "Soofi-Project/Soofi-S-Isar-Preview": {
+      "downloads_30d": 63123,
+      "downloads_all_time": 74725,
+      "parameters": 31577937344,
+      "parameters_source": "safetensors"
+    },
+    "Soofi-Project/Soofi-S-Isar-Preview-EntQuant-2bit": {
+      "downloads_30d": 0,
+      "downloads_all_time": 23,
+      "parameters": 11564387336,
+      "parameters_source": "safetensors"
+    },
+    "Soofi-Project/Soofi-S-Isar-Preview-EntQuant-3bit": {
+      "downloads_30d": 0,
+      "downloads_all_time": 25,
+      "parameters": 14274642640,
+      "parameters_source": "safetensors"
+    },
+    "Soofi-Project/Soofi-S-Isar-Preview-EntQuant-4bit": {
+      "downloads_30d": 2,
+      "downloads_all_time": 40,
+      "parameters": 17154864560,
+      "parameters_source": "safetensors"
+    },
+    "Soofi-Project/Soofi-S-Isar-Preview-FP8": {
+      "downloads_30d": 3,
+      "downloads_all_time": 686,
+      "parameters": 31591508800,
+      "parameters_source": "safetensors"
+    },
+    "Soofi-Project/Soofi-S-Isar-Preview-GGUF": {
+      "downloads_30d": 0,
+      "downloads_all_time": 90,
+      "parameters": 31577940288,
+      "parameters_source": "gguf"
+    },
+    "Soofi-Project/Soofi-S-Rhine-Preview": {
+      "downloads_30d": 337,
+      "downloads_all_time": 2643,
+      "parameters": 31577937344,
+      "parameters_source": "safetensors"
+    },
+    "Soofi-Project/Soofi-S-Rhine-Preview-EntQuant-2bit": {
+      "downloads_30d": 0,
+      "downloads_all_time": 22,
+      "parameters": 11570047104,
+      "parameters_source": "safetensors"
+    },
+    "Soofi-Project/Soofi-S-Rhine-Preview-EntQuant-3bit": {
+      "downloads_30d": 17,
+      "downloads_all_time": 17,
+      "parameters": 14274150344,
+      "parameters_source": "safetensors"
+    },
+    "Soofi-Project/Soofi-S-Rhine-Preview-EntQuant-4bit": {
+      "downloads_30d": 0,
+      "downloads_all_time": 35,
+      "parameters": 17156056240,
+      "parameters_source": "safetensors"
+    },
+    "Soofi-Project/Soofi-S-Rhine-Preview-FP8": {
+      "downloads_30d": 7,
+      "downloads_all_time": 395,
+      "parameters": 31591508800,
+      "parameters_source": "safetensors"
+    },
+    "Soofi-Project/Soofi-S-Rhine-Preview-GGUF": {
+      "downloads_30d": 0,
+      "downloads_all_time": 234,
+      "parameters": 31577940288,
+      "parameters_source": "gguf"
+    },
+    "TildeAI/TildeOpen-30b": {
+      "downloads_30d": 2839,
+      "downloads_all_time": 105092,
+      "parameters": 30677882880,
+      "parameters_source": "safetensors"
+    },
+    "TildeAI/TildeOpen-30b-64k": {
+      "downloads_30d": 504,
+      "downloads_all_time": 4168,
+      "parameters": 30677882880,
+      "parameters_source": "safetensors"
+    },
+    "Voicelab/trurl-2-13b": {
+      "downloads_30d": 50,
+      "downloads_all_time": 66915,
+      "parameters": null,
+      "parameters_source": null
+    },
+    "Voicelab/trurl-2-13b-8bit": {
+      "downloads_30d": 90,
+      "downloads_all_time": 1456,
+      "parameters": null,
+      "parameters_source": null
+    },
+    "Voicelab/trurl-2-13b-academic": {
+      "downloads_30d": 1797,
+      "downloads_all_time": 291936,
+      "parameters": null,
+      "parameters_source": null
+    },
+    "Voicelab/trurl-2-7b": {
+      "downloads_30d": 1775,
+      "downloads_all_time": 303015,
+      "parameters": null,
+      "parameters_source": null
+    },
+    "Voicelab/trurl-2-7b-8bit": {
+      "downloads_30d": 19,
+      "downloads_all_time": 2176,
+      "parameters": 6739785728,
+      "parameters_source": "safetensors"
+    },
+    "cjvt/GaMS-1B": {
+      "downloads_30d": 468,
+      "downloads_all_time": 8173,
+      "parameters": 1540481024,
+      "parameters_source": "safetensors"
+    },
+    "cjvt/GaMS-1B-Chat": {
+      "downloads_30d": 44,
+      "downloads_all_time": 5877,
+      "parameters": 1540481024,
+      "parameters_source": "safetensors"
+    },
+    "cjvt/GaMS-27B": {
+      "downloads_30d": 60,
+      "downloads_all_time": 653,
+      "parameters": 27227128320,
+      "parameters_source": "safetensors"
+    },
+    "cjvt/GaMS-27B-Instruct": {
+      "downloads_30d": 29,
+      "downloads_all_time": 33428,
+      "parameters": 27227128320,
+      "parameters_source": "safetensors"
+    },
+    "cjvt/GaMS-27B-Instruct-Nemotron": {
+      "downloads_30d": 320,
+      "downloads_all_time": 4220,
+      "parameters": 27227128320,
+      "parameters_source": "safetensors"
+    },
+    "cjvt/GaMS-2B": {
+      "downloads_30d": 51,
+      "downloads_all_time": 5900,
+      "parameters": 3204165888,
+      "parameters_source": "safetensors"
+    },
+    "cjvt/GaMS-2B-Instruct": {
+      "downloads_30d": 346,
+      "downloads_all_time": 15310,
+      "parameters": 2614341888,
+      "parameters_source": "safetensors"
+    },
+    "cjvt/GaMS-9B": {
+      "downloads_30d": 50,
+      "downloads_all_time": 5598,
+      "parameters": 9241705984,
+      "parameters_source": "safetensors"
+    },
+    "cjvt/GaMS-9B-Instruct": {
+      "downloads_30d": 1794,
+      "downloads_all_time": 43726,
+      "parameters": 9241705984,
+      "parameters_source": "safetensors"
+    },
+    "cjvt/GaMS-9B-Instruct-Lex": {
+      "downloads_30d": 13,
+      "downloads_all_time": 251,
+      "parameters": 9241705984,
+      "parameters_source": "safetensors"
+    },
+    "cjvt/GaMS-9B-Instruct-Nemotron": {
+      "downloads_30d": 107,
+      "downloads_all_time": 4134,
+      "parameters": 9241705984,
+      "parameters_source": "safetensors"
+    },
+    "cjvt/GaMS2-27B": {
+      "downloads_30d": 50,
+      "downloads_all_time": 1308,
+      "parameters": 852480,
+      "parameters_source": "safetensors"
+    },
+    "cjvt/GaMS2-27B-Instruct": {
+      "downloads_30d": 45,
+      "downloads_all_time": 566,
+      "parameters": 852480,
+      "parameters_source": "safetensors"
+    },
+    "cjvt/GaMS3-12B": {
+      "downloads_30d": 474,
+      "downloads_all_time": 5891,
+      "parameters": 11766034176,
+      "parameters_source": "safetensors"
+    },
+    "cjvt/GaMS3-12B-Instruct": {
+      "downloads_30d": 190672,
+      "downloads_all_time": 467398,
+      "parameters": 11766034176,
+      "parameters_source": "safetensors"
+    },
+    "cjvt/GaMS3-12B-Instruct-Lex": {
+      "downloads_30d": 523,
+      "downloads_all_time": 3056,
+      "parameters": 12772912896,
+      "parameters_source": "safetensors"
+    },
+    "cjvt/GaMS3-12B-Multimodal": {
+      "downloads_30d": 19,
+      "downloads_all_time": 142,
+      "parameters": 12187325040,
+      "parameters_source": "safetensors"
+    },
+    "cjvt/OPT_GaMS-1B": {
+      "downloads_30d": 30,
+      "downloads_all_time": 1972,
+      "parameters": 1418715136,
+      "parameters_source": "safetensors"
+    },
+    "cjvt/OPT_GaMS-1B-Chat": {
+      "downloads_30d": 18,
+      "downloads_all_time": 1507,
+      "parameters": 1418715136,
+      "parameters_source": "safetensors"
+    },
+    "cjvt/gpt-sl-base": {
+      "downloads_30d": 197,
+      "downloads_all_time": 1955,
+      "parameters": null,
+      "parameters_source": null
+    },
+    "croissantllm/CroissantCool-v0.1": {
+      "downloads_30d": 26,
+      "downloads_all_time": 620,
+      "parameters": 1345423360,
+      "parameters_source": "safetensors"
+    },
+    "croissantllm/CroissantCool-v0.2": {
+      "downloads_30d": 76,
+      "downloads_all_time": 14858,
+      "parameters": 1345423360,
+      "parameters_source": "safetensors"
+    },
+    "croissantllm/CroissantLLMBase": {
+      "downloads_30d": 1079,
+      "downloads_all_time": 56644,
+      "parameters": null,
+      "parameters_source": null
+    },
+    "croissantllm/CroissantLLMBase-GGML": {
+      "downloads_30d": 0,
+      "downloads_all_time": 0,
+      "parameters": null,
+      "parameters_source": null
+    },
+    "croissantllm/CroissantLLMBase-GGUF": {
+      "downloads_30d": 135,
+      "downloads_all_time": 3196,
+      "parameters": 1345423360,
+      "parameters_source": "gguf"
+    },
+    "croissantllm/CroissantLLMChat-v0.1": {
+      "downloads_30d": 869,
+      "downloads_all_time": 93965,
+      "parameters": 1345431552,
+      "parameters_source": "safetensors"
+    },
+    "croissantllm/CroissantLLMChat-v0.1-GGML": {
+      "downloads_30d": 0,
+      "downloads_all_time": 0,
+      "parameters": null,
+      "parameters_source": null
+    },
+    "croissantllm/CroissantLLMChat-v0.1-GGUF": {
+      "downloads_30d": 240,
+      "downloads_all_time": 3715,
+      "parameters": 1345431552,
+      "parameters_source": "gguf"
+    },
+    "croissantllm/CroissantLLMChat-v0.1-q0f16-MLC": {
+      "downloads_30d": 0,
+      "downloads_all_time": 0,
+      "parameters": null,
+      "parameters_source": null
+    },
+    "croissantllm/CroissantLLMChat-v0.1-q0f32-MLC": {
+      "downloads_30d": 0,
+      "downloads_all_time": 0,
+      "parameters": null,
+      "parameters_source": null
+    },
+    "croissantllm/CroissantLLMChat-v0.1-q3f16_1-MLC": {
+      "downloads_30d": 0,
+      "downloads_all_time": 0,
+      "parameters": null,
+      "parameters_source": null
+    },
+    "croissantllm/CroissantLLMChat-v0.1-q4f16_1-MLC": {
+      "downloads_30d": 0,
+      "downloads_all_time": 0,
+      "parameters": null,
+      "parameters_source": null
+    },
+    "croissantllm/CroissantLLMChat-v0.1-q4f32_1-MLC": {
+      "downloads_30d": 0,
+      "downloads_all_time": 0,
+      "parameters": null,
+      "parameters_source": null
+    },
+    "domyn/Domyn-Edge-Base": {
+      "downloads_30d": 2609,
+      "downloads_all_time": 3709,
+      "parameters": 3928787968,
+      "parameters_source": "safetensors"
+    },
+    "domyn/Domyn-Edge-SFT": {
+      "downloads_30d": 1267,
+      "downloads_all_time": 2039,
+      "parameters": 3928787968,
+      "parameters_source": "safetensors"
+    },
+    "domyn/Domyn-Small-v1.0": {
+      "downloads_30d": 1783,
+      "downloads_all_time": 11393,
+      "parameters": 9815334912,
+      "parameters_source": "safetensors"
+    },
+    "ilsp/Llama-Krikri-8B-Base": {
+      "downloads_30d": 578,
+      "downloads_all_time": 15075,
+      "parameters": 8202227712,
+      "parameters_source": "safetensors"
+    },
+    "ilsp/Llama-Krikri-8B-Instruct": {
+      "downloads_30d": 1671,
+      "downloads_all_time": 82396,
+      "parameters": 8202227712,
+      "parameters_source": "safetensors"
+    },
+    "ilsp/Llama-Krikri-8B-Instruct-4bit-mlx": {
+      "downloads_30d": 21,
+      "downloads_all_time": 67,
+      "parameters": 8202227712,
+      "parameters_source": "safetensors"
+    },
+    "ilsp/Llama-Krikri-8B-Instruct-GGUF": {
+      "downloads_30d": 1675,
+      "downloads_all_time": 20599,
+      "parameters": 8202227776,
+      "parameters_source": "gguf"
+    },
+    "ilsp/Llama-Krikri-8B-Instruct-bnb-4bit": {
+      "downloads_30d": 10,
+      "downloads_all_time": 1841,
+      "parameters": 8420895380,
+      "parameters_source": "safetensors"
+    },
+    "ilsp/Llama-Krikri-8B-Instruct-v1.5": {
+      "downloads_30d": 1571,
+      "downloads_all_time": 3907,
+      "parameters": 8202227712,
+      "parameters_source": "safetensors"
+    },
+    "ilsp/Llama-Krikri-8B-Instruct-v1.5-4bit-mlx": {
+      "downloads_30d": 65,
+      "downloads_all_time": 202,
+      "parameters": 8202227712,
+      "parameters_source": "safetensors"
+    },
+    "ilsp/Meltemi-7B-Instruct-v1": {
+      "downloads_30d": 62,
+      "downloads_all_time": 30233,
+      "parameters": 7483559936,
+      "parameters_source": "safetensors"
+    },
+    "ilsp/Meltemi-7B-Instruct-v1-AWQ": {
+      "downloads_30d": 19,
+      "downloads_all_time": 3590,
+      "parameters": 7483559936,
+      "parameters_source": "safetensors"
+    },
+    "ilsp/Meltemi-7B-Instruct-v1-BnB-4bit": {
+      "downloads_30d": 19,
+      "downloads_all_time": 568,
+      "parameters": 7702227842,
+      "parameters_source": "safetensors"
+    },
+    "ilsp/Meltemi-7B-Instruct-v1-GGUF": {
+      "downloads_30d": 45,
+      "downloads_all_time": 1545,
+      "parameters": null,
+      "parameters_source": null
+    },
+    "ilsp/Meltemi-7B-Instruct-v1.5": {
+      "downloads_30d": 114,
+      "downloads_all_time": 35269,
+      "parameters": 7482445824,
+      "parameters_source": "safetensors"
+    },
+    "ilsp/Meltemi-7B-v1": {
+      "downloads_30d": 79,
+      "downloads_all_time": 8960,
+      "parameters": 7483559936,
+      "parameters_source": "safetensors"
+    },
+    "ilsp/Meltemi-7B-v1.5": {
+      "downloads_30d": 99,
+      "downloads_all_time": 4396,
+      "parameters": 7482445824,
+      "parameters_source": "safetensors"
+    },
+    "lightonai/alfred-40b-0723": {
+      "downloads_30d": 89,
+      "downloads_all_time": 5595,
+      "parameters": null,
+      "parameters_source": null
+    },
+    "lightonai/alfred-40b-1023": {
+      "downloads_30d": 122,
+      "downloads_all_time": 78719,
+      "parameters": null,
+      "parameters_source": null
+    },
+    "lightonai/mambaoutai": {
+      "downloads_30d": 135,
+      "downloads_all_time": 1489,
+      "parameters": 1622361216,
+      "parameters_source": "safetensors"
+    },
+    "lightonai/pagnol-large": {
+      "downloads_30d": 57,
+      "downloads_all_time": 930,
+      "parameters": null,
+      "parameters_source": null
+    },
+    "lightonai/pagnol-medium": {
+      "downloads_30d": 100,
+      "downloads_all_time": 1229,
+      "parameters": 379994112,
+      "parameters_source": "safetensors"
+    },
+    "lightonai/pagnol-small": {
+      "downloads_30d": 104,
+      "downloads_all_time": 4743,
+      "parameters": null,
+      "parameters_source": null
+    },
+    "lightonai/pagnol-xl": {
+      "downloads_30d": 87,
+      "downloads_all_time": 1688,
+      "parameters": 1636401536,
+      "parameters_source": "safetensors"
+    },
+    "mii-llm/emma-5-boost": {
+      "downloads_30d": 0,
+      "downloads_all_time": 8,
+      "parameters": 1387186688,
+      "parameters_source": "safetensors"
+    },
+    "mii-llm/maestrale-chat-v0.1-alpha-sft": {
+      "downloads_30d": 28,
+      "downloads_all_time": 173,
+      "parameters": 7241748480,
+      "parameters_source": "safetensors"
+    },
+    "mii-llm/maestrale-chat-v0.2-alpha-sft": {
+      "downloads_30d": 1469,
+      "downloads_all_time": 54913,
+      "parameters": 7241748480,
+      "parameters_source": "safetensors"
+    },
+    "mii-llm/maestrale-chat-v0.3-alpha-GGUF": {
+      "downloads_30d": 26,
+      "downloads_all_time": 320,
+      "parameters": 7241748480,
+      "parameters_source": "gguf"
+    },
+    "mii-llm/maestrale-chat-v0.3-alpha-sft": {
+      "downloads_30d": 12,
+      "downloads_all_time": 580,
+      "parameters": 7241748480,
+      "parameters_source": "safetensors"
+    },
+    "mii-llm/maestrale-chat-v0.3-beta": {
+      "downloads_30d": 1465,
+      "downloads_all_time": 54863,
+      "parameters": 7241748480,
+      "parameters_source": "safetensors"
+    },
+    "mii-llm/maestrale-chat-v0.3-beta-GGUF": {
+      "downloads_30d": 30,
+      "downloads_all_time": 305,
+      "parameters": 7241748480,
+      "parameters_source": "gguf"
+    },
+    "mii-llm/maestrale-chat-v0.3-beta-sft": {
+      "downloads_30d": 16,
+      "downloads_all_time": 157,
+      "parameters": 7241748480,
+      "parameters_source": "safetensors"
+    },
+    "mii-llm/maestrale-chat-v0.4-alpha-sft": {
+      "downloads_30d": 1451,
+      "downloads_all_time": 54672,
+      "parameters": 7241748480,
+      "parameters_source": "safetensors"
+    },
+    "mii-llm/maestrale-chat-v0.4-alpha-sft-GGUF": {
+      "downloads_30d": 16,
+      "downloads_all_time": 285,
+      "parameters": 7241748480,
+      "parameters_source": "gguf"
+    },
+    "mii-llm/maestrale-chat-v0.4-beta": {
+      "downloads_30d": 2900,
+      "downloads_all_time": 102873,
+      "parameters": 7241748480,
+      "parameters_source": "safetensors"
+    },
+    "mii-llm/maestrale-chat-v0.4-beta-GGUF": {
+      "downloads_30d": 25,
+      "downloads_all_time": 842,
+      "parameters": 7241748480,
+      "parameters_source": "gguf"
+    },
+    "mii-llm/minerva-chat-v0.1-alpha-sft": {
+      "downloads_30d": 2980,
+      "downloads_all_time": 99001,
+      "parameters": 2894246400,
+      "parameters_source": "safetensors"
+    },
+    "mii-llm/nesso-0.4B-instruct": {
+      "downloads_30d": 130,
+      "downloads_all_time": 1452,
+      "parameters": 560898240,
+      "parameters_source": "safetensors"
+    },
+    "mii-llm/nesso-4B": {
+      "downloads_30d": 46,
+      "downloads_all_time": 1628,
+      "parameters": 4022468096,
+      "parameters_source": "safetensors"
+    },
+    "mii-llm/nesso-4B-GGUF": {
+      "downloads_30d": 71,
+      "downloads_all_time": 1340,
+      "parameters": 4022468096,
+      "parameters_source": "gguf"
+    },
+    "mii-llm/open-zagreus-0.4B": {
+      "downloads_30d": 203,
+      "downloads_all_time": 611,
+      "parameters": 437768640,
+      "parameters_source": "safetensors"
+    },
+    "mii-llm/zagreus-0.4B-fra": {
+      "downloads_30d": 143,
+      "downloads_all_time": 316,
+      "parameters": 437760960,
+      "parameters_source": "safetensors"
+    },
+    "mii-llm/zagreus-0.4B-ita": {
+      "downloads_30d": 188,
+      "downloads_all_time": 5377,
+      "parameters": 437760960,
+      "parameters_source": "safetensors"
+    },
+    "mii-llm/zagreus-0.4B-por": {
+      "downloads_30d": 133,
+      "downloads_all_time": 419,
+      "parameters": 437760960,
+      "parameters_source": "safetensors"
+    },
+    "mii-llm/zagreus-0.4B-spa": {
+      "downloads_30d": 141,
+      "downloads_all_time": 381,
+      "parameters": 437760960,
+      "parameters_source": "safetensors"
+    },
+    "mistralai/Magistral-Small-2506": {
+      "downloads_30d": 4195,
+      "downloads_all_time": 792706,
+      "parameters": 23572403200,
+      "parameters_source": "safetensors"
+    },
+    "mistralai/Magistral-Small-2506_gguf": {
+      "downloads_30d": 973,
+      "downloads_all_time": 18837,
+      "parameters": 23572403200,
+      "parameters_source": "gguf"
+    },
+    "mistralai/Magistral-Small-2507": {
+      "downloads_30d": 1186,
+      "downloads_all_time": 54417,
+      "parameters": 23572403200,
+      "parameters_source": "safetensors"
+    },
+    "mistralai/Magistral-Small-2507-GGUF": {
+      "downloads_30d": 998,
+      "downloads_all_time": 104887,
+      "parameters": 23572403200,
+      "parameters_source": "gguf"
+    },
+    "mistralai/Magistral-Small-2509": {
+      "downloads_30d": 21581,
+      "downloads_all_time": 322658,
+      "parameters": 24011361280,
+      "parameters_source": "safetensors"
+    },
+    "mistralai/Magistral-Small-2509-GGUF": {
+      "downloads_30d": 4717,
+      "downloads_all_time": 69152,
+      "parameters": 23572403200,
+      "parameters_source": "gguf"
+    },
+    "mistralai/Ministral-3-14B-Base-2512": {
+      "downloads_30d": 5521,
+      "downloads_all_time": 133187,
+      "parameters": 13945031680,
+      "parameters_source": "safetensors"
+    },
+    "mistralai/Ministral-3-14B-Instruct-2512": {
+      "downloads_30d": 238086,
+      "downloads_all_time": 2767118,
+      "parameters": 13945031680,
+      "parameters_source": "safetensors"
+    },
+    "mistralai/Ministral-3-14B-Instruct-2512-BF16": {
+      "downloads_30d": 83621,
+      "downloads_all_time": 454283,
+      "parameters": 13945031680,
+      "parameters_source": "safetensors"
+    },
+    "mistralai/Ministral-3-14B-Instruct-2512-GGUF": {
+      "downloads_30d": 57058,
+      "downloads_all_time": 246152,
+      "parameters": 13506073600,
+      "parameters_source": "gguf"
+    },
+    "mistralai/Ministral-3-14B-Reasoning-2512": {
+      "downloads_30d": 268605,
+      "downloads_all_time": 1376568,
+      "parameters": 13945031680,
+      "parameters_source": "safetensors"
+    },
+    "mistralai/Ministral-3-14B-Reasoning-2512-GGUF": {
+      "downloads_30d": 24360,
+      "downloads_all_time": 112579,
+      "parameters": 13506073600,
+      "parameters_source": "gguf"
+    },
+    "mistralai/Ministral-3-3B-Base-2512": {
+      "downloads_30d": 15126,
+      "downloads_all_time": 266653,
+      "parameters": 3849090048,
+      "parameters_source": "safetensors"
+    },
+    "mistralai/Ministral-3-3B-Instruct-2512": {
+      "downloads_30d": 85006,
+      "downloads_all_time": 4091378,
+      "parameters": 3849090048,
+      "parameters_source": "safetensors"
+    },
+    "mistralai/Ministral-3-3B-Instruct-2512-BF16": {
+      "downloads_30d": 43019,
+      "downloads_all_time": 786153,
+      "parameters": 3849090048,
+      "parameters_source": "safetensors"
+    },
+    "mistralai/Ministral-3-3B-Instruct-2512-GGUF": {
+      "downloads_30d": 73394,
+      "downloads_all_time": 352761,
+      "parameters": 3429006336,
+      "parameters_source": "gguf"
+    },
+    "mistralai/Ministral-3-3B-Instruct-2512-ONNX": {
+      "downloads_30d": 1320,
+      "downloads_all_time": 14059,
+      "parameters": null,
+      "parameters_source": null
+    },
+    "mistralai/Ministral-3-3B-Reasoning-2512": {
+      "downloads_30d": 15227,
+      "downloads_all_time": 541310,
+      "parameters": 3849090048,
+      "parameters_source": "safetensors"
+    },
+    "mistralai/Ministral-3-3B-Reasoning-2512-GGUF": {
+      "downloads_30d": 6467,
+      "downloads_all_time": 60475,
+      "parameters": 3429006336,
+      "parameters_source": "gguf"
+    },
+    "mistralai/Ministral-3-8B-Base-2512": {
+      "downloads_30d": 11711,
+      "downloads_all_time": 139294,
+      "parameters": 8918026240,
+      "parameters_source": "safetensors"
+    },
+    "mistralai/Ministral-3-8B-Instruct-2512": {
+      "downloads_30d": 67837,
+      "downloads_all_time": 1373098,
+      "parameters": 8918026240,
+      "parameters_source": "safetensors"
+    },
+    "mistralai/Ministral-3-8B-Instruct-2512-BF16": {
+      "downloads_30d": 66499,
+      "downloads_all_time": 352702,
+      "parameters": 8918026240,
+      "parameters_source": "safetensors"
+    },
+    "mistralai/Ministral-3-8B-Instruct-2512-GGUF": {
+      "downloads_30d": 84061,
+      "downloads_all_time": 367207,
+      "parameters": 8489553920,
+      "parameters_source": "gguf"
+    },
+    "mistralai/Ministral-3-8B-Reasoning-2512": {
+      "downloads_30d": 12705,
+      "downloads_all_time": 324427,
+      "parameters": 8918026240,
+      "parameters_source": "safetensors"
+    },
+    "mistralai/Ministral-3-8B-Reasoning-2512-GGUF": {
+      "downloads_30d": 11587,
+      "downloads_all_time": 219382,
+      "parameters": 8489553920,
+      "parameters_source": "gguf"
+    },
+    "mistralai/Ministral-8B-Instruct-2410": {
+      "downloads_30d": 120163,
+      "downloads_all_time": 8718714,
+      "parameters": 8019808256,
+      "parameters_source": "safetensors"
+    },
+    "mistralai/Mistral-7B-Instruct-v0.1": {
+      "downloads_30d": 148067,
+      "downloads_all_time": 18418564,
+      "parameters": 7241732096,
+      "parameters_source": "safetensors"
+    },
+    "mistralai/Mistral-7B-Instruct-v0.2": {
+      "downloads_30d": 855828,
+      "downloads_all_time": 67562711,
+      "parameters": 7241732096,
+      "parameters_source": "safetensors"
+    },
+    "mistralai/Mistral-7B-Instruct-v0.3": {
+      "downloads_30d": 1642060,
+      "downloads_all_time": 51102831,
+      "parameters": 7248023552,
+      "parameters_source": "safetensors"
+    },
+    "mistralai/Mistral-7B-v0.1": {
+      "downloads_30d": 261545,
+      "downloads_all_time": 28419148,
+      "parameters": 7241732096,
+      "parameters_source": "safetensors"
+    },
+    "mistralai/Mistral-7B-v0.3": {
+      "downloads_30d": 566536,
+      "downloads_all_time": 11313253,
+      "parameters": 7248023552,
+      "parameters_source": "safetensors"
+    },
+    "mistralai/Mistral-Large-3-675B-Base-2512": {
+      "downloads_30d": 246,
+      "downloads_all_time": 996,
+      "parameters": null,
+      "parameters_source": null
+    },
+    "mistralai/Mistral-Large-3-675B-Instruct-2512": {
+      "downloads_30d": 3345,
+      "downloads_all_time": 20798,
+      "parameters": null,
+      "parameters_source": null
+    },
+    "mistralai/Mistral-Large-3-675B-Instruct-2512-BF16": {
+      "downloads_30d": 117,
+      "downloads_all_time": 726,
+      "parameters": null,
+      "parameters_source": null
+    },
+    "mistralai/Mistral-Large-3-675B-Instruct-2512-Eagle": {
+      "downloads_30d": 280,
+      "downloads_all_time": 1253,
+      "parameters": null,
+      "parameters_source": null
+    },
+    "mistralai/Mistral-Large-3-675B-Instruct-2512-NVFP4": {
+      "downloads_30d": 7287,
+      "downloads_all_time": 73730,
+      "parameters": null,
+      "parameters_source": null
+    },
+    "mistralai/Mistral-Large-4-1T-A52B": {
+      "downloads_30d": 21491,
+      "downloads_all_time": 33049,
+      "parameters": null,
+      "parameters_source": null
+    },
+    "mistralai/Mistral-Large-4-1T-A52B-NVFP4": {
+      "downloads_30d": 2007,
+      "downloads_all_time": 3188,
+      "parameters": null,
+      "parameters_source": null
+    },
+    "mistralai/Mistral-Large-Instruct-2407": {
+      "downloads_30d": 3378,
+      "downloads_all_time": 5050271,
+      "parameters": 122610069504,
+      "parameters_source": "safetensors"
+    },
+    "mistralai/Mistral-Large-Instruct-2411": {
+      "downloads_30d": 13511,
+      "downloads_all_time": 4956685,
+      "parameters": 122610069504,
+      "parameters_source": "safetensors"
+    },
+    "mistralai/Mistral-Medium-3.5-128B": {
+      "downloads_30d": 15878,
+      "downloads_all_time": 1133115,
+      "parameters": 127704210176,
+      "parameters_source": "safetensors"
+    },
+    "mistralai/Mistral-Medium-3.5-128B-EAGLE": {
+      "downloads_30d": 688,
+      "downloads_all_time": 2864,
+      "parameters": null,
+      "parameters_source": null
+    },
+    "mistralai/Mistral-Nemo-Base-2407": {
+      "downloads_30d": 18846,
+      "downloads_all_time": 5992206,
+      "parameters": 12247782400,
+      "parameters_source": "safetensors"
+    },
+    "mistralai/Mistral-Nemo-Instruct-2407": {
+      "downloads_30d": 70826,
+      "downloads_all_time": 10747654,
+      "parameters": 12247782400,
+      "parameters_source": "safetensors"
+    },
+    "mistralai/Mistral-Nemo-Instruct-FP8-2407": {
+      "downloads_30d": 146,
+      "downloads_all_time": 2051,
+      "parameters": null,
+      "parameters_source": null
+    },
+    "mistralai/Mistral-Small-24B-Base-2501": {
+      "downloads_30d": 10082,
+      "downloads_all_time": 285984,
+      "parameters": 23572403200,
+      "parameters_source": "safetensors"
+    },
+    "mistralai/Mistral-Small-24B-Instruct-2501": {
+      "downloads_30d": 73882,
+      "downloads_all_time": 7510805,
+      "parameters": 23572403200,
+      "parameters_source": "safetensors"
+    },
+    "mistralai/Mistral-Small-3.1-24B-Base-2503": {
+      "downloads_30d": 2474,
+      "downloads_all_time": 248338,
+      "parameters": 24011361280,
+      "parameters_source": "safetensors"
+    },
+    "mistralai/Mistral-Small-3.1-24B-Instruct-2503": {
+      "downloads_30d": 173036,
+      "downloads_all_time": 4929363,
+      "parameters": 24011361280,
+      "parameters_source": "safetensors"
+    },
+    "mistralai/Mistral-Small-3.2-24B-Instruct-2506": {
+      "downloads_30d": 111131,
+      "downloads_all_time": 5726962,
+      "parameters": 24011361280,
+      "parameters_source": "safetensors"
+    },
+    "mistralai/Mistral-Small-4-119B-2603": {
+      "downloads_30d": 28341,
+      "downloads_all_time": 746573,
+      "parameters": 119401317376,
+      "parameters_source": "safetensors"
+    },
+    "mistralai/Mistral-Small-4-119B-2603-NVFP4": {
+      "downloads_30d": 2808,
+      "downloads_all_time": 21103,
+      "parameters": null,
+      "parameters_source": null
+    },
+    "mistralai/Mistral-Small-4-119B-2603-eagle": {
+      "downloads_30d": 510,
+      "downloads_all_time": 6500,
+      "parameters": null,
+      "parameters_source": null
+    },
+    "mistralai/Mistral-Small-Instruct-2409": {
+      "downloads_30d": 8995,
+      "downloads_all_time": 5398817,
+      "parameters": 22247282688,
+      "parameters_source": "safetensors"
+    },
+    "mistralai/Mixtral-8x22B-Instruct-v0.1": {
+      "downloads_30d": 30328,
+      "downloads_all_time": 6390755,
+      "parameters": 140630071296,
+      "parameters_source": "safetensors"
+    },
+    "mistralai/Mixtral-8x22B-v0.1": {
+      "downloads_30d": 4955,
+      "downloads_all_time": 4929002,
+      "parameters": 140620634112,
+      "parameters_source": "safetensors"
+    },
+    "mistralai/Mixtral-8x7B-Instruct-v0.1": {
+      "downloads_30d": 294482,
+      "downloads_all_time": 24493848,
+      "parameters": 46702792704,
+      "parameters_source": "safetensors"
+    },
+    "mistralai/Mixtral-8x7B-v0.1": {
+      "downloads_30d": 32495,
+      "downloads_all_time": 8594858,
+      "parameters": 46702792704,
+      "parameters_source": "safetensors"
+    },
+    "mistralai/Pixtral-12B-2409": {
+      "downloads_30d": 8642,
+      "downloads_all_time": 149238,
+      "parameters": null,
+      "parameters_source": null
+    },
+    "mistralai/Pixtral-12B-Base-2409": {
+      "downloads_30d": 64,
+      "downloads_all_time": 526,
+      "parameters": null,
+      "parameters_source": null
+    },
+    "mistralai/Pixtral-Large-Instruct-2411": {
+      "downloads_30d": 144,
+      "downloads_all_time": 4590,
+      "parameters": null,
+      "parameters_source": null
+    },
+    "mistralai/Voxtral-Mini-3B-2507": {
+      "downloads_30d": 635465,
+      "downloads_all_time": 7193161,
+      "parameters": 4676271104,
+      "parameters_source": "safetensors"
+    },
+    "mistralai/Voxtral-Small-24B-2507": {
+      "downloads_30d": 7181,
+      "downloads_all_time": 1003882,
+      "parameters": 24261800960,
+      "parameters_source": "safetensors"
+    },
+    "occiglot/occiglot-7b-de-en": {
+      "downloads_30d": 266,
+      "downloads_all_time": 6838,
+      "parameters": 7241732096,
+      "parameters_source": "safetensors"
+    },
+    "occiglot/occiglot-7b-de-en-instruct": {
+      "downloads_30d": 294,
+      "downloads_all_time": 224086,
+      "parameters": 7241748480,
+      "parameters_source": "safetensors"
+    },
+    "occiglot/occiglot-7b-es-en": {
+      "downloads_30d": 71,
+      "downloads_all_time": 22410,
+      "parameters": 7241732096,
+      "parameters_source": "safetensors"
+    },
+    "occiglot/occiglot-7b-es-en-instruct": {
+      "downloads_30d": 81,
+      "downloads_all_time": 5638,
+      "parameters": 7241748480,
+      "parameters_source": "safetensors"
+    },
+    "occiglot/occiglot-7b-eu5": {
+      "downloads_30d": 120,
+      "downloads_all_time": 17606,
+      "parameters": 7241732096,
+      "parameters_source": "safetensors"
+    },
+    "occiglot/occiglot-7b-eu5-instruct": {
+      "downloads_30d": 109,
+      "downloads_all_time": 304918,
+      "parameters": 7241748480,
+      "parameters_source": "safetensors"
+    },
+    "occiglot/occiglot-7b-fr-en": {
+      "downloads_30d": 72,
+      "downloads_all_time": 13504,
+      "parameters": 7241732096,
+      "parameters_source": "safetensors"
+    },
+    "occiglot/occiglot-7b-fr-en-instruct": {
+      "downloads_30d": 47,
+      "downloads_all_time": 1986,
+      "parameters": 7241748480,
+      "parameters_source": "safetensors"
+    },
+    "occiglot/occiglot-7b-it-en": {
+      "downloads_30d": 63,
+      "downloads_all_time": 2031,
+      "parameters": 7241732096,
+      "parameters_source": "safetensors"
+    },
+    "occiglot/occiglot-7b-it-en-instruct": {
+      "downloads_30d": 2906,
+      "downloads_all_time": 105175,
+      "parameters": 7241748480,
+      "parameters_source": "safetensors"
+    },
+    "openGPT-X/Teuken-7B-base-v0.6": {
+      "downloads_30d": 170,
+      "downloads_all_time": 401377,
+      "parameters": 7453544448,
+      "parameters_source": "safetensors"
+    },
+    "openGPT-X/Teuken-7B-instruct-commercial-v0.4": {
+      "downloads_30d": 1987,
+      "downloads_all_time": 110245,
+      "parameters": 7452725248,
+      "parameters_source": "safetensors"
+    },
+    "openGPT-X/Teuken-7B-instruct-research-v0.4": {
+      "downloads_30d": 2010,
+      "downloads_all_time": 82729,
+      "parameters": 7452725248,
+      "parameters_source": "safetensors"
+    },
+    "openGPT-X/Teuken-7B-instruct-v0.6": {
+      "downloads_30d": 702,
+      "downloads_all_time": 270746,
+      "parameters": 7452725248,
+      "parameters_source": "safetensors"
+    },
+    "openeurollm/prelude-base": {
+      "downloads_30d": 6600,
+      "downloads_all_time": 83361,
+      "parameters": 9093567488,
+      "parameters_source": "safetensors"
+    },
+    "openeurollm/prelude-long": {
+      "downloads_30d": 669,
+      "downloads_all_time": 669,
+      "parameters": 9093567488,
+      "parameters_source": "safetensors"
+    },
+    "sapienzanlp/Minerva-1B-base-v1.0": {
+      "downloads_30d": 142,
+      "downloads_all_time": 29955,
+      "parameters": 1006700544,
+      "parameters_source": "safetensors"
+    },
+    "sapienzanlp/Minerva-350M-base-v1.0": {
+      "downloads_30d": 5536,
+      "downloads_all_time": 163537,
+      "parameters": 351573120,
+      "parameters_source": "safetensors"
+    },
+    "sapienzanlp/Minerva-3B-base-v1.0": {
+      "downloads_30d": 5500,
+      "downloads_all_time": 142567,
+      "parameters": 2894236160,
+      "parameters_source": "safetensors"
+    },
+    "sapienzanlp/Minerva-7B-base-v1.0": {
+      "downloads_30d": 1792,
+      "downloads_all_time": 55890,
+      "parameters": 7399018496,
+      "parameters_source": "safetensors"
+    },
+    "sapienzanlp/Minerva-7B-instruct-v1.0": {
+      "downloads_30d": 1877,
+      "downloads_all_time": 82069,
+      "parameters": 7399542784,
+      "parameters_source": "safetensors"
+    },
+    "sapienzanlp/Minerva-7B-instruct-v1.0-GGUF": {
+      "downloads_30d": 1270,
+      "downloads_all_time": 6999,
+      "parameters": 7399542784,
+      "parameters_source": "gguf"
+    },
+    "sapienzanlp/modello-italia-9b": {
+      "downloads_30d": 1921,
+      "downloads_all_time": 65118,
+      "parameters": 8537420800,
+      "parameters_source": "safetensors"
+    },
+    "sapienzanlp/modello-italia-9b-bf16": {
+      "downloads_30d": 1883,
+      "downloads_all_time": 62834,
+      "parameters": 8537420800,
+      "parameters_source": "safetensors"
+    },
+    "speakleash/Bielik-1.5B-v3": {
+      "downloads_30d": 300,
+      "downloads_all_time": 8973,
+      "parameters": 1596507648,
+      "parameters_source": "safetensors"
+    },
+    "speakleash/Bielik-1.5B-v3.0-Instruct": {
+      "downloads_30d": 2080,
+      "downloads_all_time": 37867,
+      "parameters": 1596507648,
+      "parameters_source": "safetensors"
+    },
+    "speakleash/Bielik-1.5B-v3.0-Instruct-AWQ": {
+      "downloads_30d": 44,
+      "downloads_all_time": 44,
+      "parameters": 1596507648,
+      "parameters_source": "safetensors"
+    },
+    "speakleash/Bielik-1.5B-v3.0-Instruct-FP8-Dynamic": {
+      "downloads_30d": 619,
+      "downloads_all_time": 6927,
+      "parameters": 1597244928,
+      "parameters_source": "safetensors"
+    },
+    "speakleash/Bielik-1.5B-v3.0-Instruct-GGUF": {
+      "downloads_30d": 4312,
+      "downloads_all_time": 15204,
+      "parameters": 1596507648,
+      "parameters_source": "gguf"
+    },
+    "speakleash/Bielik-1.5B-v3.0-Instruct-LiteRT-LM": {
+      "downloads_30d": 7,
+      "downloads_all_time": 7,
+      "parameters": null,
+      "parameters_source": null
+    },
+    "speakleash/Bielik-1.5B-v3.0-Instruct-MLX-4bit": {
+      "downloads_30d": 120,
+      "downloads_all_time": 120,
+      "parameters": 1596507648,
+      "parameters_source": "safetensors"
+    },
+    "speakleash/Bielik-1.5B-v3.0-Instruct-MLX-8bit": {
+      "downloads_30d": 416,
+      "downloads_all_time": 2038,
+      "parameters": 1596507648,
+      "parameters_source": "safetensors"
+    },
+    "speakleash/Bielik-1.5B-v3.0-Instruct-NVFP4": {
+      "downloads_30d": 32,
+      "downloads_all_time": 32,
+      "parameters": 1596507648,
+      "parameters_source": "safetensors"
+    },
+    "speakleash/Bielik-1.5B-v3.0-Instruct-NVFP4A16": {
+      "downloads_30d": 33,
+      "downloads_all_time": 33,
+      "parameters": 1596507648,
+      "parameters_source": "safetensors"
+    },
+    "speakleash/Bielik-11B-v2": {
+      "downloads_30d": 383,
+      "downloads_all_time": 42321,
+      "parameters": 11168796672,
+      "parameters_source": "safetensors"
+    },
+    "speakleash/Bielik-11B-v2.0-Instruct": {
+      "downloads_30d": 193,
+      "downloads_all_time": 15525,
+      "parameters": 11168796672,
+      "parameters_source": "safetensors"
+    },
+    "speakleash/Bielik-11B-v2.0-Instruct-FP8": {
+      "downloads_30d": 41,
+      "downloads_all_time": 608,
+      "parameters": 11168796672,
+      "parameters_source": "safetensors"
+    },
+    "speakleash/Bielik-11B-v2.0-Instruct-GGUF": {
+      "downloads_30d": 239,
+      "downloads_all_time": 3249,
+      "parameters": 11168796672,
+      "parameters_source": "gguf"
+    },
+    "speakleash/Bielik-11B-v2.0-Instruct-GGUF-IQ-Imatrix": {
+      "downloads_30d": 220,
+      "downloads_all_time": 4365,
+      "parameters": 11168796672,
+      "parameters_source": "gguf"
+    },
+    "speakleash/Bielik-11B-v2.0-Instruct-GPTQ": {
+      "downloads_30d": 46,
+      "downloads_all_time": 964,
+      "parameters": 11168796672,
+      "parameters_source": "safetensors"
+    },
+    "speakleash/Bielik-11B-v2.1-Instruct": {
+      "downloads_30d": 152,
+      "downloads_all_time": 15276,
+      "parameters": 11168796672,
+      "parameters_source": "safetensors"
+    },
+    "speakleash/Bielik-11B-v2.1-Instruct-FP8": {
+      "downloads_30d": 31,
+      "downloads_all_time": 8584,
+      "parameters": 11168796672,
+      "parameters_source": "safetensors"
+    },
+    "speakleash/Bielik-11B-v2.1-Instruct-GGUF": {
+      "downloads_30d": 257,
+      "downloads_all_time": 3395,
+      "parameters": 11168796672,
+      "parameters_source": "gguf"
+    },
+    "speakleash/Bielik-11B-v2.1-Instruct-GGUF-IQ-Imatrix": {
+      "downloads_30d": 155,
+      "downloads_all_time": 4255,
+      "parameters": 11168796672,
+      "parameters_source": "gguf"
+    },
+    "speakleash/Bielik-11B-v2.1-Instruct-GPTQ": {
+      "downloads_30d": 38,
+      "downloads_all_time": 898,
+      "parameters": 11168796672,
+      "parameters_source": "safetensors"
+    },
+    "speakleash/Bielik-11B-v2.2-Instruct": {
+      "downloads_30d": 337,
+      "downloads_all_time": 108715,
+      "parameters": 11168796672,
+      "parameters_source": "safetensors"
+    },
+    "speakleash/Bielik-11B-v2.2-Instruct-AWQ": {
+      "downloads_30d": 82,
+      "downloads_all_time": 2678,
+      "parameters": 11168796672,
+      "parameters_source": "safetensors"
+    },
+    "speakleash/Bielik-11B-v2.2-Instruct-EXL2-4.5bit": {
+      "downloads_30d": 219,
+      "downloads_all_time": 4801,
+      "parameters": null,
+      "parameters_source": null
+    },
+    "speakleash/Bielik-11B-v2.2-Instruct-EXL2-6.5bit": {
+      "downloads_30d": 111,
+      "downloads_all_time": 1643,
+      "parameters": null,
+      "parameters_source": null
+    },
+    "speakleash/Bielik-11B-v2.2-Instruct-FP8": {
+      "downloads_30d": 78,
+      "downloads_all_time": 6309,
+      "parameters": 11168796672,
+      "parameters_source": "safetensors"
+    },
+    "speakleash/Bielik-11B-v2.2-Instruct-GGUF": {
+      "downloads_30d": 1378,
+      "downloads_all_time": 20804,
+      "parameters": 11168796672,
+      "parameters_source": "gguf"
+    },
+    "speakleash/Bielik-11B-v2.2-Instruct-GGUF-IQ-Imatrix": {
+      "downloads_30d": 467,
+      "downloads_all_time": 7961,
+      "parameters": 11168796672,
+      "parameters_source": "gguf"
+    },
+    "speakleash/Bielik-11B-v2.2-Instruct-GPTQ": {
+      "downloads_30d": 147,
+      "downloads_all_time": 5186,
+      "parameters": 11168796672,
+      "parameters_source": "safetensors"
+    },
+    "speakleash/Bielik-11B-v2.2-Instruct-HQQ-4bit-128gs": {
+      "downloads_30d": 100,
+      "downloads_all_time": 1120,
+      "parameters": null,
+      "parameters_source": null
+    },
+    "speakleash/Bielik-11B-v2.2-Instruct-HQQ-8bit-128gs": {
+      "downloads_30d": 71,
+      "downloads_all_time": 900,
+      "parameters": null,
+      "parameters_source": null
+    },
+    "speakleash/Bielik-11B-v2.2-Instruct-MLX-4bit": {
+      "downloads_30d": 179,
+      "downloads_all_time": 1877,
+      "parameters": 1856507904,
+      "parameters_source": "safetensors"
+    },
+    "speakleash/Bielik-11B-v2.2-Instruct-MLX-8bit": {
+      "downloads_30d": 213,
+      "downloads_all_time": 5107,
+      "parameters": 3236106240,
+      "parameters_source": "safetensors"
+    },
+    "speakleash/Bielik-11B-v2.2-Instruct-Quanto-4bit": {
+      "downloads_30d": 123,
+      "downloads_all_time": 1171,
+      "parameters": 5886595072,
+      "parameters_source": "safetensors"
+    },
+    "speakleash/Bielik-11B-v2.2-Instruct-Quanto-8bit": {
+      "downloads_30d": 164,
+      "downloads_all_time": 1926,
+      "parameters": 11170947072,
+      "parameters_source": "safetensors"
+    },
+    "speakleash/Bielik-11B-v2.2-Instruct-W8A8": {
+      "downloads_30d": 88,
+      "downloads_all_time": 2877,
+      "parameters": 11170947072,
+      "parameters_source": "safetensors"
+    },
+    "speakleash/Bielik-11B-v2.2-Instruct-onnx-fp16": {
+      "downloads_30d": 14,
+      "downloads_all_time": 302,
+      "parameters": null,
+      "parameters_source": null
+    },
+    "speakleash/Bielik-11B-v2.3-Instruct": {
+      "downloads_30d": 10455,
+      "downloads_all_time": 624443,
+      "parameters": 11168796672,
+      "parameters_source": "safetensors"
+    },
+    "speakleash/Bielik-11B-v2.3-Instruct-4bit-ov": {
+      "downloads_30d": 215,
+      "downloads_all_time": 4194,
+      "parameters": null,
+      "parameters_source": null
+    },
+    "speakleash/Bielik-11B-v2.3-Instruct-AWQ": {
+      "downloads_30d": 173,
+      "downloads_all_time": 3612,
+      "parameters": 11168796672,
+      "parameters_source": "safetensors"
+    },
+    "speakleash/Bielik-11B-v2.3-Instruct-FP8": {
+      "downloads_30d": 286,
+      "downloads_all_time": 37585,
+      "parameters": 11168796672,
+      "parameters_source": "safetensors"
+    },
+    "speakleash/Bielik-11B-v2.3-Instruct-GGUF": {
+      "downloads_30d": 4579,
+      "downloads_all_time": 134488,
+      "parameters": 11168796672,
+      "parameters_source": "gguf"
+    },
+    "speakleash/Bielik-11B-v2.3-Instruct-GGUF-IQ-Imatrix": {
+      "downloads_30d": 268,
+      "downloads_all_time": 5936,
+      "parameters": 11168796672,
+      "parameters_source": "gguf"
+    },
+    "speakleash/Bielik-11B-v2.3-Instruct-GPTQ": {
+      "downloads_30d": 40,
+      "downloads_all_time": 3736,
+      "parameters": 11168796672,
+      "parameters_source": "safetensors"
+    },
+    "speakleash/Bielik-11B-v2.3-Instruct-W4A16": {
+      "downloads_30d": 15,
+      "downloads_all_time": 69,
+      "parameters": 11253994172,
+      "parameters_source": "safetensors"
+    },
+    "speakleash/Bielik-11B-v2.3-Instruct-W8A8-INT": {
+      "downloads_30d": 14,
+      "downloads_all_time": 167,
+      "parameters": 11170947072,
+      "parameters_source": "safetensors"
+    },
+    "speakleash/Bielik-11B-v2.3-Instruct-W8A8-fp8": {
+      "downloads_30d": 15,
+      "downloads_all_time": 405,
+      "parameters": 11170947072,
+      "parameters_source": "safetensors"
+    },
+    "speakleash/Bielik-11B-v2.5-Instruct": {
+      "downloads_30d": 1,
+      "downloads_all_time": 1014,
+      "parameters": 11168796672,
+      "parameters_source": "safetensors"
+    },
+    "speakleash/Bielik-11B-v2.5-Instruct-AWQ": {
+      "downloads_30d": 30,
+      "downloads_all_time": 1243,
+      "parameters": 11168796672,
+      "parameters_source": "safetensors"
+    },
+    "speakleash/Bielik-11B-v2.5-Instruct-FP8-Dynamic": {
+      "downloads_30d": 39,
+      "downloads_all_time": 1224,
+      "parameters": 11170947072,
+      "parameters_source": "safetensors"
+    },
+    "speakleash/Bielik-11B-v2.5-Instruct-GGUF": {
+      "downloads_30d": 305,
+      "downloads_all_time": 2254,
+      "parameters": 11168796672,
+      "parameters_source": "gguf"
+    },
+    "speakleash/Bielik-11B-v2.5-Instruct-bnb-4bit": {
+      "downloads_30d": 14,
+      "downloads_all_time": 255,
+      "parameters": 11510465234,
+      "parameters_source": "safetensors"
+    },
+    "speakleash/Bielik-11B-v2.6-Instruct": {
+      "downloads_30d": 230,
+      "downloads_all_time": 126316,
+      "parameters": 11168796672,
+      "parameters_source": "safetensors"
+    },
+    "speakleash/Bielik-11B-v2.6-Instruct-AWQ": {
+      "downloads_30d": 81,
+      "downloads_all_time": 15549,
+      "parameters": 11168796672,
+      "parameters_source": "safetensors"
+    },
+    "speakleash/Bielik-11B-v2.6-Instruct-FP8-Dynamic": {
+      "downloads_30d": 139,
+      "downloads_all_time": 19003,
+      "parameters": 11170947072,
+      "parameters_source": "safetensors"
+    },
+    "speakleash/Bielik-11B-v2.6-Instruct-GGUF": {
+      "downloads_30d": 538,
+      "downloads_all_time": 10100,
+      "parameters": 11168796672,
+      "parameters_source": "gguf"
+    },
+    "speakleash/Bielik-11B-v2.6-Instruct-MLX-4bit": {
+      "downloads_30d": 67,
+      "downloads_all_time": 1202,
+      "parameters": 11168796672,
+      "parameters_source": "safetensors"
+    },
+    "speakleash/Bielik-11B-v2.6-Instruct-MLX-8bit": {
+      "downloads_30d": 69,
+      "downloads_all_time": 1657,
+      "parameters": 11168796672,
+      "parameters_source": "safetensors"
+    },
+    "speakleash/Bielik-11B-v2.6-Instruct-NVFP4": {
+      "downloads_30d": 34,
+      "downloads_all_time": 34,
+      "parameters": 11168796672,
+      "parameters_source": "safetensors"
+    },
+    "speakleash/Bielik-11B-v2.6-Instruct-NVFP4A16": {
+      "downloads_30d": 36,
+      "downloads_all_time": 36,
+      "parameters": 11168796672,
+      "parameters_source": "safetensors"
+    },
+    "speakleash/Bielik-11B-v2.6-Instruct-bnb-4bit": {
+      "downloads_30d": 25,
+      "downloads_all_time": 2372,
+      "parameters": 11510465240,
+      "parameters_source": "safetensors"
+    },
+    "speakleash/Bielik-11B-v3-Base-20250730": {
+      "downloads_30d": 1123,
+      "downloads_all_time": 6149,
+      "parameters": 11168796672,
+      "parameters_source": "safetensors"
+    },
+    "speakleash/Bielik-11B-v3.0-Instruct": {
+      "downloads_30d": 95773,
+      "downloads_all_time": 2594180,
+      "parameters": 11168796672,
+      "parameters_source": "safetensors"
+    },
+    "speakleash/Bielik-11B-v3.0-Instruct-FP8-Dynamic": {
+      "downloads_30d": 5224,
+      "downloads_all_time": 82173,
+      "parameters": 11170947072,
+      "parameters_source": "safetensors"
+    },
+    "speakleash/Bielik-11B-v3.0-Instruct-GGUF": {
+      "downloads_30d": 6926,
+      "downloads_all_time": 63940,
+      "parameters": 11168796672,
+      "parameters_source": "gguf"
+    },
+    "speakleash/Bielik-11B-v3.0-Instruct-MLX-4bit": {
+      "downloads_30d": 188,
+      "downloads_all_time": 3701,
+      "parameters": 11168796672,
+      "parameters_source": "safetensors"
+    },
+    "speakleash/Bielik-11B-v3.0-Instruct-MLX-8bit": {
+      "downloads_30d": 724,
+      "downloads_all_time": 4569,
+      "parameters": 11168796672,
+      "parameters_source": "safetensors"
+    },
+    "speakleash/Bielik-11B-v3.0-Instruct-NVFP4": {
+      "downloads_30d": 39,
+      "downloads_all_time": 39,
+      "parameters": 11168796672,
+      "parameters_source": "safetensors"
+    },
+    "speakleash/Bielik-11B-v3.0-Instruct-NVFP4A16": {
+      "downloads_30d": 47,
+      "downloads_all_time": 47,
+      "parameters": 11168796672,
+      "parameters_source": "safetensors"
+    },
+    "speakleash/Bielik-11B-v3.0-Instruct-awq": {
+      "downloads_30d": 3743,
+      "downloads_all_time": 1551806,
+      "parameters": 11339190972,
+      "parameters_source": "safetensors"
+    },
+    "speakleash/Bielik-11B-v3.1-Instruct": {
+      "downloads_30d": 1491,
+      "downloads_all_time": 1496,
+      "parameters": 11168796672,
+      "parameters_source": "safetensors"
+    },
+    "speakleash/Bielik-11B-v3.1-Instruct-AWQ": {
+      "downloads_30d": 532,
+      "downloads_all_time": 532,
+      "parameters": 11168796672,
+      "parameters_source": "safetensors"
+    },
+    "speakleash/Bielik-11B-v3.1-Instruct-FP8-Dynamic": {
+      "downloads_30d": 574,
+      "downloads_all_time": 574,
+      "parameters": 11168796672,
+      "parameters_source": "safetensors"
+    },
+    "speakleash/Bielik-11B-v3.1-Instruct-GGUF": {
+      "downloads_30d": 16718,
+      "downloads_all_time": 16718,
+      "parameters": 11168796672,
+      "parameters_source": "gguf"
+    },
+    "speakleash/Bielik-11B-v3.1-Instruct-MLX-4bit": {
+      "downloads_30d": 965,
+      "downloads_all_time": 965,
+      "parameters": 11168796672,
+      "parameters_source": "safetensors"
+    },
+    "speakleash/Bielik-11B-v3.1-Instruct-MLX-8bit": {
+      "downloads_30d": 859,
+      "downloads_all_time": 859,
+      "parameters": 11168796672,
+      "parameters_source": "safetensors"
+    },
+    "speakleash/Bielik-11B-v3.1-Instruct-NVFP4": {
+      "downloads_30d": 203,
+      "downloads_all_time": 203,
+      "parameters": 11168796672,
+      "parameters_source": "safetensors"
+    },
+    "speakleash/Bielik-11B-v3.1-Instruct-NVFP4A16": {
+      "downloads_30d": 63,
+      "downloads_all_time": 63,
+      "parameters": 11168796672,
+      "parameters_source": "safetensors"
+    },
+    "speakleash/Bielik-11B-v3.2-Instruct": {
+      "downloads_30d": 1541,
+      "downloads_all_time": 1541,
+      "parameters": 11168796672,
+      "parameters_source": "safetensors"
+    },
+    "speakleash/Bielik-11B-v3.2-Instruct-AWQ": {
+      "downloads_30d": 163,
+      "downloads_all_time": 163,
+      "parameters": 11168796672,
+      "parameters_source": "safetensors"
+    },
+    "speakleash/Bielik-11B-v3.2-Instruct-FP8-Dynamic": {
+      "downloads_30d": 176,
+      "downloads_all_time": 176,
+      "parameters": 11168796672,
+      "parameters_source": "safetensors"
+    },
+    "speakleash/Bielik-11B-v3.2-Instruct-GGUF": {
+      "downloads_30d": 9286,
+      "downloads_all_time": 9286,
+      "parameters": 11168796672,
+      "parameters_source": "gguf"
+    },
+    "speakleash/Bielik-11B-v3.2-Instruct-MLX-4bit": {
+      "downloads_30d": 277,
+      "downloads_all_time": 277,
+      "parameters": 11168796672,
+      "parameters_source": "safetensors"
+    },
+    "speakleash/Bielik-11B-v3.2-Instruct-MLX-8bit": {
+      "downloads_30d": 295,
+      "downloads_all_time": 295,
+      "parameters": 11168796672,
+      "parameters_source": "safetensors"
+    },
+    "speakleash/Bielik-11B-v3.2-Instruct-NVFP4": {
+      "downloads_30d": 53,
+      "downloads_all_time": 53,
+      "parameters": 11168796672,
+      "parameters_source": "safetensors"
+    },
+    "speakleash/Bielik-11B-v3.2-Instruct-NVFP4A16": {
+      "downloads_30d": 67,
+      "downloads_all_time": 67,
+      "parameters": 11168796672,
+      "parameters_source": "safetensors"
+    },
+    "speakleash/Bielik-4.5B-v3": {
+      "downloads_30d": 345,
+      "downloads_all_time": 9532,
+      "parameters": 4757260288,
+      "parameters_source": "safetensors"
+    },
+    "speakleash/Bielik-4.5B-v3.0-Instruct": {
+      "downloads_30d": 2743,
+      "downloads_all_time": 124324,
+      "parameters": 4757260288,
+      "parameters_source": "safetensors"
+    },
+    "speakleash/Bielik-4.5B-v3.0-Instruct-AWQ": {
+      "downloads_30d": 85,
+      "downloads_all_time": 85,
+      "parameters": 4757260288,
+      "parameters_source": "safetensors"
+    },
+    "speakleash/Bielik-4.5B-v3.0-Instruct-FP8-Dynamic": {
+      "downloads_30d": 907,
+      "downloads_all_time": 18413,
+      "parameters": 4758980608,
+      "parameters_source": "safetensors"
+    },
+    "speakleash/Bielik-4.5B-v3.0-Instruct-GGUF": {
+      "downloads_30d": 17344,
+      "downloads_all_time": 126916,
+      "parameters": 4757260288,
+      "parameters_source": "gguf"
+    },
+    "speakleash/Bielik-4.5B-v3.0-Instruct-MLX-4bit": {
+      "downloads_30d": 282,
+      "downloads_all_time": 282,
+      "parameters": 4757260288,
+      "parameters_source": "safetensors"
+    },
+    "speakleash/Bielik-4.5B-v3.0-Instruct-MLX-8bit": {
+      "downloads_30d": 219,
+      "downloads_all_time": 2095,
+      "parameters": 4757260288,
+      "parameters_source": "safetensors"
+    },
+    "speakleash/Bielik-4.5B-v3.0-Instruct-NVFP4A16": {
+      "downloads_30d": 25,
+      "downloads_all_time": 25,
+      "parameters": 4757260288,
+      "parameters_source": "safetensors"
+    },
+    "speakleash/Bielik-7B-Instruct-v0.1": {
+      "downloads_30d": 3618,
+      "downloads_all_time": 279140,
+      "parameters": 7241732096,
+      "parameters_source": "safetensors"
+    },
+    "speakleash/Bielik-7B-Instruct-v0.1-3bit-HQQ": {
+      "downloads_30d": 17,
+      "downloads_all_time": 385,
+      "parameters": null,
+      "parameters_source": null
+    },
+    "speakleash/Bielik-7B-Instruct-v0.1-AWQ": {
+      "downloads_30d": 25,
+      "downloads_all_time": 3710,
+      "parameters": 7241732096,
+      "parameters_source": "safetensors"
+    },
+    "speakleash/Bielik-7B-Instruct-v0.1-EXL2": {
+      "downloads_30d": 24,
+      "downloads_all_time": 421,
+      "parameters": null,
+      "parameters_source": null
+    },
+    "speakleash/Bielik-7B-Instruct-v0.1-GGUF": {
+      "downloads_30d": 1973,
+      "downloads_all_time": 51143,
+      "parameters": 7241732096,
+      "parameters_source": "gguf"
+    },
+    "speakleash/Bielik-7B-Instruct-v0.1-GPTQ": {
+      "downloads_30d": 1427,
+      "downloads_all_time": 47358,
+      "parameters": 7243108352,
+      "parameters_source": "safetensors"
+    },
+    "speakleash/Bielik-7B-Instruct-v0.1-MLX": {
+      "downloads_30d": 487,
+      "downloads_all_time": 3795,
+      "parameters": 7241732096,
+      "parameters_source": "safetensors"
+    },
+    "speakleash/Bielik-7B-v0.1": {
+      "downloads_30d": 3028,
+      "downloads_all_time": 147682,
+      "parameters": 7241732096,
+      "parameters_source": "safetensors"
+    },
+    "speakleash/Bielik-Minitron-7B-v3.0-Instruct": {
+      "downloads_30d": 786,
+      "downloads_all_time": 81454,
+      "parameters": 7477727232,
+      "parameters_source": "safetensors"
+    },
+    "speakleash/Bielik-Minitron-7B-v3.0-Instruct-AWQ": {
+      "downloads_30d": 54,
+      "downloads_all_time": 54,
+      "parameters": 7477727232,
+      "parameters_source": "safetensors"
+    },
+    "speakleash/Bielik-Minitron-7B-v3.0-Instruct-FP8-Dynamic": {
+      "downloads_30d": 340,
+      "downloads_all_time": 34676,
+      "parameters": 7479201792,
+      "parameters_source": "safetensors"
+    },
+    "speakleash/Bielik-Minitron-7B-v3.0-Instruct-GGUF": {
+      "downloads_30d": 2819,
+      "downloads_all_time": 15138,
+      "parameters": 7477727232,
+      "parameters_source": "gguf"
+    },
+    "speakleash/Bielik-Minitron-7B-v3.0-Instruct-MLX-4bit": {
+      "downloads_30d": 109,
+      "downloads_all_time": 109,
+      "parameters": 7477727232,
+      "parameters_source": "safetensors"
+    },
+    "speakleash/Bielik-Minitron-7B-v3.0-Instruct-MLX-8bit": {
+      "downloads_30d": 123,
+      "downloads_all_time": 123,
+      "parameters": 7477727232,
+      "parameters_source": "safetensors"
+    },
+    "speakleash/Bielik-Minitron-7B-v3.0-Instruct-NVFP4": {
+      "downloads_30d": 29,
+      "downloads_all_time": 29,
+      "parameters": 7477727232,
+      "parameters_source": "safetensors"
+    },
+    "speakleash/Bielik-Minitron-7B-v3.0-Instruct-NVFP4A16": {
+      "downloads_30d": 28,
+      "downloads_all_time": 28,
+      "parameters": 7477727232,
+      "parameters_source": "safetensors"
+    },
+    "speakleash/Bielik-PL-11B-v3.0-Instruct": {
+      "downloads_30d": 215,
+      "downloads_all_time": 11061,
+      "parameters": 11167748096,
+      "parameters_source": "safetensors"
+    },
+    "speakleash/Bielik-PL-11B-v3.0-Instruct-GGUF": {
+      "downloads_30d": 1322,
+      "downloads_all_time": 1322,
+      "parameters": 11167748096,
+      "parameters_source": "gguf"
+    },
+    "speakleash/Bielik-PL-Minitron-7B-v3.0-Instruct": {
+      "downloads_30d": 57,
+      "downloads_all_time": 3266,
+      "parameters": 7476678656,
+      "parameters_source": "safetensors"
+    },
+    "speakleash/Bielik-PL-Minitron-7B-v3.0-Instruct-GGUF": {
+      "downloads_30d": 931,
+      "downloads_all_time": 931,
+      "parameters": 7476678656,
+      "parameters_source": "gguf"
+    },
+    "swiss-ai/Apertus-70B-2509": {
+      "downloads_30d": 1225,
+      "downloads_all_time": 114475,
+      "parameters": 70599864480,
+      "parameters_source": "safetensors"
+    },
+    "swiss-ai/Apertus-70B-Instruct-2509": {
+      "downloads_30d": 4586,
+      "downloads_all_time": 441931,
+      "parameters": 70599864480,
+      "parameters_source": "safetensors"
+    },
+    "swiss-ai/Apertus-8B-2509": {
+      "downloads_30d": 11997,
+      "downloads_all_time": 261251,
+      "parameters": 8053338176,
+      "parameters_source": "safetensors"
+    },
+    "swiss-ai/Apertus-8B-Instruct-2509": {
+      "downloads_30d": 16193,
+      "downloads_all_time": 4455643,
+      "parameters": 8053338176,
+      "parameters_source": "safetensors"
+    },
+    "swiss-ai/Apertus-v1.1-0.5B": {
+      "downloads_30d": 2406,
+      "downloads_all_time": 16797,
+      "parameters": 438349352,
+      "parameters_source": "safetensors"
+    },
+    "swiss-ai/Apertus-v1.1-0.5B-Instruct": {
+      "downloads_30d": 1977,
+      "downloads_all_time": 9006,
+      "parameters": 572567080,
+      "parameters_source": "safetensors"
+    },
+    "swiss-ai/Apertus-v1.1-0.5B-Instruct-MLX-INT3": {
+      "downloads_30d": 67,
+      "downloads_all_time": 273,
+      "parameters": 67415592,
+      "parameters_source": "safetensors"
+    },
+    "swiss-ai/Apertus-v1.1-0.5B-Instruct-MLX-INT4": {
+      "downloads_30d": 81,
+      "downloads_all_time": 337,
+      "parameters": 76918312,
+      "parameters_source": "safetensors"
+    },
+    "swiss-ai/Apertus-v1.1-0.5B-Instruct-MLX-INT6": {
+      "downloads_30d": 69,
+      "downloads_all_time": 263,
+      "parameters": 95923752,
+      "parameters_source": "safetensors"
+    },
+    "swiss-ai/Apertus-v1.1-1.5B": {
+      "downloads_30d": 1710,
+      "downloads_all_time": 7188,
+      "parameters": 1510019104,
+      "parameters_source": "safetensors"
+    },
+    "swiss-ai/Apertus-v1.1-1.5B-Instruct": {
+      "downloads_30d": 2455,
+      "downloads_all_time": 12028,
+      "parameters": 1510019104,
+      "parameters_source": "safetensors"
+    },
+    "swiss-ai/Apertus-v1.1-1.5B-Instruct-MLX-INT3": {
+      "downloads_30d": 66,
+      "downloads_all_time": 276,
+      "parameters": 1510019104,
+      "parameters_source": "safetensors"
+    },
+    "swiss-ai/Apertus-v1.1-1.5B-Instruct-MLX-INT4": {
+      "downloads_30d": 97,
+      "downloads_all_time": 330,
+      "parameters": 269553696,
+      "parameters_source": "safetensors"
+    },
+    "swiss-ai/Apertus-v1.1-1.5B-Instruct-MLX-INT6": {
+      "downloads_30d": 69,
+      "downloads_all_time": 254,
+      "parameters": 330371104,
+      "parameters_source": "safetensors"
+    },
+    "swiss-ai/Apertus-v1.1-1.5B-Instruct-vLLM-NVFP4A16": {
+      "downloads_30d": 84,
+      "downloads_all_time": 308,
+      "parameters": 1084297344,
+      "parameters_source": "safetensors"
+    },
+    "swiss-ai/Apertus-v1.1-4B": {
+      "downloads_30d": 2985,
+      "downloads_all_time": 9489,
+      "parameters": 3825361968,
+      "parameters_source": "safetensors"
+    },
+    "swiss-ai/Apertus-v1.1-4B-Instruct": {
+      "downloads_30d": 4004,
+      "downloads_all_time": 17479,
+      "parameters": 3825361968,
+      "parameters_source": "safetensors"
+    },
+    "swiss-ai/Apertus-v1.1-4B-Instruct-MLX-INT3": {
+      "downloads_30d": 66,
+      "downloads_all_time": 335,
+      "parameters": 3825361968,
+      "parameters_source": "safetensors"
+    },
+    "swiss-ai/Apertus-v1.1-4B-Instruct-MLX-INT4": {
+      "downloads_30d": 121,
+      "downloads_all_time": 573,
+      "parameters": 3825361968,
+      "parameters_source": "safetensors"
+    },
+    "swiss-ai/Apertus-v1.1-4B-Instruct-MLX-INT6": {
+      "downloads_30d": 83,
+      "downloads_all_time": 442,
+      "parameters": 3825361968,
+      "parameters_source": "safetensors"
+    },
+    "swiss-ai/Apertus-v1.5-70B": {
+      "downloads_30d": 3549,
+      "downloads_all_time": 38635,
+      "parameters": 72005819139,
+      "parameters_source": "safetensors"
+    },
+    "swiss-ai/Apertus-v1.5-70B-RL": {
+      "downloads_30d": 296,
+      "downloads_all_time": 337,
+      "parameters": 72005819139,
+      "parameters_source": "safetensors"
+    },
+    "swiss-ai/Apertus-v1.5-70B-SFT": {
+      "downloads_30d": 111,
+      "downloads_all_time": 176,
+      "parameters": 72005819139,
+      "parameters_source": "safetensors"
+    },
+    "swiss-ai/Apertus-v1.5-70B-base": {
+      "downloads_30d": 134,
+      "downloads_all_time": 829,
+      "parameters": 71942010529,
+      "parameters_source": "safetensors"
+    },
+    "swiss-ai/Apertus-v1.5-8B": {
+      "downloads_30d": 8941,
+      "downloads_all_time": 748855,
+      "parameters": 8903547555,
+      "parameters_source": "safetensors"
+    },
+    "swiss-ai/Apertus-v1.5-8B-DPO": {
+      "downloads_30d": 105,
+      "downloads_all_time": 177,
+      "parameters": 8903547555,
+      "parameters_source": "safetensors"
+    },
+    "swiss-ai/Apertus-v1.5-8B-RL": {
+      "downloads_30d": 394,
+      "downloads_all_time": 478,
+      "parameters": 8903547555,
+      "parameters_source": "safetensors"
+    },
+    "swiss-ai/Apertus-v1.5-8B-SFT": {
+      "downloads_30d": 782,
+      "downloads_all_time": 3411,
+      "parameters": 8903547555,
+      "parameters_source": "safetensors"
+    },
+    "swiss-ai/Apertus-v1.5-8B-base": {
+      "downloads_30d": 2853,
+      "downloads_all_time": 5322,
+      "parameters": 8839738945,
+      "parameters_source": "safetensors"
+    },
+    "utter-project/EuroLLM-1.7B": {
+      "downloads_30d": 15236,
+      "downloads_all_time": 260263,
+      "parameters": null,
+      "parameters_source": null
+    },
+    "utter-project/EuroLLM-1.7B-Instruct": {
+      "downloads_30d": 9327,
+      "downloads_all_time": 954192,
+      "parameters": 1656850432,
+      "parameters_source": "safetensors"
+    },
+    "utter-project/EuroLLM-22B-2512": {
+      "downloads_30d": 7669,
+      "downloads_all_time": 35615,
+      "parameters": 22637328384,
+      "parameters_source": "safetensors"
+    },
+    "utter-project/EuroLLM-22B-Instruct-2512": {
+      "downloads_30d": 6370,
+      "downloads_all_time": 610125,
+      "parameters": 22637328384,
+      "parameters_source": "safetensors"
+    },
+    "utter-project/EuroLLM-22B-Instruct-Preview": {
+      "downloads_30d": 1813,
+      "downloads_all_time": 36761,
+      "parameters": 22637328384,
+      "parameters_source": "safetensors"
+    },
+    "utter-project/EuroLLM-22B-Preview": {
+      "downloads_30d": 79,
+      "downloads_all_time": 2656,
+      "parameters": null,
+      "parameters_source": null
+    },
+    "utter-project/EuroLLM-9B": {
+      "downloads_30d": 947,
+      "downloads_all_time": 87511,
+      "parameters": 9152319488,
+      "parameters_source": "safetensors"
+    },
+    "utter-project/EuroLLM-9B-2512": {
+      "downloads_30d": 1819,
+      "downloads_all_time": 14692,
+      "parameters": 9152319488,
+      "parameters_source": "safetensors"
+    },
+    "utter-project/EuroLLM-9B-Instruct": {
+      "downloads_30d": 7614,
+      "downloads_all_time": 503959,
+      "parameters": 9152319488,
+      "parameters_source": "safetensors"
+    },
+    "utter-project/EuroLLM-9B-Instruct-2512": {
+      "downloads_30d": 9785,
+      "downloads_all_time": 169594,
+      "parameters": 9152319488,
+      "parameters_source": "safetensors"
+    },
+    "utter-project/EuroLLM1.5-9B-Base": {
+      "downloads_30d": 1165,
+      "downloads_all_time": 1175,
+      "parameters": 9152319488,
+      "parameters_source": "safetensors"
+    },
+    "utter-project/EuroLLM1.5-9B-SFT": {
+      "downloads_30d": 1001,
+      "downloads_all_time": 1934,
+      "parameters": 9152319488,
+      "parameters_source": "safetensors"
+    },
+    "utter-project/EuroMoE-2.6B-A0.6B-2512": {
+      "downloads_30d": 801,
+      "downloads_all_time": 5241,
+      "parameters": 2611528704,
+      "parameters_source": "safetensors"
+    },
+    "utter-project/EuroMoE-2.6B-A0.6B-Instruct-2512": {
+      "downloads_30d": 962,
+      "downloads_all_time": 7381,
+      "parameters": 2611528704,
+      "parameters_source": "safetensors"
+    },
+    "utter-project/EuroMoE-2.6B-A0.6B-Instruct-Preview": {
+      "downloads_30d": 1959,
+      "downloads_all_time": 31665,
+      "parameters": 2611528704,
+      "parameters_source": "safetensors"
+    },
+    "utter-project/EuroVLM-1.7B-Preview": {
+      "downloads_30d": 103,
+      "downloads_all_time": 3112,
+      "parameters": 2061162016,
+      "parameters_source": "safetensors"
+    },
+    "utter-project/EuroVLM-9B-Preview": {
+      "downloads_30d": 417,
+      "downloads_all_time": 8846,
+      "parameters": 9571583520,
+      "parameters_source": "safetensors"
+    },
+    "utter-project/TowerVideo-2B": {
+      "downloads_30d": 63,
+      "downloads_all_time": 1170,
+      "parameters": 3020206624,
+      "parameters_source": "safetensors"
+    },
+    "utter-project/TowerVideo-9B": {
+      "downloads_30d": 74,
+      "downloads_all_time": 532,
+      "parameters": 9656667680,
+      "parameters_source": "safetensors"
+    },
+    "utter-project/TowerVision-2B": {
+      "downloads_30d": 242,
+      "downloads_all_time": 2970,
+      "parameters": 3020061472,
+      "parameters_source": "safetensors"
+    },
+    "utter-project/TowerVision-9B": {
+      "downloads_30d": 88,
+      "downloads_all_time": 1446,
+      "parameters": 9656441888,
+      "parameters_source": "safetensors"
+    }
+  },
+  "rows": {
+    "bielik-11b-v3.2": {
+      "total_downloads_30d": 11858,
+      "total_downloads_all_time": 11858,
+      "repo_count": 8,
+      "fetched_repo_count": 8,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 11168796672,
+      "parameters_source_repo": "speakleash/Bielik-11B-v3.2-Instruct"
+    },
+    "bielik-11b-v3.1": {
+      "total_downloads_30d": 21405,
+      "total_downloads_all_time": 21410,
+      "repo_count": 8,
+      "fetched_repo_count": 8,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 11168796672,
+      "parameters_source_repo": "speakleash/Bielik-11B-v3.1-Instruct"
+    },
+    "bielik-11b-v3.0": {
+      "total_downloads_30d": 115324,
+      "total_downloads_all_time": 4318987,
+      "repo_count": 11,
+      "fetched_repo_count": 11,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 11339190972,
+      "parameters_source_repo": "speakleash/Bielik-11B-v3.0-Instruct-awq"
+    },
+    "bielik-minitron-7b-v3.0": {
+      "total_downloads_30d": 5276,
+      "total_downloads_all_time": 135808,
+      "repo_count": 10,
+      "fetched_repo_count": 10,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 7479201792,
+      "parameters_source_repo": "speakleash/Bielik-Minitron-7B-v3.0-Instruct-FP8-Dynamic"
+    },
+    "bielik-11b-v2.6": {
+      "total_downloads_30d": 1219,
+      "total_downloads_all_time": 176269,
+      "repo_count": 9,
+      "fetched_repo_count": 9,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 11510465240,
+      "parameters_source_repo": "speakleash/Bielik-11B-v2.6-Instruct-bnb-4bit"
+    },
+    "bielik-11b-v2.5": {
+      "total_downloads_30d": 389,
+      "total_downloads_all_time": 5990,
+      "repo_count": 5,
+      "fetched_repo_count": 5,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 11510465234,
+      "parameters_source_repo": "speakleash/Bielik-11B-v2.5-Instruct-bnb-4bit"
+    },
+    "bielik-11b-v2.3": {
+      "total_downloads_30d": 16060,
+      "total_downloads_all_time": 814635,
+      "repo_count": 10,
+      "fetched_repo_count": 10,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 11253994172,
+      "parameters_source_repo": "speakleash/Bielik-11B-v2.3-Instruct-W4A16"
+    },
+    "bielik-11b-v2.2": {
+      "total_downloads_30d": 3771,
+      "total_downloads_all_time": 173377,
+      "repo_count": 16,
+      "fetched_repo_count": 16,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 11170947072,
+      "parameters_source_repo": "speakleash/Bielik-11B-v2.2-Instruct-Quanto-8bit"
+    },
+    "bielik-11b-v2.1": {
+      "total_downloads_30d": 633,
+      "total_downloads_all_time": 32408,
+      "repo_count": 5,
+      "fetched_repo_count": 5,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 11168796672,
+      "parameters_source_repo": "speakleash/Bielik-11B-v2.1-Instruct"
+    },
+    "bielik-11b-v2.0": {
+      "total_downloads_30d": 739,
+      "total_downloads_all_time": 24711,
+      "repo_count": 5,
+      "fetched_repo_count": 5,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 11168796672,
+      "parameters_source_repo": "speakleash/Bielik-11B-v2.0-Instruct"
+    },
+    "bielik-11b-v2-base": {
+      "total_downloads_30d": 383,
+      "total_downloads_all_time": 42321,
+      "repo_count": 1,
+      "fetched_repo_count": 1,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 11168796672,
+      "parameters_source_repo": "speakleash/Bielik-11B-v2"
+    },
+    "bielik-4.5b-v3.0": {
+      "total_downloads_30d": 21950,
+      "total_downloads_all_time": 281672,
+      "repo_count": 8,
+      "fetched_repo_count": 8,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 4758980608,
+      "parameters_source_repo": "speakleash/Bielik-4.5B-v3.0-Instruct-FP8-Dynamic"
+    },
+    "bielik-1.5b-v3.0": {
+      "total_downloads_30d": 7963,
+      "total_downloads_all_time": 71245,
+      "repo_count": 10,
+      "fetched_repo_count": 10,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 1597244928,
+      "parameters_source_repo": "speakleash/Bielik-1.5B-v3.0-Instruct-FP8-Dynamic"
+    },
+    "bielik-7b-v0.1": {
+      "total_downloads_30d": 10599,
+      "total_downloads_all_time": 533634,
+      "repo_count": 8,
+      "fetched_repo_count": 8,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 7243108352,
+      "parameters_source_repo": "speakleash/Bielik-7B-Instruct-v0.1-GPTQ"
+    },
+    "llama-pllum-70b-2512": {
+      "total_downloads_30d": 215,
+      "total_downloads_all_time": 12940,
+      "repo_count": 2,
+      "fetched_repo_count": 2,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 70553755648,
+      "parameters_source_repo": "CYFRAGOVPL/Llama-PLLuM-70B-chat-2512"
+    },
+    "llama-pllum-70b-2508": {
+      "total_downloads_30d": 84,
+      "total_downloads_all_time": 5159,
+      "repo_count": 3,
+      "fetched_repo_count": 3,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 70553788416,
+      "parameters_source_repo": "CYFRAGOVPL/Llama-PLLuM-70B-chat-2508"
+    },
+    "llama-pllum-70b-2412": {
+      "total_downloads_30d": 114,
+      "total_downloads_all_time": 38838,
+      "repo_count": 3,
+      "fetched_repo_count": 3,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 70553739264,
+      "parameters_source_repo": "CYFRAGOVPL/Llama-PLLuM-70B-chat-2412"
+    },
+    "llama-pllum-8b-2512": {
+      "total_downloads_30d": 360,
+      "total_downloads_all_time": 4786,
+      "repo_count": 3,
+      "fetched_repo_count": 3,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 8030285824,
+      "parameters_source_repo": "CYFRAGOVPL/Llama-PLLuM-8B-instruct-2512"
+    },
+    "llama-pllum-8b-2508": {
+      "total_downloads_30d": 36,
+      "total_downloads_all_time": 1487,
+      "repo_count": 1,
+      "fetched_repo_count": 1,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 8030261248,
+      "parameters_source_repo": "CYFRAGOVPL/Llama-PLLuM-8B-base-2508"
+    },
+    "llama-pllum-8b-2412": {
+      "total_downloads_30d": 272,
+      "total_downloads_all_time": 70851,
+      "repo_count": 3,
+      "fetched_repo_count": 3,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 8030277632,
+      "parameters_source_repo": "CYFRAGOVPL/Llama-PLLuM-8B-chat-2412"
+    },
+    "pllum-12b-2512": {
+      "total_downloads_30d": 875,
+      "total_downloads_all_time": 45516,
+      "repo_count": 3,
+      "fetched_repo_count": 3,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 12247782400,
+      "parameters_source_repo": "CYFRAGOVPL/PLLuM-12B-base-2512"
+    },
+    "pllum-12b-2508": {
+      "total_downloads_30d": 40,
+      "total_downloads_all_time": 410,
+      "repo_count": 1,
+      "fetched_repo_count": 1,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 12247782400,
+      "parameters_source_repo": "CYFRAGOVPL/PLLuM-12B-base-2508"
+    },
+    "pllum-12b-2412": {
+      "total_downloads_30d": 1694,
+      "total_downloads_all_time": 181425,
+      "repo_count": 6,
+      "fetched_repo_count": 6,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 12247782400,
+      "parameters_source_repo": "CYFRAGOVPL/PLLuM-12B-base-2412"
+    },
+    "pllum-12b-nc-2507": {
+      "total_downloads_30d": 5,
+      "total_downloads_all_time": 6176,
+      "repo_count": 3,
+      "fetched_repo_count": 3,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 12247802880,
+      "parameters_source_repo": "CYFRAGOVPL/PLLuM-12b-nc-chat-2507"
+    },
+    "pllum-4b-2512": {
+      "total_downloads_30d": 613,
+      "total_downloads_all_time": 10186,
+      "repo_count": 3,
+      "fetched_repo_count": 3,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 4300079472,
+      "parameters_source_repo": "CYFRAGOVPL/PLLuM-4B-base-2512"
+    },
+    "pllum-8x7b-2412": {
+      "total_downloads_30d": 165,
+      "total_downloads_all_time": 28605,
+      "repo_count": 6,
+      "fetched_repo_count": 6,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 46702817280,
+      "parameters_source_repo": "CYFRAGOVPL/PLLuM-8x7B-chat-2412"
+    },
+    "qra-7b": {
+      "total_downloads_30d": 1777,
+      "total_downloads_all_time": 188516,
+      "repo_count": 1,
+      "fetched_repo_count": 1,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 6738415616,
+      "parameters_source_repo": "OPI-PG/Qra-7b"
+    },
+    "qra-13b": {
+      "total_downloads_30d": 1751,
+      "total_downloads_all_time": 149211,
+      "repo_count": 1,
+      "fetched_repo_count": 1,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 13015864320,
+      "parameters_source_repo": "OPI-PG/Qra-13b"
+    },
+    "qra-1b": {
+      "total_downloads_30d": 1841,
+      "total_downloads_all_time": 161852,
+      "repo_count": 1,
+      "fetched_repo_count": 1,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 1100048384,
+      "parameters_source_repo": "OPI-PG/Qra-1b"
+    },
+    "trurl-2-7b": {
+      "total_downloads_30d": 1794,
+      "total_downloads_all_time": 305191,
+      "repo_count": 2,
+      "fetched_repo_count": 2,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 6739785728,
+      "parameters_source_repo": "Voicelab/trurl-2-7b-8bit"
+    },
+    "trurl-2-13b": {
+      "total_downloads_30d": 1937,
+      "total_downloads_all_time": 360307,
+      "repo_count": 3,
+      "fetched_repo_count": 3,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": null,
+      "parameters_source_repo": null
+    },
+    "eurollm-22b-instruct-2512": {
+      "total_downloads_30d": 6370,
+      "total_downloads_all_time": 610125,
+      "repo_count": 1,
+      "fetched_repo_count": 1,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 22637328384,
+      "parameters_source_repo": "utter-project/EuroLLM-22B-Instruct-2512"
+    },
+    "eurollm-22b-2512": {
+      "total_downloads_30d": 7669,
+      "total_downloads_all_time": 35615,
+      "repo_count": 1,
+      "fetched_repo_count": 1,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 22637328384,
+      "parameters_source_repo": "utter-project/EuroLLM-22B-2512"
+    },
+    "eurollm-22b-instruct-preview": {
+      "total_downloads_30d": 1813,
+      "total_downloads_all_time": 36761,
+      "repo_count": 1,
+      "fetched_repo_count": 1,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 22637328384,
+      "parameters_source_repo": "utter-project/EuroLLM-22B-Instruct-Preview"
+    },
+    "eurollm-22b-preview": {
+      "total_downloads_30d": 79,
+      "total_downloads_all_time": 2656,
+      "repo_count": 1,
+      "fetched_repo_count": 1,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": null,
+      "parameters_source_repo": null
+    },
+    "eurollm-1.5-9b": {
+      "total_downloads_30d": 2166,
+      "total_downloads_all_time": 3109,
+      "repo_count": 2,
+      "fetched_repo_count": 2,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 9152319488,
+      "parameters_source_repo": "utter-project/EuroLLM1.5-9B-Base"
+    },
+    "eurollm-9b-2512": {
+      "total_downloads_30d": 1819,
+      "total_downloads_all_time": 14692,
+      "repo_count": 1,
+      "fetched_repo_count": 1,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 9152319488,
+      "parameters_source_repo": "utter-project/EuroLLM-9B-2512"
+    },
+    "eurollm-9b-instruct-2512": {
+      "total_downloads_30d": 9785,
+      "total_downloads_all_time": 169594,
+      "repo_count": 1,
+      "fetched_repo_count": 1,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 9152319488,
+      "parameters_source_repo": "utter-project/EuroLLM-9B-Instruct-2512"
+    },
+    "eurollm-9b-instruct": {
+      "total_downloads_30d": 7614,
+      "total_downloads_all_time": 503959,
+      "repo_count": 1,
+      "fetched_repo_count": 1,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 9152319488,
+      "parameters_source_repo": "utter-project/EuroLLM-9B-Instruct"
+    },
+    "eurollm-9b-base": {
+      "total_downloads_30d": 947,
+      "total_downloads_all_time": 87511,
+      "repo_count": 1,
+      "fetched_repo_count": 1,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 9152319488,
+      "parameters_source_repo": "utter-project/EuroLLM-9B"
+    },
+    "eurollm-1.7b-instruct": {
+      "total_downloads_30d": 9327,
+      "total_downloads_all_time": 954192,
+      "repo_count": 1,
+      "fetched_repo_count": 1,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 1656850432,
+      "parameters_source_repo": "utter-project/EuroLLM-1.7B-Instruct"
+    },
+    "eurollm-1.7b-base": {
+      "total_downloads_30d": 15236,
+      "total_downloads_all_time": 260263,
+      "repo_count": 1,
+      "fetched_repo_count": 1,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": null,
+      "parameters_source_repo": null
+    },
+    "euromoe-2.6b-2512": {
+      "total_downloads_30d": 3722,
+      "total_downloads_all_time": 44287,
+      "repo_count": 3,
+      "fetched_repo_count": 3,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 2611528704,
+      "parameters_source_repo": "utter-project/EuroMoE-2.6B-A0.6B-2512"
+    },
+    "openeurollm-prelude": {
+      "total_downloads_30d": 6600,
+      "total_downloads_all_time": 83361,
+      "repo_count": 1,
+      "fetched_repo_count": 1,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 9093567488,
+      "parameters_source_repo": "openeurollm/prelude-base"
+    },
+    "apertus-70b-2509": {
+      "total_downloads_30d": 5811,
+      "total_downloads_all_time": 556406,
+      "repo_count": 2,
+      "fetched_repo_count": 2,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 70599864480,
+      "parameters_source_repo": "swiss-ai/Apertus-70B-2509"
+    },
+    "apertus-8b-2509": {
+      "total_downloads_30d": 28190,
+      "total_downloads_all_time": 4716894,
+      "repo_count": 2,
+      "fetched_repo_count": 2,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 8053338176,
+      "parameters_source_repo": "swiss-ai/Apertus-8B-2509"
+    },
+    "apertus-v1.5-70b": {
+      "total_downloads_30d": 4090,
+      "total_downloads_all_time": 39977,
+      "repo_count": 4,
+      "fetched_repo_count": 4,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 72005819139,
+      "parameters_source_repo": "swiss-ai/Apertus-v1.5-70B"
+    },
+    "apertus-v1.5-8b": {
+      "total_downloads_30d": 13075,
+      "total_downloads_all_time": 758243,
+      "repo_count": 5,
+      "fetched_repo_count": 5,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 8903547555,
+      "parameters_source_repo": "swiss-ai/Apertus-v1.5-8B"
+    },
+    "apertus-v1.1-4b": {
+      "total_downloads_30d": 7259,
+      "total_downloads_all_time": 28318,
+      "repo_count": 5,
+      "fetched_repo_count": 5,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 3825361968,
+      "parameters_source_repo": "swiss-ai/Apertus-v1.1-4B"
+    },
+    "apertus-v1.1-1.5b": {
+      "total_downloads_30d": 4481,
+      "total_downloads_all_time": 20384,
+      "repo_count": 6,
+      "fetched_repo_count": 6,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 1510019104,
+      "parameters_source_repo": "swiss-ai/Apertus-v1.1-1.5B"
+    },
+    "apertus-v1.1-0.5b": {
+      "total_downloads_30d": 4600,
+      "total_downloads_all_time": 26676,
+      "repo_count": 5,
+      "fetched_repo_count": 5,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 572567080,
+      "parameters_source_repo": "swiss-ai/Apertus-v1.1-0.5B-Instruct"
+    },
+    "mistral-large-4": {
+      "total_downloads_30d": 23498,
+      "total_downloads_all_time": 36237,
+      "repo_count": 2,
+      "fetched_repo_count": 2,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": null,
+      "parameters_source_repo": null
+    },
+    "mistral-large-3-2512": {
+      "total_downloads_30d": 11275,
+      "total_downloads_all_time": 97503,
+      "repo_count": 5,
+      "fetched_repo_count": 5,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": null,
+      "parameters_source_repo": null
+    },
+    "mistral-medium-3.5-128b": {
+      "total_downloads_30d": 16566,
+      "total_downloads_all_time": 1135979,
+      "repo_count": 2,
+      "fetched_repo_count": 2,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 127704210176,
+      "parameters_source_repo": "mistralai/Mistral-Medium-3.5-128B"
+    },
+    "mistral-large-instruct-2411": {
+      "total_downloads_30d": 13511,
+      "total_downloads_all_time": 4956685,
+      "repo_count": 1,
+      "fetched_repo_count": 1,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 122610069504,
+      "parameters_source_repo": "mistralai/Mistral-Large-Instruct-2411"
+    },
+    "mistral-large-instruct-2407": {
+      "total_downloads_30d": 3378,
+      "total_downloads_all_time": 5050271,
+      "repo_count": 1,
+      "fetched_repo_count": 1,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 122610069504,
+      "parameters_source_repo": "mistralai/Mistral-Large-Instruct-2407"
+    },
+    "mistral-small-4-2603": {
+      "total_downloads_30d": 31659,
+      "total_downloads_all_time": 774176,
+      "repo_count": 3,
+      "fetched_repo_count": 3,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 119401317376,
+      "parameters_source_repo": "mistralai/Mistral-Small-4-119B-2603"
+    },
+    "mistral-small-3.2-2506": {
+      "total_downloads_30d": 111131,
+      "total_downloads_all_time": 5726962,
+      "repo_count": 1,
+      "fetched_repo_count": 1,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 24011361280,
+      "parameters_source_repo": "mistralai/Mistral-Small-3.2-24B-Instruct-2506"
+    },
+    "mistral-small-3.1-2503": {
+      "total_downloads_30d": 175510,
+      "total_downloads_all_time": 5177701,
+      "repo_count": 2,
+      "fetched_repo_count": 2,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 24011361280,
+      "parameters_source_repo": "mistralai/Mistral-Small-3.1-24B-Base-2503"
+    },
+    "mistral-small-24b-2501": {
+      "total_downloads_30d": 83964,
+      "total_downloads_all_time": 7796789,
+      "repo_count": 2,
+      "fetched_repo_count": 2,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 23572403200,
+      "parameters_source_repo": "mistralai/Mistral-Small-24B-Base-2501"
+    },
+    "mistral-nemo-2407": {
+      "total_downloads_30d": 89818,
+      "total_downloads_all_time": 16741911,
+      "repo_count": 3,
+      "fetched_repo_count": 3,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 12247782400,
+      "parameters_source_repo": "mistralai/Mistral-Nemo-Base-2407"
+    },
+    "mixtral-8x7b-v0.1": {
+      "total_downloads_30d": 326977,
+      "total_downloads_all_time": 33088706,
+      "repo_count": 2,
+      "fetched_repo_count": 2,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 46702792704,
+      "parameters_source_repo": "mistralai/Mixtral-8x7B-Instruct-v0.1"
+    },
+    "mixtral-8x22b-v0.1": {
+      "total_downloads_30d": 35283,
+      "total_downloads_all_time": 11319757,
+      "repo_count": 2,
+      "fetched_repo_count": 2,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 140630071296,
+      "parameters_source_repo": "mistralai/Mixtral-8x22B-Instruct-v0.1"
+    },
+    "magistral-small-2506": {
+      "total_downloads_30d": 5168,
+      "total_downloads_all_time": 811543,
+      "repo_count": 2,
+      "fetched_repo_count": 2,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 23572403200,
+      "parameters_source_repo": "mistralai/Magistral-Small-2506"
+    },
+    "magistral-small-2507": {
+      "total_downloads_30d": 2184,
+      "total_downloads_all_time": 159304,
+      "repo_count": 2,
+      "fetched_repo_count": 2,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 23572403200,
+      "parameters_source_repo": "mistralai/Magistral-Small-2507"
+    },
+    "magistral-small-2509": {
+      "total_downloads_30d": 26298,
+      "total_downloads_all_time": 391810,
+      "repo_count": 2,
+      "fetched_repo_count": 2,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 24011361280,
+      "parameters_source_repo": "mistralai/Magistral-Small-2509"
+    },
+    "ministral-3-14b-2512": {
+      "total_downloads_30d": 677251,
+      "total_downloads_all_time": 5089887,
+      "repo_count": 6,
+      "fetched_repo_count": 6,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 13945031680,
+      "parameters_source_repo": "mistralai/Ministral-3-14B-Base-2512"
+    },
+    "ministral-3-8b-2512": {
+      "total_downloads_30d": 254400,
+      "total_downloads_all_time": 2776110,
+      "repo_count": 6,
+      "fetched_repo_count": 6,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 8918026240,
+      "parameters_source_repo": "mistralai/Ministral-3-8B-Base-2512"
+    },
+    "ministral-3-3b-2512": {
+      "total_downloads_30d": 239559,
+      "total_downloads_all_time": 6112789,
+      "repo_count": 7,
+      "fetched_repo_count": 7,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 3849090048,
+      "parameters_source_repo": "mistralai/Ministral-3-3B-Base-2512"
+    },
+    "ministral-8b-2410": {
+      "total_downloads_30d": 120163,
+      "total_downloads_all_time": 8718714,
+      "repo_count": 1,
+      "fetched_repo_count": 1,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 8019808256,
+      "parameters_source_repo": "mistralai/Ministral-8B-Instruct-2410"
+    },
+    "mistral-small-instruct-2409": {
+      "total_downloads_30d": 8995,
+      "total_downloads_all_time": 5398817,
+      "repo_count": 1,
+      "fetched_repo_count": 1,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 22247282688,
+      "parameters_source_repo": "mistralai/Mistral-Small-Instruct-2409"
+    },
+    "mistral-7b-v0.3": {
+      "total_downloads_30d": 2208596,
+      "total_downloads_all_time": 62416084,
+      "repo_count": 2,
+      "fetched_repo_count": 2,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 7248023552,
+      "parameters_source_repo": "mistralai/Mistral-7B-Instruct-v0.3"
+    },
+    "mistral-7b-v0.2": {
+      "total_downloads_30d": 855828,
+      "total_downloads_all_time": 67562711,
+      "repo_count": 1,
+      "fetched_repo_count": 1,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 7241732096,
+      "parameters_source_repo": "mistralai/Mistral-7B-Instruct-v0.2"
+    },
+    "mistral-7b-v0.1": {
+      "total_downloads_30d": 409612,
+      "total_downloads_all_time": 46837712,
+      "repo_count": 2,
+      "fetched_repo_count": 2,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 7241732096,
+      "parameters_source_repo": "mistralai/Mistral-7B-Instruct-v0.1"
+    },
+    "teuken-7b-v0.6": {
+      "total_downloads_30d": 872,
+      "total_downloads_all_time": 672123,
+      "repo_count": 2,
+      "fetched_repo_count": 2,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 7453544448,
+      "parameters_source_repo": "openGPT-X/Teuken-7B-base-v0.6"
+    },
+    "teuken-7b-v0.4-research": {
+      "total_downloads_30d": 2010,
+      "total_downloads_all_time": 82729,
+      "repo_count": 1,
+      "fetched_repo_count": 1,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 7452725248,
+      "parameters_source_repo": "openGPT-X/Teuken-7B-instruct-research-v0.4"
+    },
+    "teuken-7b-v0.4-commercial": {
+      "total_downloads_30d": 1987,
+      "total_downloads_all_time": 110245,
+      "repo_count": 1,
+      "fetched_repo_count": 1,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 7452725248,
+      "parameters_source_repo": "openGPT-X/Teuken-7B-instruct-commercial-v0.4"
+    },
+    "kolibri-1": {
+      "total_downloads_30d": 0,
+      "total_downloads_all_time": 0,
+      "repo_count": 0,
+      "fetched_repo_count": 0,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": null,
+      "parameters_source_repo": null
+    },
+    "pharia-7b-control": {
+      "total_downloads_30d": 353,
+      "total_downloads_all_time": 82300,
+      "repo_count": 4,
+      "fetched_repo_count": 4,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 7041544704,
+      "parameters_source_repo": "Aleph-Alpha/Pharia-1-LLM-7B-control-aligned-hf"
+    },
+    "leo-hessianai-70b": {
+      "total_downloads_30d": 121,
+      "total_downloads_all_time": 19840,
+      "repo_count": 2,
+      "fetched_repo_count": 2,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 68976648192,
+      "parameters_source_repo": "LeoLM/leo-hessianai-70b"
+    },
+    "leo-hessianai-13b": {
+      "total_downloads_30d": 204,
+      "total_downloads_all_time": 107508,
+      "repo_count": 3,
+      "fetched_repo_count": 3,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": null,
+      "parameters_source_repo": null
+    },
+    "leo-hessianai-7b": {
+      "total_downloads_30d": 1217,
+      "total_downloads_all_time": 803423,
+      "repo_count": 3,
+      "fetched_repo_count": 3,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": null,
+      "parameters_source_repo": null
+    },
+    "leo-mistral-hessianai-7b": {
+      "total_downloads_30d": 294,
+      "total_downloads_all_time": 233897,
+      "repo_count": 2,
+      "fetched_repo_count": 2,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": null,
+      "parameters_source_repo": null
+    },
+    "velvet-14b": {
+      "total_downloads_30d": 2904,
+      "total_downloads_all_time": 72647,
+      "repo_count": 1,
+      "fetched_repo_count": 1,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 14080271360,
+      "parameters_source_repo": "AlmawaveLabs/Velvet-14B"
+    },
+    "velvet-2b": {
+      "total_downloads_30d": 2733,
+      "total_downloads_all_time": 91403,
+      "repo_count": 1,
+      "fetched_repo_count": 1,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 2223097856,
+      "parameters_source_repo": "AlmawaveLabs/Velvet-2B"
+    },
+    "minerva-7b-v1.0": {
+      "total_downloads_30d": 4939,
+      "total_downloads_all_time": 144958,
+      "repo_count": 3,
+      "fetched_repo_count": 3,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 7399542784,
+      "parameters_source_repo": "sapienzanlp/Minerva-7B-instruct-v1.0"
+    },
+    "minerva-3b-v1.0": {
+      "total_downloads_30d": 5500,
+      "total_downloads_all_time": 142567,
+      "repo_count": 1,
+      "fetched_repo_count": 1,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 2894236160,
+      "parameters_source_repo": "sapienzanlp/Minerva-3B-base-v1.0"
+    },
+    "minerva-1b-v1.0": {
+      "total_downloads_30d": 142,
+      "total_downloads_all_time": 29955,
+      "repo_count": 1,
+      "fetched_repo_count": 1,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 1006700544,
+      "parameters_source_repo": "sapienzanlp/Minerva-1B-base-v1.0"
+    },
+    "minerva-350m-v1.0": {
+      "total_downloads_30d": 5536,
+      "total_downloads_all_time": 163537,
+      "repo_count": 1,
+      "fetched_repo_count": 1,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 351573120,
+      "parameters_source_repo": "sapienzanlp/Minerva-350M-base-v1.0"
+    },
+    "modello-italia-9b": {
+      "total_downloads_30d": 3804,
+      "total_downloads_all_time": 127952,
+      "repo_count": 2,
+      "fetched_repo_count": 2,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 8537420800,
+      "parameters_source_repo": "sapienzanlp/modello-italia-9b"
+    },
+    "alia-40b-base": {
+      "total_downloads_30d": 2108,
+      "total_downloads_all_time": 455725,
+      "repo_count": 1,
+      "fetched_repo_count": 1,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 40433885184,
+      "parameters_source_repo": "BSC-LT/ALIA-40b"
+    },
+    "alia-40b-instruct-2606": {
+      "total_downloads_30d": 4209,
+      "total_downloads_all_time": 13622,
+      "repo_count": 2,
+      "fetched_repo_count": 2,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 40433885248,
+      "parameters_source_repo": "BSC-LT/ALIA-40b-instruct-2606-GGUF"
+    },
+    "alia-40b-instruct-2605": {
+      "total_downloads_30d": 310,
+      "total_downloads_all_time": 3210,
+      "repo_count": 2,
+      "fetched_repo_count": 2,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 40433885248,
+      "parameters_source_repo": "BSC-LT/ALIA-40b-instruct-2605-GGUF"
+    },
+    "alia-40b-instruct-2601": {
+      "total_downloads_30d": 412,
+      "total_downloads_all_time": 33305,
+      "repo_count": 2,
+      "fetched_repo_count": 2,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 40433885248,
+      "parameters_source_repo": "BSC-LT/ALIA-40b-instruct-2601-GGUF"
+    },
+    "salamandra-7b-base": {
+      "total_downloads_30d": 3890,
+      "total_downloads_all_time": 57110,
+      "repo_count": 3,
+      "fetched_repo_count": 3,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 7769280512,
+      "parameters_source_repo": "BSC-LT/salamandra-7b-base-fp8"
+    },
+    "salamandra-7b-instruct": {
+      "total_downloads_30d": 25695,
+      "total_downloads_all_time": 754672,
+      "repo_count": 5,
+      "fetched_repo_count": 5,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 7769280512,
+      "parameters_source_repo": "BSC-LT/salamandra-7b-instruct-fp8"
+    },
+    "salamandra-2b": {
+      "total_downloads_30d": 5120,
+      "total_downloads_all_time": 156961,
+      "repo_count": 7,
+      "fetched_repo_count": 7,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 2253997056,
+      "parameters_source_repo": "BSC-LT/salamandra-2b-base-fp8"
+    },
+    "flor-6.3b": {
+      "total_downloads_30d": 52,
+      "total_downloads_all_time": 661,
+      "repo_count": 2,
+      "fetched_repo_count": 2,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 6247272448,
+      "parameters_source_repo": "BSC-LT/Flor-6.3B-Instruct"
+    },
+    "poro-34b": {
+      "total_downloads_30d": 1287,
+      "total_downloads_all_time": 231978,
+      "repo_count": 4,
+      "fetched_repo_count": 4,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 35134453760,
+      "parameters_source_repo": "LumiOpen/Poro-34B-chat-GGUF"
+    },
+    "llama-poro-2-70b": {
+      "total_downloads_30d": 663,
+      "total_downloads_all_time": 41582,
+      "repo_count": 3,
+      "fetched_repo_count": 3,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 70553706496,
+      "parameters_source_repo": "LumiOpen/Llama-Poro-2-70B-Instruct"
+    },
+    "llama-poro-2-8b": {
+      "total_downloads_30d": 5183,
+      "total_downloads_all_time": 60208,
+      "repo_count": 7,
+      "fetched_repo_count": 7,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 8031309824,
+      "parameters_source_repo": "LumiOpen/Llama-Poro-2-8B-Long-Math-Reasoning-RL-Preview"
+    },
+    "viking-7b": {
+      "total_downloads_30d": 760,
+      "total_downloads_all_time": 57526,
+      "repo_count": 1,
+      "fetched_repo_count": 1,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 7550013440,
+      "parameters_source_repo": "LumiOpen/Viking-7B"
+    },
+    "viking-13b": {
+      "total_downloads_30d": 582,
+      "total_downloads_all_time": 35155,
+      "repo_count": 1,
+      "fetched_repo_count": 1,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 14030361600,
+      "parameters_source_repo": "LumiOpen/Viking-13B"
+    },
+    "viking-33b": {
+      "total_downloads_30d": 605,
+      "total_downloads_all_time": 32361,
+      "repo_count": 1,
+      "fetched_repo_count": 1,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 33119034368,
+      "parameters_source_repo": "LumiOpen/Viking-33B"
+    },
+    "bggpt-7b-v0.1": {
+      "total_downloads_30d": 273,
+      "total_downloads_all_time": 16944,
+      "repo_count": 2,
+      "fetched_repo_count": 2,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 7290884096,
+      "parameters_source_repo": "INSAIT-Institute/BgGPT-7B-Instruct-v0.1"
+    },
+    "bggpt-7b-v0.2": {
+      "total_downloads_30d": 358,
+      "total_downloads_all_time": 112836,
+      "repo_count": 2,
+      "fetched_repo_count": 2,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 7290884096,
+      "parameters_source_repo": "INSAIT-Institute/BgGPT-7B-Instruct-v0.2"
+    },
+    "bggpt-gemma3-27b": {
+      "total_downloads_30d": 3455,
+      "total_downloads_all_time": 25945,
+      "repo_count": 3,
+      "fetched_repo_count": 3,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 27432406640,
+      "parameters_source_repo": "INSAIT-Institute/BgGPT-Gemma-3-27B-IT"
+    },
+    "bggpt-gemma3-12b": {
+      "total_downloads_30d": 643,
+      "total_downloads_all_time": 219812,
+      "repo_count": 3,
+      "fetched_repo_count": 3,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 12187325040,
+      "parameters_source_repo": "INSAIT-Institute/BgGPT-Gemma-3-12B-IT"
+    },
+    "bggpt-gemma3-4b": {
+      "total_downloads_30d": 1694,
+      "total_downloads_all_time": 16420,
+      "repo_count": 3,
+      "fetched_repo_count": 3,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 4325147468,
+      "parameters_source_repo": "INSAIT-Institute/BgGPT-Gemma-3-4B-IT-GPTQ-W4A16"
+    },
+    "bggpt-gemma2-27b": {
+      "total_downloads_30d": 290,
+      "total_downloads_all_time": 12527,
+      "repo_count": 2,
+      "fetched_repo_count": 2,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 27227128320,
+      "parameters_source_repo": "INSAIT-Institute/BgGPT-Gemma-2-27B-IT-v1.0"
+    },
+    "bggpt-gemma2-9b": {
+      "total_downloads_30d": 398,
+      "total_downloads_all_time": 28389,
+      "repo_count": 2,
+      "fetched_repo_count": 2,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 9241705984,
+      "parameters_source_repo": "INSAIT-Institute/BgGPT-Gemma-2-9B-IT-v1.0"
+    },
+    "bggpt-gemma2-2.6b": {
+      "total_downloads_30d": 462,
+      "total_downloads_all_time": 22643,
+      "repo_count": 2,
+      "fetched_repo_count": 2,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 2614341888,
+      "parameters_source_repo": "INSAIT-Institute/BgGPT-Gemma-2-2.6B-IT-v1.0"
+    },
+    "mamaylm-gemma3-27b-v2": {
+      "total_downloads_30d": 1495,
+      "total_downloads_all_time": 10772,
+      "repo_count": 3,
+      "fetched_repo_count": 3,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 28842037282,
+      "parameters_source_repo": "INSAIT-Institute/MamayLM-Gemma-3-27B-IT-v2.0-FP8-dynamic"
+    },
+    "mamaylm-gemma3-12b-v2": {
+      "total_downloads_30d": 3194,
+      "total_downloads_all_time": 23665,
+      "repo_count": 2,
+      "fetched_repo_count": 2,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 12187325040,
+      "parameters_source_repo": "INSAIT-Institute/MamayLM-Gemma-3-12B-IT-v2.0"
+    },
+    "mamaylm-gemma3-12b-v1": {
+      "total_downloads_30d": 874,
+      "total_downloads_all_time": 45922,
+      "repo_count": 2,
+      "fetched_repo_count": 2,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 12187325040,
+      "parameters_source_repo": "INSAIT-Institute/MamayLM-Gemma-3-12B-IT-v1.0"
+    },
+    "mamaylm-gemma3-4b-v1": {
+      "total_downloads_30d": 3706,
+      "total_downloads_all_time": 26373,
+      "repo_count": 2,
+      "fetched_repo_count": 2,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 4300079472,
+      "parameters_source_repo": "INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0"
+    },
+    "mamaylm-gemma2-9b-v0.1": {
+      "total_downloads_30d": 330,
+      "total_downloads_all_time": 22503,
+      "repo_count": 2,
+      "fetched_repo_count": 2,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 9241705984,
+      "parameters_source_repo": "INSAIT-Institute/MamayLM-Gemma-2-9B-IT-v0.1"
+    },
+    "meltemi-7b-v1.5": {
+      "total_downloads_30d": 213,
+      "total_downloads_all_time": 39665,
+      "repo_count": 2,
+      "fetched_repo_count": 2,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 7482445824,
+      "parameters_source_repo": "ilsp/Meltemi-7B-Instruct-v1.5"
+    },
+    "meltemi-7b-v1": {
+      "total_downloads_30d": 224,
+      "total_downloads_all_time": 44896,
+      "repo_count": 5,
+      "fetched_repo_count": 5,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 7702227842,
+      "parameters_source_repo": "ilsp/Meltemi-7B-Instruct-v1-BnB-4bit"
+    },
+    "llama-krikri-8b": {
+      "total_downloads_30d": 5591,
+      "total_downloads_all_time": 124087,
+      "repo_count": 7,
+      "fetched_repo_count": 7,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 8420895380,
+      "parameters_source_repo": "ilsp/Llama-Krikri-8B-Instruct-bnb-4bit"
+    },
+    "occiglot-7b-eu5": {
+      "total_downloads_30d": 229,
+      "total_downloads_all_time": 322524,
+      "repo_count": 2,
+      "fetched_repo_count": 2,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 7241748480,
+      "parameters_source_repo": "occiglot/occiglot-7b-eu5-instruct"
+    },
+    "occiglot-7b-bilingual": {
+      "total_downloads_30d": 3800,
+      "total_downloads_all_time": 381668,
+      "repo_count": 8,
+      "fetched_repo_count": 8,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 7241748480,
+      "parameters_source_repo": "occiglot/occiglot-7b-de-en-instruct"
+    },
+    "croissantllm-base": {
+      "total_downloads_30d": 1214,
+      "total_downloads_all_time": 59840,
+      "repo_count": 3,
+      "fetched_repo_count": 3,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 1345423360,
+      "parameters_source_repo": "croissantllm/CroissantLLMBase-GGUF"
+    },
+    "croissantllm-chat-v0.1": {
+      "total_downloads_30d": 1109,
+      "total_downloads_all_time": 97680,
+      "repo_count": 8,
+      "fetched_repo_count": 8,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 1345431552,
+      "parameters_source_repo": "croissantllm/CroissantLLMChat-v0.1"
+    },
+    "gams3-12b": {
+      "total_downloads_30d": 191688,
+      "total_downloads_all_time": 476487,
+      "repo_count": 4,
+      "fetched_repo_count": 4,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 12772912896,
+      "parameters_source_repo": "cjvt/GaMS3-12B-Instruct-Lex"
+    },
+    "gams2-27b": {
+      "total_downloads_30d": 95,
+      "total_downloads_all_time": 1874,
+      "repo_count": 2,
+      "fetched_repo_count": 2,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 852480,
+      "parameters_source_repo": "cjvt/GaMS2-27B"
+    },
+    "gams-27b": {
+      "total_downloads_30d": 409,
+      "total_downloads_all_time": 38301,
+      "repo_count": 3,
+      "fetched_repo_count": 3,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 27227128320,
+      "parameters_source_repo": "cjvt/GaMS-27B"
+    },
+    "gams-9b": {
+      "total_downloads_30d": 1964,
+      "total_downloads_all_time": 53709,
+      "repo_count": 4,
+      "fetched_repo_count": 4,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 9241705984,
+      "parameters_source_repo": "cjvt/GaMS-9B"
+    },
+    "gams-2b": {
+      "total_downloads_30d": 397,
+      "total_downloads_all_time": 21210,
+      "repo_count": 2,
+      "fetched_repo_count": 2,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 3204165888,
+      "parameters_source_repo": "cjvt/GaMS-2B"
+    },
+    "gams-1b": {
+      "total_downloads_30d": 560,
+      "total_downloads_all_time": 17529,
+      "repo_count": 4,
+      "fetched_repo_count": 4,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 1540481024,
+      "parameters_source_repo": "cjvt/GaMS-1B"
+    },
+    "tildeopen-30b": {
+      "total_downloads_30d": 2839,
+      "total_downloads_all_time": 105092,
+      "repo_count": 1,
+      "fetched_repo_count": 1,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 30677882880,
+      "parameters_source_repo": "TildeAI/TildeOpen-30b"
+    },
+    "tildeopen-30b-64k": {
+      "total_downloads_30d": 504,
+      "total_downloads_all_time": 4168,
+      "repo_count": 1,
+      "fetched_repo_count": 1,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 30677882880,
+      "parameters_source_repo": "TildeAI/TildeOpen-30b-64k"
+    },
+    "soofi-s-instruct-preview": {
+      "total_downloads_30d": 122,
+      "total_downloads_all_time": 7588,
+      "repo_count": 6,
+      "fetched_repo_count": 6,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 31577940288,
+      "parameters_source_repo": "Soofi-Project/Soofi-S-Instruct-Preview-FP8"
+    },
+    "soofi-s-rhine-preview": {
+      "total_downloads_30d": 361,
+      "total_downloads_all_time": 3346,
+      "repo_count": 6,
+      "fetched_repo_count": 6,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 31591508800,
+      "parameters_source_repo": "Soofi-Project/Soofi-S-Rhine-Preview-FP8"
+    },
+    "soofi-s-isar-preview": {
+      "total_downloads_30d": 63128,
+      "total_downloads_all_time": 75589,
+      "repo_count": 6,
+      "fetched_repo_count": 6,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 31591508800,
+      "parameters_source_repo": "Soofi-Project/Soofi-S-Isar-Preview-FP8"
+    },
+    "soofi-s-base": {
+      "total_downloads_30d": 8,
+      "total_downloads_all_time": 1517,
+      "repo_count": 2,
+      "fetched_repo_count": 2,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 31577937344,
+      "parameters_source_repo": "Soofi-Project/Soofi-S-Base"
+    },
+    "domyn-edge": {
+      "total_downloads_30d": 3876,
+      "total_downloads_all_time": 5748,
+      "repo_count": 2,
+      "fetched_repo_count": 2,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 3928787968,
+      "parameters_source_repo": "domyn/Domyn-Edge-Base"
+    },
+    "domyn-small-v1.0": {
+      "total_downloads_30d": 1783,
+      "total_downloads_all_time": 11393,
+      "repo_count": 1,
+      "fetched_repo_count": 1,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 9815334912,
+      "parameters_source_repo": "domyn/Domyn-Small-v1.0"
+    },
+    "maestrale-chat-v0.4": {
+      "total_downloads_30d": 4392,
+      "total_downloads_all_time": 158672,
+      "repo_count": 4,
+      "fetched_repo_count": 4,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 7241748480,
+      "parameters_source_repo": "mii-llm/maestrale-chat-v0.4-alpha-sft"
+    },
+    "maestrale-chat-v0.3": {
+      "total_downloads_30d": 1549,
+      "total_downloads_all_time": 56225,
+      "repo_count": 5,
+      "fetched_repo_count": 5,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 7241748480,
+      "parameters_source_repo": "mii-llm/maestrale-chat-v0.3-alpha-GGUF"
+    },
+    "maestrale-chat-v0.2": {
+      "total_downloads_30d": 1469,
+      "total_downloads_all_time": 54913,
+      "repo_count": 1,
+      "fetched_repo_count": 1,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 7241748480,
+      "parameters_source_repo": "mii-llm/maestrale-chat-v0.2-alpha-sft"
+    },
+    "maestrale-chat-v0.1": {
+      "total_downloads_30d": 28,
+      "total_downloads_all_time": 173,
+      "repo_count": 1,
+      "fetched_repo_count": 1,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 7241748480,
+      "parameters_source_repo": "mii-llm/maestrale-chat-v0.1-alpha-sft"
+    },
+    "minerva-chat-v0.1": {
+      "total_downloads_30d": 2980,
+      "total_downloads_all_time": 99001,
+      "repo_count": 1,
+      "fetched_repo_count": 1,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 2894246400,
+      "parameters_source_repo": "mii-llm/minerva-chat-v0.1-alpha-sft"
+    },
+    "zagreus-0.4b-ita": {
+      "total_downloads_30d": 188,
+      "total_downloads_all_time": 5377,
+      "repo_count": 1,
+      "fetched_repo_count": 1,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 437760960,
+      "parameters_source_repo": "mii-llm/zagreus-0.4B-ita"
+    },
+    "zagreus-0.4b-fra": {
+      "total_downloads_30d": 143,
+      "total_downloads_all_time": 316,
+      "repo_count": 1,
+      "fetched_repo_count": 1,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 437760960,
+      "parameters_source_repo": "mii-llm/zagreus-0.4B-fra"
+    },
+    "zagreus-0.4b-spa": {
+      "total_downloads_30d": 141,
+      "total_downloads_all_time": 381,
+      "repo_count": 1,
+      "fetched_repo_count": 1,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 437760960,
+      "parameters_source_repo": "mii-llm/zagreus-0.4B-spa"
+    },
+    "zagreus-0.4b-por": {
+      "total_downloads_30d": 133,
+      "total_downloads_all_time": 419,
+      "repo_count": 1,
+      "fetched_repo_count": 1,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 437760960,
+      "parameters_source_repo": "mii-llm/zagreus-0.4B-por"
+    },
+    "open-zagreus-0.4b": {
+      "total_downloads_30d": 203,
+      "total_downloads_all_time": 611,
+      "repo_count": 1,
+      "fetched_repo_count": 1,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 437768640,
+      "parameters_source_repo": "mii-llm/open-zagreus-0.4B"
+    },
+    "nesso-4b": {
+      "total_downloads_30d": 117,
+      "total_downloads_all_time": 2968,
+      "repo_count": 2,
+      "fetched_repo_count": 2,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 4022468096,
+      "parameters_source_repo": "mii-llm/nesso-4B"
+    },
+    "nesso-0.4b-instruct": {
+      "total_downloads_30d": 130,
+      "total_downloads_all_time": 1452,
+      "repo_count": 1,
+      "fetched_repo_count": 1,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 560898240,
+      "parameters_source_repo": "mii-llm/nesso-0.4B-instruct"
+    },
+    "emma-5-boost": {
+      "total_downloads_30d": 0,
+      "total_downloads_all_time": 8,
+      "repo_count": 1,
+      "fetched_repo_count": 1,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 1387186688,
+      "parameters_source_repo": "mii-llm/emma-5-boost"
+    },
+    "pleias-3b-preview": {
+      "total_downloads_30d": 2267,
+      "total_downloads_all_time": 403095,
+      "repo_count": 1,
+      "fetched_repo_count": 1,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 3211926528,
+      "parameters_source_repo": "PleIAs/Pleias-3b-Preview"
+    },
+    "pleias-1.2b-preview": {
+      "total_downloads_30d": 2269,
+      "total_downloads_all_time": 418245,
+      "repo_count": 1,
+      "fetched_repo_count": 1,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 1195468800,
+      "parameters_source_repo": "PleIAs/Pleias-1.2b-Preview"
+    },
+    "pleias-350m-preview": {
+      "total_downloads_30d": 2402,
+      "total_downloads_all_time": 421790,
+      "repo_count": 1,
+      "fetched_repo_count": 1,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 353424384,
+      "parameters_source_repo": "PleIAs/Pleias-350m-Preview"
+    },
+    "baguettotron-600m": {
+      "total_downloads_30d": 778,
+      "total_downloads_all_time": 2356,
+      "repo_count": 1,
+      "fetched_repo_count": 1,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 608273408,
+      "parameters_source_repo": "PleIAs/baguettotron-600m"
+    },
+    "baguettotron": {
+      "total_downloads_30d": 5294,
+      "total_downloads_all_time": 49732,
+      "repo_count": 3,
+      "fetched_repo_count": 3,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 13290474240,
+      "parameters_source_repo": "PleIAs/Baguettotron-MoE"
+    },
+    "monad": {
+      "total_downloads_30d": 4139,
+      "total_downloads_all_time": 41915,
+      "repo_count": 1,
+      "fetched_repo_count": 1,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 56656128,
+      "parameters_source_repo": "PleIAs/Monad"
+    },
+    "velvet2-3b": {
+      "total_downloads_30d": 133,
+      "total_downloads_all_time": 214,
+      "repo_count": 1,
+      "fetched_repo_count": 1,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 3887792640,
+      "parameters_source_repo": "AlmawaveLabs/Velvet2-3B"
+    },
+    "gpt-sw3-126m": {
+      "total_downloads_30d": 6,
+      "total_downloads_all_time": 893762,
+      "repo_count": 4,
+      "fetched_repo_count": 4,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 186112512,
+      "parameters_source_repo": "AI-Sweden-Models/gpt-sw3-126m"
+    },
+    "gpt-sw3-356m": {
+      "total_downloads_30d": 0,
+      "total_downloads_all_time": 334511,
+      "repo_count": 4,
+      "fetched_repo_count": 4,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 470607872,
+      "parameters_source_repo": "AI-Sweden-Models/gpt-sw3-356m"
+    },
+    "gpt-sw3-1.3b": {
+      "total_downloads_30d": 17,
+      "total_downloads_all_time": 306790,
+      "repo_count": 4,
+      "fetched_repo_count": 4,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 1474940928,
+      "parameters_source_repo": "AI-Sweden-Models/gpt-sw3-1.3b-gguf"
+    },
+    "gpt-sw3-6.7b": {
+      "total_downloads_30d": 0,
+      "total_downloads_all_time": 68906,
+      "repo_count": 1,
+      "fetched_repo_count": 1,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 7111057408,
+      "parameters_source_repo": "AI-Sweden-Models/gpt-sw3-6.7b"
+    },
+    "gpt-sw3-20b": {
+      "total_downloads_30d": 48,
+      "total_downloads_all_time": 142016,
+      "repo_count": 5,
+      "fetched_repo_count": 5,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 20918423552,
+      "parameters_source_repo": "AI-Sweden-Models/gpt-sw3-20b"
+    },
+    "gpt-sw3-40b": {
+      "total_downloads_30d": 2,
+      "total_downloads_all_time": 59798,
+      "repo_count": 2,
+      "fetched_repo_count": 2,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 39926513664,
+      "parameters_source_repo": "AI-Sweden-Models/gpt-sw3-40b"
+    },
+    "gpt-sw3-6.7b-v2": {
+      "total_downloads_30d": 4,
+      "total_downloads_all_time": 262851,
+      "repo_count": 5,
+      "fetched_repo_count": 5,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 7111057408,
+      "parameters_source_repo": "AI-Sweden-Models/gpt-sw3-6.7b-v2"
+    },
+    "ai-sweden-llama3-8b": {
+      "total_downloads_30d": 2734,
+      "total_downloads_all_time": 97707,
+      "repo_count": 10,
+      "fetched_repo_count": 10,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 8030261248,
+      "parameters_source_repo": "AI-Sweden-Models/Llama-3-8B"
+    },
+    "norwai-llama2-7b": {
+      "total_downloads_30d": 0,
+      "total_downloads_all_time": 65548,
+      "repo_count": 1,
+      "fetched_repo_count": 1,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 7033270272,
+      "parameters_source_repo": "NorwAI/NorwAI-Llama2-7B"
+    },
+    "norwai-mistral-7b": {
+      "total_downloads_30d": 121,
+      "total_downloads_all_time": 111767,
+      "repo_count": 3,
+      "fetched_repo_count": 3,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 7536586752,
+      "parameters_source_repo": "NorwAI/NorwAI-Mistral-7B"
+    },
+    "norwai-mixtral-8x7b": {
+      "total_downloads_30d": 3,
+      "total_downloads_all_time": 2175,
+      "repo_count": 2,
+      "fetched_repo_count": 2,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 46997647360,
+      "parameters_source_repo": "NorwAI/NorwAI-Mixtral-8x7B"
+    },
+    "norwai-magistral-24b-reasoning": {
+      "total_downloads_30d": 48,
+      "total_downloads_all_time": 547909,
+      "repo_count": 1,
+      "fetched_repo_count": 1,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 23850910720,
+      "parameters_source_repo": "NorwAI/NorwAI-Magistral-24B-reasoning"
+    },
+    "alfred-40b-0723": {
+      "total_downloads_30d": 89,
+      "total_downloads_all_time": 5595,
+      "repo_count": 1,
+      "fetched_repo_count": 1,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": null,
+      "parameters_source_repo": null
+    },
+    "alfred-40b-1023": {
+      "total_downloads_30d": 122,
+      "total_downloads_all_time": 78719,
+      "repo_count": 1,
+      "fetched_repo_count": 1,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": null,
+      "parameters_source_repo": null
+    },
+    "openeurollm-prelude-long": {
+      "total_downloads_30d": 669,
+      "total_downloads_all_time": 669,
+      "repo_count": 1,
+      "fetched_repo_count": 1,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 9093567488,
+      "parameters_source_repo": "openeurollm/prelude-long"
+    },
+    "openeurollm-prelude-sft-excellent-v0.1": {
+      "total_downloads_30d": 0,
+      "total_downloads_all_time": 0,
+      "repo_count": 0,
+      "fetched_repo_count": 0,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": null,
+      "parameters_source_repo": null
+    },
+    "openeurollm-prelude-sft-excellent-v0.2": {
+      "total_downloads_30d": 0,
+      "total_downloads_all_time": 0,
+      "repo_count": 0,
+      "fetched_repo_count": 0,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": null,
+      "parameters_source_repo": null
+    },
+    "pixtral-12b-2409": {
+      "total_downloads_30d": 8706,
+      "total_downloads_all_time": 149764,
+      "repo_count": 2,
+      "fetched_repo_count": 2,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": null,
+      "parameters_source_repo": null
+    },
+    "pixtral-large-2411": {
+      "total_downloads_30d": 144,
+      "total_downloads_all_time": 4590,
+      "repo_count": 1,
+      "fetched_repo_count": 1,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": null,
+      "parameters_source_repo": null
+    },
+    "voxtral-3b-2507": {
+      "total_downloads_30d": 635465,
+      "total_downloads_all_time": 7193161,
+      "repo_count": 1,
+      "fetched_repo_count": 1,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 4676271104,
+      "parameters_source_repo": "mistralai/Voxtral-Mini-3B-2507"
+    },
+    "voxtral-24b-2507": {
+      "total_downloads_30d": 7181,
+      "total_downloads_all_time": 1003882,
+      "repo_count": 1,
+      "fetched_repo_count": 1,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 24261800960,
+      "parameters_source_repo": "mistralai/Voxtral-Small-24B-2507"
+    },
+    "velvet2-3b-vision": {
+      "total_downloads_30d": 63,
+      "total_downloads_all_time": 131,
+      "repo_count": 1,
+      "fetched_repo_count": 1,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 4330374592,
+      "parameters_source_repo": "AlmawaveLabs/Velvet2-3B-Vision"
+    },
+    "salamandra-7b-vision": {
+      "total_downloads_30d": 39,
+      "total_downloads_all_time": 3742,
+      "repo_count": 1,
+      "fetched_repo_count": 1,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 8187373088,
+      "parameters_source_repo": "BSC-LT/salamandra-7b-vision"
+    },
+    "salamandra-vl-7b-2512": {
+      "total_downloads_30d": 66,
+      "total_downloads_all_time": 2134,
+      "repo_count": 1,
+      "fetched_repo_count": 1,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 8898196480,
+      "parameters_source_repo": "BSC-LT/Salamandra-VL-7B-2512"
+    },
+    "eurovlm-1.7b-preview": {
+      "total_downloads_30d": 103,
+      "total_downloads_all_time": 3112,
+      "repo_count": 1,
+      "fetched_repo_count": 1,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 2061162016,
+      "parameters_source_repo": "utter-project/EuroVLM-1.7B-Preview"
+    },
+    "eurovlm-9b-preview": {
+      "total_downloads_30d": 417,
+      "total_downloads_all_time": 8846,
+      "repo_count": 1,
+      "fetched_repo_count": 1,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 9571583520,
+      "parameters_source_repo": "utter-project/EuroVLM-9B-Preview"
+    },
+    "towervision-2b": {
+      "total_downloads_30d": 242,
+      "total_downloads_all_time": 2970,
+      "repo_count": 1,
+      "fetched_repo_count": 1,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 3020061472,
+      "parameters_source_repo": "utter-project/TowerVision-2B"
+    },
+    "towervision-9b": {
+      "total_downloads_30d": 88,
+      "total_downloads_all_time": 1446,
+      "repo_count": 1,
+      "fetched_repo_count": 1,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 9656441888,
+      "parameters_source_repo": "utter-project/TowerVision-9B"
+    },
+    "pagnol-small": {
+      "total_downloads_30d": 104,
+      "total_downloads_all_time": 4743,
+      "repo_count": 1,
+      "fetched_repo_count": 1,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": null,
+      "parameters_source_repo": null
+    },
+    "pagnol-medium": {
+      "total_downloads_30d": 100,
+      "total_downloads_all_time": 1229,
+      "repo_count": 1,
+      "fetched_repo_count": 1,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 379994112,
+      "parameters_source_repo": "lightonai/pagnol-medium"
+    },
+    "pagnol-large": {
+      "total_downloads_30d": 57,
+      "total_downloads_all_time": 930,
+      "repo_count": 1,
+      "fetched_repo_count": 1,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": null,
+      "parameters_source_repo": null
+    },
+    "pagnol-xl": {
+      "total_downloads_30d": 87,
+      "total_downloads_all_time": 1688,
+      "repo_count": 1,
+      "fetched_repo_count": 1,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 1636401536,
+      "parameters_source_repo": "lightonai/pagnol-xl"
+    },
+    "mambaoutai-1.6b": {
+      "total_downloads_30d": 135,
+      "total_downloads_all_time": 1489,
+      "repo_count": 1,
+      "fetched_repo_count": 1,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 1622361216,
+      "parameters_source_repo": "lightonai/mambaoutai"
+    },
+    "tyr-7b": {
+      "total_downloads_30d": 111,
+      "total_downloads_all_time": 1017,
+      "repo_count": 1,
+      "fetched_repo_count": 1,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 7241732096,
+      "parameters_source_repo": "AI-Sweden-Models/tyr"
+    },
+    "gpt-sl-base": {
+      "total_downloads_30d": 197,
+      "total_downloads_all_time": 1955,
+      "repo_count": 1,
+      "fetched_repo_count": 1,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": null,
+      "parameters_source_repo": null
+    },
+    "towervideo-2b": {
+      "total_downloads_30d": 63,
+      "total_downloads_all_time": 1170,
+      "repo_count": 1,
+      "fetched_repo_count": 1,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 3020206624,
+      "parameters_source_repo": "utter-project/TowerVideo-2B"
+    },
+    "towervideo-9b": {
+      "total_downloads_30d": 74,
+      "total_downloads_all_time": 532,
+      "repo_count": 1,
+      "fetched_repo_count": 1,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 9656667680,
+      "parameters_source_repo": "utter-project/TowerVideo-9B"
+    },
+    "croissantcool-v0.1": {
+      "total_downloads_30d": 26,
+      "total_downloads_all_time": 620,
+      "repo_count": 1,
+      "fetched_repo_count": 1,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 1345423360,
+      "parameters_source_repo": "croissantllm/CroissantCool-v0.1"
+    },
+    "croissantcool-v0.2": {
+      "total_downloads_30d": 76,
+      "total_downloads_all_time": 14858,
+      "repo_count": 1,
+      "fetched_repo_count": 1,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 1345423360,
+      "parameters_source_repo": "croissantllm/CroissantCool-v0.2"
+    },
+    "velvet2-3b-speech": {
+      "total_downloads_30d": 25,
+      "total_downloads_all_time": 225,
+      "repo_count": 1,
+      "fetched_repo_count": 1,
+      "missing_repo_count": 0,
+      "complete": true,
+      "parameters": 4553887744,
+      "parameters_source_repo": "AlmawaveLabs/Velvet2-3B-Speech"
+    }
+  },
+  "fetch_errors": []
+}
