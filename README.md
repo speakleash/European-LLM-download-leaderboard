@@ -1,7 +1,7 @@
 # European LLM Hugging Face download leaderboard
 
 - **Snapshot date:** 2026-12-16
-- **Generated at:** 2026-12-16T02:06:16Z
+- **Generated at:** 2026-12-16T16:55:27Z
 - **Ranking metric:** `total_downloads_30d` (last 30 days, summed across official format variants)
 - **Rows:** 198
 
@@ -35,200 +35,200 @@ Daily estimates omit intervals where the catalog changed, its identity is unknow
 
 | Rank | Model | Country | Developer | Org | Downloads (30d) | Δ 30d | All-time | Momentum | Params | Repos |
 | ---: | --- | :---: | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| 1 | Mistral 7B v0.3 | FR | Mistral AI | [mistralai](https://huggingface.co/mistralai) | 2,377,462 | -6,676 | 63,176,608 | 3.8% | 7.25B | 2 |
-| 2 | Mistral 7B v0.2 | FR | Mistral AI | [mistralai](https://huggingface.co/mistralai) | 853,726 | -1,062 | 67,809,500 | 1.3% | 7.24B | 1 |
-| 3 | Ministral 3 14B (2512) | FR | Mistral AI | [mistralai](https://huggingface.co/mistralai) | 695,218 | +8,897 | 5,263,917 | 13.0% | 13.95B | 6 |
-| 4 | Voxtral Mini 3B (2507) | FR | Mistral AI | [mistralai](https://huggingface.co/mistralai) | 639,999 | -559 | 7,219,852 | 8.7% | 4.68B | 1 |
-| 5 | Mistral 7B v0.1 | FR | Mistral AI | [mistralai](https://huggingface.co/mistralai) | 398,556 | +35,243 | 46,951,201 | 0.8% | 7.24B | 2 |
-| 6 | Mistral Large 4 (1T-A52B) | FR | Mistral AI | [mistralai](https://huggingface.co/mistralai) | 392,216 | +54,528 | 409,207 | 77.0% | — | 2 |
-| 7 | Mixtral 8x7B v0.1 | FR | Mistral AI | [mistralai](https://huggingface.co/mistralai) | 317,069 | -2,003 | 33,172,156 | 1.0% | 46.70B | 2 |
-| 8 | Ministral 3 8B (2512) | FR | Mistral AI | [mistralai](https://huggingface.co/mistralai) | 266,494 | +536 | 2,849,617 | 9.0% | 8.92B | 6 |
-| 9 | Ministral 3 3B (2512) | FR | Mistral AI | [mistralai](https://huggingface.co/mistralai) | 249,277 | +2,105 | 6,181,330 | 4.0% | 3.85B | 7 |
-| 10 | Ministral 8B Instruct (2410) | FR | Mistral AI | [mistralai](https://huggingface.co/mistralai) | 195,943 | +6,968 | 8,808,191 | 2.2% | 8.02B | 1 |
-| 11 | Mistral Small 3.1 (24B, 2503) | FR | Mistral AI | [mistralai](https://huggingface.co/mistralai) | 194,854 | +5,433 | 5,236,018 | 3.7% | 24.01B | 2 |
-| 12 | GaMS3 12B | SI | CJVT UL (Center za jezikovne vire in tehnologije, University of Ljubljana) | [cjvt](https://huggingface.co/cjvt) | 145,780 | -77 | 477,667 | 25.2% | 12.77B | 4 |
-| 13 | Mistral Small 3.2 (24B, 2506) | FR | Mistral AI | [mistralai](https://huggingface.co/mistralai) | 95,671 | -5,427 | 5,751,451 | 1.6% | 24.01B | 1 |
-| 14 | Soofi S Isar Preview | DE | Soofi Project | [Soofi-Project](https://huggingface.co/Soofi-Project) | 91,139 | +3,019 | 103,727 | 44.7% | 31.59B | 6 |
-| 15 | Mistral Small 24B (2501) | FR | Mistral AI | [mistralai](https://huggingface.co/mistralai) | 88,593 | -247 | 7,821,213 | 1.1% | 23.57B | 2 |
-| 16 | Mistral NeMo (2407) | FR | Mistral AI | [mistralai](https://huggingface.co/mistralai) | 76,456 | -1,555 | 16,763,725 | 0.5% | 12.25B | 3 |
-| 17 | Mistral Small 4 (119B, 2603) | FR | Mistral AI | [mistralai](https://huggingface.co/mistralai) | 49,795 | +360 | 801,661 | 5.5% | 119.40B | 3 |
-| 18 | Bielik-11B v3.0 | PL | SpeakLeash / ACK Cyfronet AGH | [speakleash](https://huggingface.co/speakleash) | 43,067 | -1,645 | 4,334,933 | 1.0% | 11.34B | 11 |
-| 19 | Mixtral 8x22B v0.1 | FR | Mistral AI | [mistralai](https://huggingface.co/mistralai) | 36,266 | +1,524 | 11,333,338 | 0.3% | 140.63B | 2 |
-| 20 | Bielik-11B v3.2 | PL | SpeakLeash / ACK Cyfronet AGH | [speakleash](https://huggingface.co/speakleash) | 32,344 | +888 | 32,369 | 24.4% | 11.17B | 8 |
-| 21 | Magistral Small (2509) | FR | Mistral AI | [mistralai](https://huggingface.co/mistralai) | 28,896 | -64 | 399,504 | 5.8% | 24.01B | 2 |
-| 22 | Apertus 8B (2509) | CH | swiss-ai | [swiss-ai](https://huggingface.co/swiss-ai) | 27,091 | -327 | 4,723,660 | 0.6% | 8.05B | 2 |
-| 23 | Salamandra 7B Instruct | ES | BSC-LT | [BSC-LT](https://huggingface.co/BSC-LT) | 23,451 | +101 | 758,965 | 2.7% | 7.77B | 5 |
-| 24 | Bielik-4.5B v3.0 | PL | SpeakLeash | [speakleash](https://huggingface.co/speakleash) | 23,170 | +1,272 | 285,582 | 6.0% | 4.76B | 8 |
-| 25 | Mistral Medium 3.5 (128B) | FR | Mistral AI | [mistralai](https://huggingface.co/mistralai) | 18,265 | +296 | 1,141,571 | 1.5% | 127.70B | 2 |
-| 26 | Bielik-11B v3.1 | PL | SpeakLeash / ACK Cyfronet AGH | [speakleash](https://huggingface.co/speakleash) | 17,553 | -324 | 23,680 | 14.2% | 11.17B | 8 |
-| 27 | Bielik-11B v2.3 | PL | SpeakLeash / ACK Cyfronet AGH | [speakleash](https://huggingface.co/speakleash) | 15,859 | -663 | 819,260 | 1.7% | 11.25B | 10 |
-| 28 | Mistral Large Instruct (2411) | FR | Mistral AI | [mistralai](https://huggingface.co/mistralai) | 13,386 | +158 | 4,959,884 | 0.3% | 122.61B | 1 |
-| 29 | Mistral Large 3 (675B, 2512) | FR | Mistral AI | [mistralai](https://huggingface.co/mistralai) | 13,089 | +355 | 101,764 | 6.5% | — | 5 |
-| 30 | EuroLLM-1.7B (base) | EU | utter-project | [utter-project](https://huggingface.co/utter-project) | 12,446 | -930 | 261,770 | 3.4% | — | 1 |
-| 31 | Apertus v1.5 8B | CH | swiss-ai | [swiss-ai](https://huggingface.co/swiss-ai) | 10,798 | -109 | 760,396 | 1.3% | 8.90B | 5 |
-| 32 | Pixtral 12B (2409) | FR | Mistral AI | [mistralai](https://huggingface.co/mistralai) | 9,853 | +307 | 153,129 | 3.9% | — | 2 |
-| 33 | Bielik-1.5B v3.0 | PL | SpeakLeash | [speakleash](https://huggingface.co/speakleash) | 9,025 | +18 | 74,397 | 5.2% | 1.60B | 10 |
-| 34 | Bielik-7B v0.1 | PL | SpeakLeash | [speakleash](https://huggingface.co/speakleash) | 8,593 | -221 | 534,436 | 1.4% | 7.24B | 8 |
-| 35 | EuroLLM-9B-Instruct (2512) | EU | utter-project | [utter-project](https://huggingface.co/utter-project) | 8,588 | +220 | 170,396 | 3.2% | 9.15B | 1 |
-| 36 | Mistral Small Instruct (2409) | FR | Mistral AI | [mistralai](https://huggingface.co/mistralai) | 8,561 | -94 | 5,400,742 | 0.2% | 22.25B | 1 |
-| 37 | OpenEuroLLM Prelude-base 9B | EU | openeurollm | [openeurollm](https://huggingface.co/openeurollm) | 8,509 | +212 | 87,336 | 4.5% | 9.09B | 1 |
-| 38 | Voxtral Small 24B (2507) | FR | Mistral AI | [mistralai](https://huggingface.co/mistralai) | 7,455 | +79 | 1,005,798 | 0.7% | 24.26B | 1 |
-| 39 | Apertus v1.1 4B | CH | swiss-ai | [swiss-ai](https://huggingface.co/swiss-ai) | 7,372 | -55 | 31,125 | 5.6% | 3.83B | 5 |
-| 40 | Bielik-Minitron 7B v3.0 | PL | SpeakLeash / ACK Cyfronet AGH | [speakleash](https://huggingface.co/speakleash) | 6,964 | +1,118 | 138,430 | 2.9% | 7.48B | 10 |
-| 41 | EuroLLM-1.7B-Instruct | EU | utter-project | [utter-project](https://huggingface.co/utter-project) | 6,542 | -181 | 954,551 | 0.6% | 1.66B | 1 |
-| 42 | EuroLLM-22B (2512 base) | EU | utter-project | [utter-project](https://huggingface.co/utter-project) | 6,439 | -99 | 35,656 | 4.7% | 22.64B | 1 |
-| 43 | Minerva 3B v1.0 | IT | SapienzaNLP | [sapienzanlp](https://huggingface.co/sapienzanlp) | 5,546 | -18 | 144,128 | 2.3% | 2.89B | 1 |
-| 44 | Baguettotron | FR | PleIAs | [PleIAs](https://huggingface.co/PleIAs) | 5,538 | +93 | 50,558 | 3.7% | 13.29B | 3 |
-| 45 | Minerva 350M v1.0 | IT | SapienzaNLP | [sapienzanlp](https://huggingface.co/sapienzanlp) | 5,462 | -30 | 164,998 | 2.1% | 351.6M | 1 |
-| 46 | Apertus 70B (2509) | CH | swiss-ai | [swiss-ai](https://huggingface.co/swiss-ai) | 5,429 | -57 | 557,648 | 0.8% | 70.60B | 2 |
-| 47 | Apertus v1.1 1.5B | CH | swiss-ai | [swiss-ai](https://huggingface.co/swiss-ai) | 5,393 | -17 | 22,821 | 4.4% | 1.51B | 6 |
-| 48 | Magistral Small (2506) | FR | Mistral AI | [mistralai](https://huggingface.co/mistralai) | 5,303 | +105 | 813,009 | 0.6% | 23.57B | 2 |
-| 49 | Salamandra 2B | ES | BSC-LT | [BSC-LT](https://huggingface.co/BSC-LT) | 5,261 | +194 | 158,870 | 2.0% | 2.25B | 7 |
-| 50 | MamayLM Gemma 3 4B v1.0 | UA | INSAIT | [INSAIT-Institute](https://huggingface.co/INSAIT-Institute) | 5,253 | +16 | 28,678 | 4.1% | 4.30B | 2 |
-| 51 | EuroLLM-9B-Instruct | EU | utter-project | [utter-project](https://huggingface.co/utter-project) | 5,034 | -201 | 504,417 | 0.8% | 9.15B | 1 |
-| 52 | Minerva 7B v1.0 | IT | SapienzaNLP | [sapienzanlp](https://huggingface.co/sapienzanlp) | 4,951 | -2 | 146,127 | 2.0% | 7.40B | 3 |
-| 53 | EuroLLM-22B-Instruct (2512) | EU | utter-project | [utter-project](https://huggingface.co/utter-project) | 4,897 | -73 | 610,435 | 0.7% | 22.64B | 1 |
-| 54 | Bielik-11B v2.2 | PL | SpeakLeash / ACK Cyfronet AGH | [speakleash](https://huggingface.co/speakleash) | 4,829 | +47 | 175,230 | 1.8% | 11.17B | 16 |
-| 55 | Llama-Krikri 8B | GR | ILSP | [ilsp](https://huggingface.co/ilsp) | 4,785 | +73 | 125,312 | 2.1% | 8.42B | 7 |
-| 56 | Maestrale Chat v0.4 | IT | mii-llm | [mii-llm](https://huggingface.co/mii-llm) | 4,415 | -15 | 159,893 | 1.7% | 7.24B | 4 |
-| 57 | Apertus v1.5 70B | CH | swiss-ai | [swiss-ai](https://huggingface.co/swiss-ai) | 4,198 | +131 | 40,890 | 3.0% | 72.01B | 4 |
-| 58 | Teuken 7B v0.4 (commercial) | DE | openGPT-X | [openGPT-X](https://huggingface.co/openGPT-X) | 4,178 | +470 | 113,000 | 2.0% | 7.45B | 1 |
-| 59 | ALIA 40B Instruct (2606) | ES | BSC-LT | [BSC-LT](https://huggingface.co/BSC-LT) | 4,112 | -16 | 13,919 | 3.6% | 40.43B | 2 |
-| 60 | Llama-Poro 2 8B | FI | LumiOpen | [LumiOpen](https://huggingface.co/LumiOpen) | 3,931 | -29 | 61,066 | 2.4% | 8.03B | 7 |
-| 61 | Modello Italia 9B | IT | SapienzaNLP | [sapienzanlp](https://huggingface.co/sapienzanlp) | 3,868 | -13 | 129,108 | 1.7% | 8.54B | 2 |
-| 62 | Occiglot 7B (bilingual) | EU | occiglot | [occiglot](https://huggingface.co/occiglot) | 3,711 | -29 | 382,566 | 0.8% | 7.24B | 8 |
-| 63 | LeoLM HessianAI 7B | DE | LeoLM | [LeoLM](https://huggingface.co/LeoLM) | 3,696 | +556 | 806,328 | 0.4% | — | 3 |
-| 64 | Mistral Large Instruct (2407) | FR | Mistral AI | [mistralai](https://huggingface.co/mistralai) | 3,457 | -16 | 5,051,273 | 0.1% | 122.61B | 1 |
-| 65 | Domyn Edge | IT | Domyn | [domyn](https://huggingface.co/domyn) | 3,257 | +113 | 6,589 | 3.1% | 3.93B | 2 |
-| 66 | BgGPT Gemma 3 27B | BG | INSAIT | [INSAIT-Institute](https://huggingface.co/INSAIT-Institute) | 3,237 | +3 | 26,199 | 2.6% | 27.43B | 3 |
-| 67 | Pharia-1-LLM-7B-control | DE | Aleph Alpha | [Aleph-Alpha](https://huggingface.co/Aleph-Alpha) | 3,218 | +807 | 85,349 | 1.7% | 7.04B | 4 |
-| 68 | EuroMoE 2.6B-A0.6B (2512) | EU | utter-project | [utter-project](https://huggingface.co/utter-project) | 3,189 | -37 | 44,834 | 2.2% | 2.61B | 3 |
-| 69 | Monad | FR | PleIAs | [PleIAs](https://huggingface.co/PleIAs) | 3,184 | +27 | 42,487 | 2.2% | 56.7M | 1 |
-| 70 | Teuken 7B v0.4 (research) | DE | openGPT-X | [openGPT-X](https://huggingface.co/openGPT-X) | 3,129 | +226 | 84,434 | 1.7% | 7.45B | 1 |
-| 71 | Apertus v1.1 0.5B | CH | swiss-ai | [swiss-ai](https://huggingface.co/swiss-ai) | 2,922 | -215 | 27,311 | 2.3% | 572.6M | 5 |
-| 72 | Minerva Chat v0.1 | IT | mii-llm | [mii-llm](https://huggingface.co/mii-llm) | 2,896 | -22 | 99,753 | 1.4% | 2.89B | 1 |
-| 73 | Velvet 14B | IT | Almawave | [AlmawaveLabs](https://huggingface.co/AlmawaveLabs) | 2,843 | -16 | 73,383 | 1.6% | 14.08B | 1 |
-| 74 | Teuken 7B v0.6 | DE | openGPT-X | [openGPT-X](https://huggingface.co/openGPT-X) | 2,772 | +598 | 674,329 | 0.4% | 7.45B | 2 |
-| 75 | Velvet 2B | IT | Almawave | [AlmawaveLabs](https://huggingface.co/AlmawaveLabs) | 2,767 | -15 | 92,193 | 1.4% | 2.22B | 1 |
-| 76 | MamayLM Gemma 3 12B v2.0 | UA | INSAIT | [INSAIT-Institute](https://huggingface.co/INSAIT-Institute) | 2,719 | +6 | 24,169 | 2.2% | 12.19B | 2 |
-| 77 | AI Sweden Llama 3 8B | SE | AI Sweden | [AI-Sweden-Models](https://huggingface.co/AI-Sweden-Models) | 2,688 | +136 | 98,249 | 1.4% | 8.03B | 10 |
-| 78 | Magistral Small (2507) | FR | Mistral AI | [mistralai](https://huggingface.co/mistralai) | 2,443 | +14 | 159,918 | 0.9% | 23.57B | 2 |
-| 79 | TildeOpen 30B | LV | Tilde | [TildeAI](https://huggingface.co/TildeAI) | 2,443 | -42 | 105,363 | 1.2% | 30.68B | 1 |
-| 80 | Pleias 350M Preview | FR | PleIAs | [PleIAs](https://huggingface.co/PleIAs) | 2,433 | +86 | 422,511 | 0.5% | 353.4M | 1 |
-| 81 | Salamandra 7B (base) | ES | BSC-LT | [BSC-LT](https://huggingface.co/BSC-LT) | 2,304 | +32 | 57,592 | 1.5% | 7.77B | 3 |
-| 82 | EuroLLM 1.5 9B | EU | utter-project | [utter-project](https://huggingface.co/utter-project) | 2,212 | +18 | 3,373 | 2.1% | 9.15B | 2 |
-| 83 | Pleias 3B Preview | FR | PleIAs | [PleIAs](https://huggingface.co/PleIAs) | 2,185 | +46 | 403,662 | 0.4% | 3.21B | 1 |
-| 84 | Pleias 1.2B Preview | FR | PleIAs | [PleIAs](https://huggingface.co/PleIAs) | 2,167 | +49 | 418,840 | 0.4% | 1.20B | 1 |
-| 85 | Bielik-11B v2.6 | PL | SpeakLeash / ACK Cyfronet AGH | [speakleash](https://huggingface.co/speakleash) | 1,888 | +14 | 177,273 | 0.7% | 11.51B | 9 |
-| 86 | BgGPT Gemma 3 4B | BG | INSAIT | [INSAIT-Institute](https://huggingface.co/INSAIT-Institute) | 1,698 | -26 | 16,662 | 1.5% | 4.33B | 3 |
-| 87 | MamayLM Gemma 3 12B v1.0 | UA | INSAIT | [INSAIT-Institute](https://huggingface.co/INSAIT-Institute) | 1,590 | +37 | 46,923 | 1.1% | 12.19B | 2 |
-| 88 | GaMS 9B | SI | CJVT UL (Center za jezikovne vire in tehnologije, University of Ljubljana) | [cjvt](https://huggingface.co/cjvt) | 1,551 | -54 | 53,867 | 1.0% | 9.24B | 4 |
-| 89 | Maestrale Chat v0.3 | IT | mii-llm | [mii-llm](https://huggingface.co/mii-llm) | 1,532 | -8 | 56,624 | 1.0% | 7.24B | 5 |
-| 90 | Domyn Small v1.0 | IT | Domyn | [domyn](https://huggingface.co/domyn) | 1,508 | -28 | 11,733 | 1.3% | 9.82B | 1 |
-| 91 | TRURL 2 13B | PL | Voicelab | [Voicelab](https://huggingface.co/Voicelab) | 1,479 | -57 | 360,444 | 0.3% | — | 3 |
-| 92 | BgGPT Gemma 3 12B | BG | INSAIT | [INSAIT-Institute](https://huggingface.co/INSAIT-Institute) | 1,474 | +21 | 220,750 | 0.5% | 12.19B | 3 |
-| 93 | MamayLM Gemma 3 27B v2.0 | UA | INSAIT | [INSAIT-Institute](https://huggingface.co/INSAIT-Institute) | 1,461 | +51 | 11,048 | 1.3% | 28.84B | 3 |
-| 94 | Qra 1B | PL | OPI-PG | [OPI-PG](https://huggingface.co/OPI-PG) | 1,451 | -56 | 161,992 | 0.6% | 1.10B | 1 |
-| 95 | Maestrale Chat v0.2 | IT | mii-llm | [mii-llm](https://huggingface.co/mii-llm) | 1,442 | -10 | 55,286 | 0.9% | 7.24B | 1 |
-| 96 | EuroLLM-22B-Instruct (Preview) | EU | utter-project | [utter-project](https://huggingface.co/utter-project) | 1,402 | -52 | 36,893 | 1.0% | 22.64B | 1 |
-| 97 | Qra 7B | PL | OPI-PG | [OPI-PG](https://huggingface.co/OPI-PG) | 1,380 | -53 | 188,644 | 0.5% | 6.74B | 1 |
-| 98 | TRURL 2 7B | PL | Voicelab | [Voicelab](https://huggingface.co/Voicelab) | 1,364 | -56 | 305,296 | 0.3% | 6.74B | 2 |
-| 99 | EuroLLM-9B (2512) | EU | utter-project | [utter-project](https://huggingface.co/utter-project) | 1,342 | -30 | 14,724 | 1.2% | 9.15B | 1 |
-| 100 | Qra 13B | PL | OPI-PG | [OPI-PG](https://huggingface.co/OPI-PG) | 1,327 | -55 | 149,309 | 0.5% | 13.02B | 1 |
-| 101 | CroissantLLM Base | FR | croissantllm | [croissantllm](https://huggingface.co/croissantllm) | 1,300 | +30 | 60,262 | 0.8% | 1.35B | 3 |
-| 102 | PLLuM 12B (2412) | PL | CYFRAGOVPL / PLLuM consortium | [CYFRAGOVPL](https://huggingface.co/CYFRAGOVPL) | 1,292 | -54 | 181,501 | 0.5% | 12.25B | 6 |
-| 103 | CroissantLLM Chat v0.1 | FR | croissantllm | [croissantllm](https://huggingface.co/croissantllm) | 1,254 | +38 | 98,032 | 0.6% | 1.35B | 8 |
-| 104 | Poro 34B | FI | LumiOpen | [LumiOpen](https://huggingface.co/LumiOpen) | 1,240 | +9 | 232,370 | 0.4% | 35.13B | 4 |
-| 105 | Bielik-11B v2.0 | PL | SpeakLeash / ACK Cyfronet AGH | [speakleash](https://huggingface.co/speakleash) | 1,131 | -24 | 25,317 | 0.9% | 11.17B | 5 |
-| 106 | ALIA 40B (base) | ES | BSC-LT | [BSC-LT](https://huggingface.co/BSC-LT) | 1,126 | +6 | 456,072 | 0.2% | 40.43B | 1 |
-| 107 | Bielik-11B v2.1 | PL | SpeakLeash / ACK Cyfronet AGH | [speakleash](https://huggingface.co/speakleash) | 1,072 | -21 | 33,019 | 0.8% | 11.17B | 5 |
-| 108 | PLLuM 12B (2512) | PL | CYFRAGOVPL / PLLuM consortium | [CYFRAGOVPL](https://huggingface.co/CYFRAGOVPL) | 836 | +1 | 45,786 | 0.6% | 12.25B | 3 |
-| 109 | Viking 7B | FI | LumiOpen | [LumiOpen](https://huggingface.co/LumiOpen) | 833 | -2 | 57,845 | 0.5% | 7.55B | 1 |
-| 110 | Bielik-11B v2.5 | PL | SpeakLeash / ACK Cyfronet AGH | [speakleash](https://huggingface.co/speakleash) | 830 | +19 | 6,609 | 0.8% | 11.51B | 5 |
-| 111 | BgGPT Gemma 2 9B | BG | INSAIT | [INSAIT-Institute](https://huggingface.co/INSAIT-Institute) | 804 | +287 | 28,876 | 0.6% | 9.24B | 2 |
-| 112 | Baguettotron 600M | FR | PleIAs | [PleIAs](https://huggingface.co/PleIAs) | 766 | +24 | 2,553 | 0.7% | 608.3M | 1 |
-| 113 | OpenEuroLLM Prelude-long 9B | EU | OpenEuroLLM | [openeurollm](https://huggingface.co/openeurollm) | 719 | +6 | 815 | 0.7% | 9.09B | 1 |
-| 114 | EuroLLM-9B (base) | EU | utter-project | [utter-project](https://huggingface.co/utter-project) | 683 | -139 | 87,631 | 0.4% | 9.15B | 1 |
-| 115 | GaMS2 27B | SI | CJVT UL (Center za jezikovne vire in tehnologije, University of Ljubljana) | [cjvt](https://huggingface.co/cjvt) | 613 | +234 | 2,411 | 0.6% | 852,480 | 2 |
-| 116 | Viking 33B | FI | LumiOpen | [LumiOpen](https://huggingface.co/LumiOpen) | 606 | -2 | 32,547 | 0.5% | 33.12B | 1 |
-| 117 | BgGPT Gemma 2 2.6B | BG | INSAIT | [INSAIT-Institute](https://huggingface.co/INSAIT-Institute) | 602 | +17 | 22,856 | 0.5% | 2.61B | 2 |
-| 118 | Llama-Poro 2 70B | FI | LumiOpen | [LumiOpen](https://huggingface.co/LumiOpen) | 585 | -6 | 41,740 | 0.4% | 70.55B | 3 |
-| 119 | Viking 13B | FI | LumiOpen | [LumiOpen](https://huggingface.co/LumiOpen) | 544 | 0 | 35,311 | 0.4% | 14.03B | 1 |
-| 120 | TildeOpen 30B (64k) | LV | Tilde | [TildeAI](https://huggingface.co/TildeAI) | 529 | 0 | 4,342 | 0.5% | 30.68B | 1 |
-| 121 | GaMS 1B | SI | CJVT UL (Center za jezikovne vire in tehnologije, University of Ljubljana) | [cjvt](https://huggingface.co/cjvt) | 522 | -14 | 17,668 | 0.4% | 1.54B | 4 |
-| 122 | GaMS 2B | SI | CJVT UL (Center za jezikovne vire in tehnologije, University of Ljubljana) | [cjvt](https://huggingface.co/cjvt) | 511 | +79 | 21,462 | 0.4% | 3.20B | 2 |
-| 123 | ALIA 40B Instruct (2601) | ES | BSC-LT | [BSC-LT](https://huggingface.co/BSC-LT) | 509 | +10 | 33,491 | 0.4% | 40.43B | 2 |
-| 124 | Nesso 4B | IT | mii-llm | [mii-llm](https://huggingface.co/mii-llm) | 485 | +20 | 3,368 | 0.5% | 4.02B | 2 |
-| 125 | PLLuM 4B (2512) | PL | CYFRAGOVPL / PLLuM consortium | [CYFRAGOVPL](https://huggingface.co/CYFRAGOVPL) | 477 | +19 | 10,280 | 0.4% | 4.30B | 3 |
-| 126 | BgGPT Gemma 2 27B | BG | INSAIT | [INSAIT-Institute](https://huggingface.co/INSAIT-Institute) | 463 | +127 | 12,762 | 0.4% | 27.23B | 2 |
-| 127 | Meltemi 7B v1.5 | GR | ILSP | [ilsp](https://huggingface.co/ilsp) | 441 | -2 | 39,919 | 0.3% | 7.48B | 2 |
-| 128 | ALIA 40B Instruct (2605) | ES | BSC-LT | [BSC-LT](https://huggingface.co/BSC-LT) | 411 | +3 | 3,362 | 0.4% | 40.43B | 2 |
+| 1 | Mistral 7B v0.3 | FR | Mistral AI | [mistralai](https://huggingface.co/mistralai) | 2,387,995 | +3,857 | 63,248,890 | 3.8% | 7.25B | 2 |
+| 2 | Mistral 7B v0.2 | FR | Mistral AI | [mistralai](https://huggingface.co/mistralai) | 854,045 | -743 | 67,843,748 | 1.3% | 7.24B | 1 |
+| 3 | Ministral 3 14B (2512) | FR | Mistral AI | [mistralai](https://huggingface.co/mistralai) | 704,393 | +18,072 | 5,284,590 | 13.1% | 13.95B | 6 |
+| 4 | Voxtral Mini 3B (2507) | FR | Mistral AI | [mistralai](https://huggingface.co/mistralai) | 626,038 | -14,520 | 7,223,639 | 8.5% | 4.68B | 1 |
+| 5 | Mistral Large 4 (1T-A52B) | FR | Mistral AI | [mistralai](https://huggingface.co/mistralai) | 463,378 | +125,690 | 482,962 | 79.5% | — | 2 |
+| 6 | Mistral 7B v0.1 | FR | Mistral AI | [mistralai](https://huggingface.co/mistralai) | 395,015 | +31,702 | 46,958,044 | 0.8% | 7.24B | 2 |
+| 7 | Mixtral 8x7B v0.1 | FR | Mistral AI | [mistralai](https://huggingface.co/mistralai) | 314,160 | -4,912 | 33,181,765 | 0.9% | 46.70B | 2 |
+| 8 | Ministral 3 8B (2512) | FR | Mistral AI | [mistralai](https://huggingface.co/mistralai) | 267,103 | +1,145 | 2,856,457 | 9.0% | 8.92B | 6 |
+| 9 | Ministral 3 3B (2512) | FR | Mistral AI | [mistralai](https://huggingface.co/mistralai) | 253,825 | +6,653 | 6,192,238 | 4.0% | 3.85B | 7 |
+| 10 | Ministral 8B Instruct (2410) | FR | Mistral AI | [mistralai](https://huggingface.co/mistralai) | 203,821 | +14,846 | 8,817,716 | 2.3% | 8.02B | 1 |
+| 11 | Mistral Small 3.1 (24B, 2503) | FR | Mistral AI | [mistralai](https://huggingface.co/mistralai) | 197,516 | +8,095 | 5,245,040 | 3.7% | 24.01B | 2 |
+| 12 | GaMS3 12B | SI | CJVT UL (Center za jezikovne vire in tehnologije, University of Ljubljana) | [cjvt](https://huggingface.co/cjvt) | 151,237 | +5,380 | 483,380 | 25.9% | 12.77B | 4 |
+| 13 | Soofi S Isar Preview | DE | Soofi Project | [Soofi-Project](https://huggingface.co/Soofi-Project) | 94,774 | +6,654 | 107,362 | 45.7% | 31.59B | 6 |
+| 14 | Mistral Small 3.2 (24B, 2506) | FR | Mistral AI | [mistralai](https://huggingface.co/mistralai) | 91,558 | -9,540 | 5,754,845 | 1.6% | 24.01B | 1 |
+| 15 | Mistral Small 24B (2501) | FR | Mistral AI | [mistralai](https://huggingface.co/mistralai) | 88,120 | -720 | 7,823,647 | 1.1% | 23.57B | 2 |
+| 16 | Mistral NeMo (2407) | FR | Mistral AI | [mistralai](https://huggingface.co/mistralai) | 75,881 | -2,130 | 16,766,102 | 0.4% | 12.25B | 3 |
+| 17 | Mistral Small 4 (119B, 2603) | FR | Mistral AI | [mistralai](https://huggingface.co/mistralai) | 49,488 | +53 | 802,699 | 5.5% | 119.40B | 3 |
+| 18 | Bielik-11B v3.0 | PL | SpeakLeash / ACK Cyfronet AGH | [speakleash](https://huggingface.co/speakleash) | 38,853 | -5,859 | 4,335,391 | 0.9% | 11.34B | 11 |
+| 19 | Mixtral 8x22B v0.1 | FR | Mistral AI | [mistralai](https://huggingface.co/mistralai) | 34,537 | -205 | 11,333,686 | 0.3% | 140.63B | 2 |
+| 20 | Bielik-11B v3.2 | PL | SpeakLeash / ACK Cyfronet AGH | [speakleash](https://huggingface.co/speakleash) | 33,543 | +2,087 | 33,568 | 25.1% | 11.17B | 8 |
+| 21 | Magistral Small (2509) | FR | Mistral AI | [mistralai](https://huggingface.co/mistralai) | 29,003 | +43 | 400,429 | 5.8% | 24.01B | 2 |
+| 22 | Apertus 8B (2509) | CH | swiss-ai | [swiss-ai](https://huggingface.co/swiss-ai) | 26,463 | -955 | 4,724,441 | 0.5% | 8.05B | 2 |
+| 23 | Salamandra 7B Instruct | ES | BSC-LT | [BSC-LT](https://huggingface.co/BSC-LT) | 23,127 | -223 | 759,645 | 2.7% | 7.77B | 5 |
+| 24 | Bielik-4.5B v3.0 | PL | SpeakLeash | [speakleash](https://huggingface.co/speakleash) | 23,066 | +1,168 | 286,167 | 6.0% | 4.76B | 8 |
+| 25 | Mistral Medium 3.5 (128B) | FR | Mistral AI | [mistralai](https://huggingface.co/mistralai) | 18,556 | +587 | 1,142,314 | 1.5% | 127.70B | 2 |
+| 26 | Bielik-11B v3.1 | PL | SpeakLeash / ACK Cyfronet AGH | [speakleash](https://huggingface.co/speakleash) | 16,894 | -983 | 23,817 | 13.6% | 11.17B | 8 |
+| 27 | Bielik-11B v2.3 | PL | SpeakLeash / ACK Cyfronet AGH | [speakleash](https://huggingface.co/speakleash) | 15,768 | -754 | 819,690 | 1.7% | 11.25B | 10 |
+| 28 | Mistral Large 3 (675B, 2512) | FR | Mistral AI | [mistralai](https://huggingface.co/mistralai) | 13,402 | +668 | 102,461 | 6.6% | — | 5 |
+| 29 | Mistral Large Instruct (2411) | FR | Mistral AI | [mistralai](https://huggingface.co/mistralai) | 13,254 | +26 | 4,960,211 | 0.3% | 122.61B | 1 |
+| 30 | EuroLLM-1.7B (base) | EU | utter-project | [utter-project](https://huggingface.co/utter-project) | 11,672 | -1,704 | 262,094 | 3.2% | — | 1 |
+| 31 | Apertus v1.5 8B | CH | swiss-ai | [swiss-ai](https://huggingface.co/swiss-ai) | 10,545 | -362 | 760,783 | 1.2% | 8.90B | 5 |
+| 32 | Pixtral 12B (2409) | FR | Mistral AI | [mistralai](https://huggingface.co/mistralai) | 9,977 | +431 | 153,630 | 3.9% | — | 2 |
+| 33 | Bielik-1.5B v3.0 | PL | SpeakLeash | [speakleash](https://huggingface.co/speakleash) | 9,207 | +200 | 74,743 | 5.3% | 1.60B | 10 |
+| 34 | EuroLLM-9B-Instruct (2512) | EU | utter-project | [utter-project](https://huggingface.co/utter-project) | 8,972 | +604 | 171,020 | 3.3% | 9.15B | 1 |
+| 35 | Mistral Small Instruct (2409) | FR | Mistral AI | [mistralai](https://huggingface.co/mistralai) | 8,505 | -150 | 5,400,982 | 0.2% | 22.25B | 1 |
+| 36 | OpenEuroLLM Prelude-base 9B | EU | openeurollm | [openeurollm](https://huggingface.co/openeurollm) | 8,475 | +178 | 87,537 | 4.5% | 9.09B | 1 |
+| 37 | Bielik-7B v0.1 | PL | SpeakLeash | [speakleash](https://huggingface.co/speakleash) | 8,382 | -432 | 534,574 | 1.3% | 7.24B | 8 |
+| 38 | Apertus v1.1 4B | CH | swiss-ai | [swiss-ai](https://huggingface.co/swiss-ai) | 7,649 | +222 | 31,600 | 5.8% | 3.83B | 5 |
+| 39 | Voxtral Small 24B (2507) | FR | Mistral AI | [mistralai](https://huggingface.co/mistralai) | 7,352 | -24 | 1,005,969 | 0.7% | 24.26B | 1 |
+| 40 | Bielik-Minitron 7B v3.0 | PL | SpeakLeash / ACK Cyfronet AGH | [speakleash](https://huggingface.co/speakleash) | 6,903 | +1,057 | 138,492 | 2.9% | 7.48B | 10 |
+| 41 | EuroLLM-22B (2512 base) | EU | utter-project | [utter-project](https://huggingface.co/utter-project) | 6,275 | -263 | 35,681 | 4.6% | 22.64B | 1 |
+| 42 | EuroLLM-1.7B-Instruct | EU | utter-project | [utter-project](https://huggingface.co/utter-project) | 6,268 | -455 | 954,633 | 0.6% | 1.66B | 1 |
+| 43 | Baguettotron | FR | PleIAs | [PleIAs](https://huggingface.co/PleIAs) | 5,550 | +105 | 50,659 | 3.7% | 13.29B | 3 |
+| 44 | Minerva 3B v1.0 | IT | SapienzaNLP | [sapienzanlp](https://huggingface.co/sapienzanlp) | 5,533 | -31 | 144,302 | 2.3% | 2.89B | 1 |
+| 45 | Apertus 70B (2509) | CH | swiss-ai | [swiss-ai](https://huggingface.co/swiss-ai) | 5,510 | +24 | 557,857 | 0.8% | 70.60B | 2 |
+| 46 | Salamandra 2B | ES | BSC-LT | [BSC-LT](https://huggingface.co/BSC-LT) | 5,482 | +415 | 159,196 | 2.1% | 2.25B | 7 |
+| 47 | Minerva 350M v1.0 | IT | SapienzaNLP | [sapienzanlp](https://huggingface.co/sapienzanlp) | 5,450 | -42 | 165,175 | 2.1% | 351.6M | 1 |
+| 48 | Magistral Small (2506) | FR | Mistral AI | [mistralai](https://huggingface.co/mistralai) | 5,391 | +193 | 813,222 | 0.6% | 23.57B | 2 |
+| 49 | Apertus v1.1 1.5B | CH | swiss-ai | [swiss-ai](https://huggingface.co/swiss-ai) | 5,363 | -47 | 22,879 | 4.4% | 1.51B | 6 |
+| 50 | MamayLM Gemma 3 4B v1.0 | UA | INSAIT | [INSAIT-Institute](https://huggingface.co/INSAIT-Institute) | 5,314 | +77 | 28,795 | 4.1% | 4.30B | 2 |
+| 51 | Minerva 7B v1.0 | IT | SapienzaNLP | [sapienzanlp](https://huggingface.co/sapienzanlp) | 4,978 | +25 | 146,282 | 2.0% | 7.40B | 3 |
+| 52 | EuroLLM-9B-Instruct | EU | utter-project | [utter-project](https://huggingface.co/utter-project) | 4,945 | -290 | 504,490 | 0.8% | 9.15B | 1 |
+| 53 | Bielik-11B v2.2 | PL | SpeakLeash / ACK Cyfronet AGH | [speakleash](https://huggingface.co/speakleash) | 4,934 | +152 | 175,440 | 1.8% | 11.17B | 16 |
+| 54 | EuroLLM-22B-Instruct (2512) | EU | utter-project | [utter-project](https://huggingface.co/utter-project) | 4,838 | -132 | 610,522 | 0.7% | 22.64B | 1 |
+| 55 | Teuken 7B v0.4 (commercial) | DE | openGPT-X | [openGPT-X](https://huggingface.co/openGPT-X) | 4,789 | +1,081 | 113,684 | 2.2% | 7.45B | 1 |
+| 56 | Llama-Krikri 8B | GR | ILSP | [ilsp](https://huggingface.co/ilsp) | 4,749 | +37 | 125,510 | 2.1% | 8.42B | 7 |
+| 57 | Maestrale Chat v0.4 | IT | mii-llm | [mii-llm](https://huggingface.co/mii-llm) | 4,410 | -20 | 160,032 | 1.7% | 7.24B | 4 |
+| 58 | LeoLM HessianAI 7B | DE | LeoLM | [LeoLM](https://huggingface.co/LeoLM) | 4,370 | +1,230 | 807,043 | 0.5% | — | 3 |
+| 59 | Pharia-1-LLM-7B-control | DE | Aleph Alpha | [Aleph-Alpha](https://huggingface.co/Aleph-Alpha) | 4,167 | +1,756 | 86,308 | 2.2% | 7.04B | 4 |
+| 60 | Apertus v1.5 70B | CH | swiss-ai | [swiss-ai](https://huggingface.co/swiss-ai) | 3,982 | -85 | 41,002 | 2.8% | 72.01B | 4 |
+| 61 | Modello Italia 9B | IT | SapienzaNLP | [sapienzanlp](https://huggingface.co/sapienzanlp) | 3,847 | -34 | 129,215 | 1.7% | 8.54B | 2 |
+| 62 | Occiglot 7B (bilingual) | EU | occiglot | [occiglot](https://huggingface.co/occiglot) | 3,675 | -65 | 382,661 | 0.8% | 7.24B | 8 |
+| 63 | Teuken 7B v0.6 | DE | openGPT-X | [openGPT-X](https://huggingface.co/openGPT-X) | 3,565 | +1,391 | 675,168 | 0.5% | 7.45B | 2 |
+| 64 | Teuken 7B v0.4 (research) | DE | openGPT-X | [openGPT-X](https://huggingface.co/openGPT-X) | 3,475 | +572 | 84,852 | 1.9% | 7.45B | 1 |
+| 65 | Mistral Large Instruct (2407) | FR | Mistral AI | [mistralai](https://huggingface.co/mistralai) | 3,401 | -72 | 5,051,361 | 0.1% | 122.61B | 1 |
+| 66 | BgGPT Gemma 3 27B | BG | INSAIT | [INSAIT-Institute](https://huggingface.co/INSAIT-Institute) | 3,261 | +27 | 26,239 | 2.6% | 27.43B | 3 |
+| 67 | Domyn Edge | IT | Domyn | [domyn](https://huggingface.co/domyn) | 3,202 | +58 | 6,753 | 3.0% | 3.93B | 2 |
+| 68 | EuroMoE 2.6B-A0.6B (2512) | EU | utter-project | [utter-project](https://huggingface.co/utter-project) | 3,131 | -95 | 44,894 | 2.2% | 2.61B | 3 |
+| 69 | Monad | FR | PleIAs | [PleIAs](https://huggingface.co/PleIAs) | 3,038 | -119 | 42,551 | 2.1% | 56.7M | 1 |
+| 70 | Llama-Poro 2 8B | FI | LumiOpen | [LumiOpen](https://huggingface.co/LumiOpen) | 2,998 | -962 | 61,164 | 1.9% | 8.03B | 7 |
+| 71 | Minerva Chat v0.1 | IT | mii-llm | [mii-llm](https://huggingface.co/mii-llm) | 2,888 | -30 | 99,844 | 1.4% | 2.89B | 1 |
+| 72 | Velvet 14B | IT | Almawave | [AlmawaveLabs](https://huggingface.co/AlmawaveLabs) | 2,827 | -32 | 73,473 | 1.6% | 14.08B | 1 |
+| 73 | Apertus v1.1 0.5B | CH | swiss-ai | [swiss-ai](https://huggingface.co/swiss-ai) | 2,821 | -316 | 27,374 | 2.2% | 572.6M | 5 |
+| 74 | MamayLM Gemma 3 12B v2.0 | UA | INSAIT | [INSAIT-Institute](https://huggingface.co/INSAIT-Institute) | 2,791 | +78 | 24,293 | 2.2% | 12.19B | 2 |
+| 75 | Velvet 2B | IT | Almawave | [AlmawaveLabs](https://huggingface.co/AlmawaveLabs) | 2,764 | -18 | 92,283 | 1.4% | 2.22B | 1 |
+| 76 | Magistral Small (2507) | FR | Mistral AI | [mistralai](https://huggingface.co/mistralai) | 2,434 | +5 | 159,955 | 0.9% | 23.57B | 2 |
+| 77 | TildeOpen 30B | LV | Tilde | [TildeAI](https://huggingface.co/TildeAI) | 2,357 | -128 | 105,382 | 1.1% | 30.68B | 1 |
+| 78 | AI Sweden Llama 3 8B | SE | AI Sweden | [AI-Sweden-Models](https://huggingface.co/AI-Sweden-Models) | 2,234 | -318 | 98,317 | 1.1% | 8.03B | 10 |
+| 79 | Salamandra 7B (base) | ES | BSC-LT | [BSC-LT](https://huggingface.co/BSC-LT) | 2,223 | -49 | 57,697 | 1.4% | 7.77B | 3 |
+| 80 | EuroLLM 1.5 9B | EU | utter-project | [utter-project](https://huggingface.co/utter-project) | 2,144 | -50 | 3,439 | 2.1% | 9.15B | 2 |
+| 81 | Pleias 350M Preview | FR | PleIAs | [PleIAs](https://huggingface.co/PleIAs) | 2,120 | -227 | 422,567 | 0.4% | 353.4M | 1 |
+| 82 | Bielik-11B v2.6 | PL | SpeakLeash / ACK Cyfronet AGH | [speakleash](https://huggingface.co/speakleash) | 1,876 | +2 | 177,318 | 0.7% | 11.51B | 9 |
+| 83 | Pleias 1.2B Preview | FR | PleIAs | [PleIAs](https://huggingface.co/PleIAs) | 1,820 | -298 | 418,854 | 0.4% | 1.20B | 1 |
+| 84 | Pleias 3B Preview | FR | PleIAs | [PleIAs](https://huggingface.co/PleIAs) | 1,794 | -345 | 403,675 | 0.4% | 3.21B | 1 |
+| 85 | BgGPT Gemma 3 4B | BG | INSAIT | [INSAIT-Institute](https://huggingface.co/INSAIT-Institute) | 1,732 | +8 | 16,748 | 1.5% | 4.33B | 3 |
+| 86 | MamayLM Gemma 3 12B v1.0 | UA | INSAIT | [INSAIT-Institute](https://huggingface.co/INSAIT-Institute) | 1,602 | +49 | 46,958 | 1.1% | 12.19B | 2 |
+| 87 | Maestrale Chat v0.3 | IT | mii-llm | [mii-llm](https://huggingface.co/mii-llm) | 1,531 | -9 | 56,672 | 1.0% | 7.24B | 5 |
+| 88 | GaMS 9B | SI | CJVT UL (Center za jezikovne vire in tehnologije, University of Ljubljana) | [cjvt](https://huggingface.co/cjvt) | 1,499 | -106 | 53,883 | 1.0% | 9.24B | 4 |
+| 89 | MamayLM Gemma 3 27B v2.0 | UA | INSAIT | [INSAIT-Institute](https://huggingface.co/INSAIT-Institute) | 1,487 | +77 | 11,089 | 1.3% | 28.84B | 3 |
+| 90 | BgGPT Gemma 3 12B | BG | INSAIT | [INSAIT-Institute](https://huggingface.co/INSAIT-Institute) | 1,454 | +1 | 220,795 | 0.5% | 12.19B | 3 |
+| 91 | Maestrale Chat v0.2 | IT | mii-llm | [mii-llm](https://huggingface.co/mii-llm) | 1,441 | -11 | 55,332 | 0.9% | 7.24B | 1 |
+| 92 | Domyn Small v1.0 | IT | Domyn | [domyn](https://huggingface.co/domyn) | 1,433 | -103 | 11,772 | 1.3% | 9.82B | 1 |
+| 93 | TRURL 2 13B | PL | Voicelab | [Voicelab](https://huggingface.co/Voicelab) | 1,426 | -110 | 360,453 | 0.3% | — | 3 |
+| 94 | Qra 1B | PL | OPI-PG | [OPI-PG](https://huggingface.co/OPI-PG) | 1,399 | -108 | 162,004 | 0.5% | 1.10B | 1 |
+| 95 | EuroLLM-22B-Instruct (Preview) | EU | utter-project | [utter-project](https://huggingface.co/utter-project) | 1,356 | -98 | 36,908 | 1.0% | 22.64B | 1 |
+| 96 | ALIA 40B Instruct (2606) | ES | BSC-LT | [BSC-LT](https://huggingface.co/BSC-LT) | 1,345 | -2,783 | 13,944 | 1.2% | 40.43B | 2 |
+| 97 | Qra 7B | PL | OPI-PG | [OPI-PG](https://huggingface.co/OPI-PG) | 1,331 | -102 | 188,656 | 0.5% | 6.74B | 1 |
+| 98 | TRURL 2 7B | PL | Voicelab | [Voicelab](https://huggingface.co/Voicelab) | 1,312 | -108 | 305,307 | 0.3% | 6.74B | 2 |
+| 99 | CroissantLLM Base | FR | croissantllm | [croissantllm](https://huggingface.co/croissantllm) | 1,309 | +39 | 60,296 | 0.8% | 1.35B | 3 |
+| 100 | Qra 13B | PL | OPI-PG | [OPI-PG](https://huggingface.co/OPI-PG) | 1,278 | -104 | 149,320 | 0.5% | 13.02B | 1 |
+| 101 | PLLuM 12B (2412) | PL | CYFRAGOVPL / PLLuM consortium | [CYFRAGOVPL](https://huggingface.co/CYFRAGOVPL) | 1,251 | -95 | 181,516 | 0.4% | 12.25B | 6 |
+| 102 | CroissantLLM Chat v0.1 | FR | croissantllm | [croissantllm](https://huggingface.co/croissantllm) | 1,247 | +31 | 98,067 | 0.6% | 1.35B | 8 |
+| 103 | Poro 34B | FI | LumiOpen | [LumiOpen](https://huggingface.co/LumiOpen) | 1,231 | 0 | 232,406 | 0.4% | 35.13B | 4 |
+| 104 | EuroLLM-9B (2512) | EU | utter-project | [utter-project](https://huggingface.co/utter-project) | 1,195 | -177 | 14,740 | 1.0% | 9.15B | 1 |
+| 105 | Bielik-11B v2.0 | PL | SpeakLeash / ACK Cyfronet AGH | [speakleash](https://huggingface.co/speakleash) | 1,137 | -18 | 25,340 | 0.9% | 11.17B | 5 |
+| 106 | ALIA 40B (base) | ES | BSC-LT | [BSC-LT](https://huggingface.co/BSC-LT) | 1,108 | -12 | 456,093 | 0.2% | 40.43B | 1 |
+| 107 | Bielik-11B v2.1 | PL | SpeakLeash / ACK Cyfronet AGH | [speakleash](https://huggingface.co/speakleash) | 1,091 | -2 | 33,051 | 0.8% | 11.17B | 5 |
+| 108 | MamayLM Gemma 2 9B v0.1 | UA | INSAIT | [INSAIT-Institute](https://huggingface.co/INSAIT-Institute) | 905 | +550 | 23,166 | 0.7% | 9.24B | 2 |
+| 109 | BgGPT Gemma 2 9B | BG | INSAIT | [INSAIT-Institute](https://huggingface.co/INSAIT-Institute) | 881 | +364 | 28,955 | 0.7% | 9.24B | 2 |
+| 110 | Bielik-11B v2.5 | PL | SpeakLeash / ACK Cyfronet AGH | [speakleash](https://huggingface.co/speakleash) | 831 | +20 | 6,623 | 0.8% | 11.51B | 5 |
+| 111 | Viking 7B | FI | LumiOpen | [LumiOpen](https://huggingface.co/LumiOpen) | 829 | -6 | 57,861 | 0.5% | 7.55B | 1 |
+| 112 | PLLuM 12B (2512) | PL | CYFRAGOVPL / PLLuM consortium | [CYFRAGOVPL](https://huggingface.co/CYFRAGOVPL) | 825 | -10 | 45,800 | 0.6% | 12.25B | 3 |
+| 113 | Baguettotron 600M | FR | PleIAs | [PleIAs](https://huggingface.co/PleIAs) | 748 | +6 | 2,572 | 0.7% | 608.3M | 1 |
+| 114 | GaMS2 27B | SI | CJVT UL (Center za jezikovne vire in tehnologije, University of Ljubljana) | [cjvt](https://huggingface.co/cjvt) | 658 | +279 | 2,456 | 0.6% | 852,480 | 2 |
+| 115 | OpenEuroLLM Prelude-long 9B | EU | OpenEuroLLM | [openeurollm](https://huggingface.co/openeurollm) | 606 | -107 | 830 | 0.6% | 9.09B | 1 |
+| 116 | BgGPT Gemma 2 2.6B | BG | INSAIT | [INSAIT-Institute](https://huggingface.co/INSAIT-Institute) | 601 | +16 | 22,858 | 0.5% | 2.61B | 2 |
+| 117 | Viking 33B | FI | LumiOpen | [LumiOpen](https://huggingface.co/LumiOpen) | 595 | -13 | 32,559 | 0.4% | 33.12B | 1 |
+| 118 | GaMS 2B | SI | CJVT UL (Center za jezikovne vire in tehnologije, University of Ljubljana) | [cjvt](https://huggingface.co/cjvt) | 587 | +155 | 21,554 | 0.5% | 3.20B | 2 |
+| 119 | BgGPT Gemma 2 27B | BG | INSAIT | [INSAIT-Institute](https://huggingface.co/INSAIT-Institute) | 578 | +242 | 12,884 | 0.5% | 27.23B | 2 |
+| 120 | Llama-Poro 2 70B | FI | LumiOpen | [LumiOpen](https://huggingface.co/LumiOpen) | 567 | -24 | 41,755 | 0.4% | 70.55B | 3 |
+| 121 | Viking 13B | FI | LumiOpen | [LumiOpen](https://huggingface.co/LumiOpen) | 542 | -2 | 35,325 | 0.4% | 14.03B | 1 |
+| 122 | TildeOpen 30B (64k) | LV | Tilde | [TildeAI](https://huggingface.co/TildeAI) | 528 | -1 | 4,358 | 0.5% | 30.68B | 1 |
+| 123 | ALIA 40B Instruct (2601) | ES | BSC-LT | [BSC-LT](https://huggingface.co/BSC-LT) | 523 | +24 | 33,512 | 0.4% | 40.43B | 2 |
+| 124 | Nesso 4B | IT | mii-llm | [mii-llm](https://huggingface.co/mii-llm) | 506 | +41 | 3,389 | 0.5% | 4.02B | 2 |
+| 125 | GaMS 1B | SI | CJVT UL (Center za jezikovne vire in tehnologije, University of Ljubljana) | [cjvt](https://huggingface.co/cjvt) | 505 | -31 | 17,674 | 0.4% | 1.54B | 4 |
+| 126 | EuroLLM-9B (base) | EU | utter-project | [utter-project](https://huggingface.co/utter-project) | 500 | -322 | 87,637 | 0.3% | 9.15B | 1 |
+| 127 | PLLuM 4B (2512) | PL | CYFRAGOVPL / PLLuM consortium | [CYFRAGOVPL](https://huggingface.co/CYFRAGOVPL) | 463 | +5 | 10,286 | 0.4% | 4.30B | 3 |
+| 128 | Meltemi 7B v1.5 | GR | ILSP | [ilsp](https://huggingface.co/ilsp) | 452 | +9 | 39,932 | 0.3% | 7.48B | 2 |
 | 129 | Soofi S Rhine Preview | DE | Soofi Project | [Soofi-Project](https://huggingface.co/Soofi-Project) | 409 | 0 | 3,398 | 0.4% | 31.59B | 6 |
-| 130 | Bielik-11B v2 (base) | PL | SpeakLeash / ACK Cyfronet AGH | [speakleash](https://huggingface.co/speakleash) | 405 | +4 | 42,406 | 0.3% | 11.17B | 1 |
-| 131 | BgGPT 7B v0.2 | BG | INSAIT | [INSAIT-Institute](https://huggingface.co/INSAIT-Institute) | 396 | +7 | 112,991 | 0.2% | 7.29B | 2 |
-| 132 | GaMS 27B | SI | CJVT UL (Center za jezikovne vire in tehnologije, University of Ljubljana) | [cjvt](https://huggingface.co/cjvt) | 366 | -18 | 38,340 | 0.3% | 27.23B | 3 |
-| 133 | MamayLM Gemma 2 9B v0.1 | UA | INSAIT | [INSAIT-Institute](https://huggingface.co/INSAIT-Institute) | 366 | +11 | 22,617 | 0.3% | 9.24B | 2 |
-| 134 | EuroVLM 9B Preview | EU | UTTER consortium | [utter-project](https://huggingface.co/utter-project) | 363 | +32 | 8,937 | 0.3% | 9.57B | 1 |
-| 135 | Meltemi 7B v1 | GR | ILSP | [ilsp](https://huggingface.co/ilsp) | 351 | -4 | 45,068 | 0.2% | 7.70B | 5 |
-| 136 | Llama-PLLuM 8B (2512) | PL | CYFRAGOVPL / PLLuM consortium | [CYFRAGOVPL](https://huggingface.co/CYFRAGOVPL) | 323 | -16 | 4,847 | 0.3% | 8.03B | 3 |
-| 137 | BgGPT 7B v0.1 | BG | INSAIT | [INSAIT-Institute](https://huggingface.co/INSAIT-Institute) | 315 | +28 | 17,028 | 0.3% | 7.29B | 2 |
-| 138 | Llama-PLLuM 8B (2412) | PL | CYFRAGOVPL / PLLuM consortium | [CYFRAGOVPL](https://huggingface.co/CYFRAGOVPL) | 290 | +5 | 70,942 | 0.2% | 8.03B | 3 |
-| 139 | GPT-sl Base | SI | CJVT UL | [cjvt](https://huggingface.co/cjvt) | 284 | +8 | 2,045 | 0.3% | — | 1 |
-| 140 | LeoLM Mistral HessianAI 7B | DE | LeoLM | [LeoLM](https://huggingface.co/LeoLM) | 265 | +22 | 233,986 | 0.1% | — | 2 |
-| 141 | TowerVision 2B | EU | UTTER consortium | [utter-project](https://huggingface.co/utter-project) | 252 | +1 | 3,007 | 0.2% | 3.02B | 1 |
-| 142 | Llama-PLLuM 70B (2512) | PL | CYFRAGOVPL / PLLuM consortium | [CYFRAGOVPL](https://huggingface.co/CYFRAGOVPL) | 248 | +20 | 13,024 | 0.2% | 70.55B | 2 |
-| 143 | LeoLM HessianAI 13B | DE | LeoLM | [LeoLM](https://huggingface.co/LeoLM) | 237 | +27 | 107,611 | 0.1% | — | 3 |
-| 144 | Occiglot 7B EU5 | EU | occiglot | [occiglot](https://huggingface.co/occiglot) | 222 | +2 | 322,575 | 0.1% | 7.24B | 2 |
-| 145 | Open Zagreus 0.4B | IT | mii-llm | [mii-llm](https://huggingface.co/mii-llm) | 192 | -18 | 639 | 0.2% | 437.8M | 1 |
-| 146 | Zagreus 0.4B (ITA) | IT | mii-llm | [mii-llm](https://huggingface.co/mii-llm) | 167 | -12 | 5,397 | 0.2% | 437.8M | 1 |
-| 147 | Tyr 7B | SE | AI Sweden | [AI-Sweden-Models](https://huggingface.co/AI-Sweden-Models) | 152 | +15 | 1,062 | 0.2% | 7.24B | 1 |
-| 148 | PAGnol small | FR | LightOn / Inria | [lightonai](https://huggingface.co/lightonai) | 148 | +7 | 4,801 | 0.1% | — | 1 |
-| 149 | Pixtral Large (2411) | FR | Mistral AI | [mistralai](https://huggingface.co/mistralai) | 145 | +4 | 4,629 | 0.1% | — | 1 |
-| 150 | Mambaoutai 1.6B | FR | LightOn | [lightonai](https://huggingface.co/lightonai) | 137 | +1 | 1,523 | 0.1% | 1.62B | 1 |
-| 151 | Nesso 0.4B Instruct | IT | mii-llm | [mii-llm](https://huggingface.co/mii-llm) | 137 | -3 | 1,469 | 0.1% | 560.9M | 1 |
-| 152 | LeoLM HessianAI 70B | DE | LeoLM | [LeoLM](https://huggingface.co/LeoLM) | 136 | +24 | 19,909 | 0.1% | 68.98B | 2 |
-| 153 | PLLuM 8x7B (2412) | PL | CYFRAGOVPL / PLLuM consortium | [CYFRAGOVPL](https://huggingface.co/CYFRAGOVPL) | 125 | -3 | 28,624 | 0.1% | 46.70B | 6 |
-| 154 | Zagreus 0.4B (SPA) | IT | mii-llm | [mii-llm](https://huggingface.co/mii-llm) | 125 | -7 | 398 | 0.1% | 437.8M | 1 |
-| 155 | Soofi S Instruct Preview | DE | Soofi Project | [Soofi-Project](https://huggingface.co/Soofi-Project) | 118 | 0 | 7,605 | 0.1% | 31.58B | 6 |
-| 156 | Alfred 40B (1023) | FR | LightOn | [lightonai](https://huggingface.co/lightonai) | 117 | +2 | 78,756 | 0.1% | — | 1 |
-| 157 | Minerva 1B v1.0 | IT | SapienzaNLP | [sapienzanlp](https://huggingface.co/sapienzanlp) | 116 | 0 | 29,964 | 0.1% | 1.01B | 1 |
-| 158 | Zagreus 0.4B (FRA) | IT | mii-llm | [mii-llm](https://huggingface.co/mii-llm) | 116 | -14 | 330 | 0.1% | 437.8M | 1 |
+| 130 | ALIA 40B Instruct (2605) | ES | BSC-LT | [BSC-LT](https://huggingface.co/BSC-LT) | 408 | 0 | 3,366 | 0.4% | 40.43B | 2 |
+| 131 | Bielik-11B v2 (base) | PL | SpeakLeash / ACK Cyfronet AGH | [speakleash](https://huggingface.co/speakleash) | 405 | +4 | 42,416 | 0.3% | 11.17B | 1 |
+| 132 | BgGPT 7B v0.2 | BG | INSAIT | [INSAIT-Institute](https://huggingface.co/INSAIT-Institute) | 401 | +12 | 113,008 | 0.2% | 7.29B | 2 |
+| 133 | EuroVLM 9B Preview | EU | UTTER consortium | [utter-project](https://huggingface.co/utter-project) | 376 | +45 | 8,967 | 0.3% | 9.57B | 1 |
+| 134 | Meltemi 7B v1 | GR | ILSP | [ilsp](https://huggingface.co/ilsp) | 357 | +2 | 45,075 | 0.2% | 7.70B | 5 |
+| 135 | BgGPT 7B v0.1 | BG | INSAIT | [INSAIT-Institute](https://huggingface.co/INSAIT-Institute) | 320 | +33 | 17,035 | 0.3% | 7.29B | 2 |
+| 136 | GaMS 27B | SI | CJVT UL (Center za jezikovne vire in tehnologije, University of Ljubljana) | [cjvt](https://huggingface.co/cjvt) | 315 | -69 | 38,345 | 0.2% | 27.23B | 3 |
+| 137 | GPT-sl Base | SI | CJVT UL | [cjvt](https://huggingface.co/cjvt) | 297 | +21 | 2,059 | 0.3% | — | 1 |
+| 138 | LeoLM Mistral HessianAI 7B | DE | LeoLM | [LeoLM](https://huggingface.co/LeoLM) | 294 | +51 | 234,022 | 0.1% | — | 2 |
+| 139 | Llama-PLLuM 8B (2512) | PL | CYFRAGOVPL / PLLuM consortium | [CYFRAGOVPL](https://huggingface.co/CYFRAGOVPL) | 289 | -50 | 4,848 | 0.3% | 8.03B | 3 |
+| 140 | Llama-PLLuM 8B (2412) | PL | CYFRAGOVPL / PLLuM consortium | [CYFRAGOVPL](https://huggingface.co/CYFRAGOVPL) | 286 | +1 | 70,960 | 0.2% | 8.03B | 3 |
+| 141 | LeoLM HessianAI 13B | DE | LeoLM | [LeoLM](https://huggingface.co/LeoLM) | 274 | +64 | 107,649 | 0.1% | — | 3 |
+| 142 | TowerVision 2B | EU | UTTER consortium | [utter-project](https://huggingface.co/utter-project) | 261 | +10 | 3,020 | 0.3% | 3.02B | 1 |
+| 143 | Llama-PLLuM 70B (2512) | PL | CYFRAGOVPL / PLLuM consortium | [CYFRAGOVPL](https://huggingface.co/CYFRAGOVPL) | 250 | +22 | 13,029 | 0.2% | 70.55B | 2 |
+| 144 | Occiglot 7B EU5 | EU | occiglot | [occiglot](https://huggingface.co/occiglot) | 224 | +4 | 322,579 | 0.1% | 7.24B | 2 |
+| 145 | LeoLM HessianAI 70B | DE | LeoLM | [LeoLM](https://huggingface.co/LeoLM) | 176 | +64 | 19,951 | 0.1% | 68.98B | 2 |
+| 146 | Zagreus 0.4B (ITA) | IT | mii-llm | [mii-llm](https://huggingface.co/mii-llm) | 168 | -11 | 5,398 | 0.2% | 437.8M | 1 |
+| 147 | Open Zagreus 0.4B | IT | mii-llm | [mii-llm](https://huggingface.co/mii-llm) | 166 | -44 | 639 | 0.2% | 437.8M | 1 |
+| 148 | Pixtral Large (2411) | FR | Mistral AI | [mistralai](https://huggingface.co/mistralai) | 151 | +10 | 4,638 | 0.1% | — | 1 |
+| 149 | Tyr 7B | SE | AI Sweden | [AI-Sweden-Models](https://huggingface.co/AI-Sweden-Models) | 150 | +13 | 1,063 | 0.1% | 7.24B | 1 |
+| 150 | PAGnol small | FR | LightOn / Inria | [lightonai](https://huggingface.co/lightonai) | 143 | +2 | 4,805 | 0.1% | — | 1 |
+| 151 | Nesso 0.4B Instruct | IT | mii-llm | [mii-llm](https://huggingface.co/mii-llm) | 138 | -2 | 1,470 | 0.1% | 560.9M | 1 |
+| 152 | Mambaoutai 1.6B | FR | LightOn | [lightonai](https://huggingface.co/lightonai) | 130 | -6 | 1,525 | 0.1% | 1.62B | 1 |
+| 153 | Zagreus 0.4B (SPA) | IT | mii-llm | [mii-llm](https://huggingface.co/mii-llm) | 127 | -5 | 401 | 0.1% | 437.8M | 1 |
+| 154 | PLLuM 8x7B (2412) | PL | CYFRAGOVPL / PLLuM consortium | [CYFRAGOVPL](https://huggingface.co/CYFRAGOVPL) | 123 | -5 | 28,626 | 0.1% | 46.70B | 6 |
+| 155 | Alfred 40B (1023) | FR | LightOn | [lightonai](https://huggingface.co/lightonai) | 122 | +7 | 78,762 | 0.1% | — | 1 |
+| 156 | Llama-PLLuM 70B (2508) | PL | CYFRAGOVPL / PLLuM consortium | [CYFRAGOVPL](https://huggingface.co/CYFRAGOVPL) | 118 | +25 | 5,232 | 0.1% | 70.55B | 3 |
+| 157 | Soofi S Instruct Preview | DE | Soofi Project | [Soofi-Project](https://huggingface.co/Soofi-Project) | 118 | 0 | 7,605 | 0.1% | 31.58B | 6 |
+| 158 | Zagreus 0.4B (FRA) | IT | mii-llm | [mii-llm](https://huggingface.co/mii-llm) | 116 | -14 | 331 | 0.1% | 437.8M | 1 |
 | 159 | NorwAI Mistral-7B | NO | NorwAI / NTNU | [NorwAI](https://huggingface.co/NorwAI) | 114 | 0 | 111,782 | 0.1% | 7.54B | 3 |
-| 160 | Zagreus 0.4B (POR) | IT | mii-llm | [mii-llm](https://huggingface.co/mii-llm) | 114 | -8 | 430 | 0.1% | 437.8M | 1 |
-| 161 | Llama-PLLuM 70B (2508) | PL | CYFRAGOVPL / PLLuM consortium | [CYFRAGOVPL](https://huggingface.co/CYFRAGOVPL) | 113 | +20 | 5,224 | 0.1% | 70.55B | 3 |
-| 162 | PAGnol medium | FR | LightOn / Inria | [lightonai](https://huggingface.co/lightonai) | 113 | -2 | 1,264 | 0.1% | 380.0M | 1 |
-| 163 | Llama-PLLuM 70B (2412) | PL | CYFRAGOVPL / PLLuM consortium | [CYFRAGOVPL](https://huggingface.co/CYFRAGOVPL) | 105 | 0 | 38,864 | 0.1% | 70.55B | 3 |
+| 160 | Zagreus 0.4B (POR) | IT | mii-llm | [mii-llm](https://huggingface.co/mii-llm) | 112 | -10 | 432 | 0.1% | 437.8M | 1 |
+| 161 | Minerva 1B v1.0 | IT | SapienzaNLP | [sapienzanlp](https://huggingface.co/sapienzanlp) | 107 | -9 | 29,968 | 0.1% | 1.01B | 1 |
+| 162 | Llama-PLLuM 70B (2412) | PL | CYFRAGOVPL / PLLuM consortium | [CYFRAGOVPL](https://huggingface.co/CYFRAGOVPL) | 104 | -1 | 38,867 | 0.1% | 70.55B | 3 |
+| 163 | PAGnol medium | FR | LightOn / Inria | [lightonai](https://huggingface.co/lightonai) | 104 | -11 | 1,264 | 0.1% | 380.0M | 1 |
 | 164 | Velvet2 3B | IT | Almawave | [AlmawaveLabs](https://huggingface.co/AlmawaveLabs) | 101 | 0 | 216 | 0.1% | 3.89B | 1 |
-| 165 | EuroVLM 1.7B Preview | EU | UTTER consortium | [utter-project](https://huggingface.co/utter-project) | 98 | 0 | 3,137 | 0.1% | 2.06B | 1 |
-| 166 | Alfred 40B (0723) | FR | LightOn | [lightonai](https://huggingface.co/lightonai) | 89 | +2 | 5,630 | 0.1% | — | 1 |
-| 167 | PAGnol xl | FR | LightOn / Inria | [lightonai](https://huggingface.co/lightonai) | 89 | +2 | 1,713 | 0.1% | 1.64B | 1 |
-| 168 | PAGnol large | FR | LightOn / Inria | [lightonai](https://huggingface.co/lightonai) | 83 | +6 | 966 | 0.1% | — | 1 |
-| 169 | TowerVision 9B | EU | UTTER consortium | [utter-project](https://huggingface.co/utter-project) | 83 | +2 | 1,460 | 0.1% | 9.66B | 1 |
-| 170 | TowerVideo 2B | EU | UTTER consortium | [utter-project](https://huggingface.co/utter-project) | 79 | -5 | 1,206 | 0.1% | 3.02B | 1 |
-| 171 | EuroLLM-22B (Preview base) | EU | utter-project | [utter-project](https://huggingface.co/utter-project) | 76 | -8 | 2,678 | 0.1% | — | 1 |
-| 172 | CroissantCool v0.2 | FR | CroissantLLM consortium | [croissantllm](https://huggingface.co/croissantllm) | 70 | -6 | 14,877 | 0.1% | 1.35B | 1 |
-| 173 | Salamandra VL 7B (2512) | ES | Barcelona Supercomputing Center | [BSC-LT](https://huggingface.co/BSC-LT) | 61 | -4 | 2,158 | 0.1% | 8.90B | 1 |
-| 174 | TowerVideo 9B | EU | UTTER consortium | [utter-project](https://huggingface.co/utter-project) | 61 | -1 | 542 | 0.1% | 9.66B | 1 |
+| 165 | EuroVLM 1.7B Preview | EU | UTTER consortium | [utter-project](https://huggingface.co/utter-project) | 96 | -2 | 3,137 | 0.1% | 2.06B | 1 |
+| 166 | Alfred 40B (0723) | FR | LightOn | [lightonai](https://huggingface.co/lightonai) | 89 | +2 | 5,632 | 0.1% | — | 1 |
+| 167 | TowerVision 9B | EU | UTTER consortium | [utter-project](https://huggingface.co/utter-project) | 87 | +6 | 1,467 | 0.1% | 9.66B | 1 |
+| 168 | PAGnol large | FR | LightOn / Inria | [lightonai](https://huggingface.co/lightonai) | 81 | +4 | 969 | 0.1% | — | 1 |
+| 169 | PAGnol xl | FR | LightOn / Inria | [lightonai](https://huggingface.co/lightonai) | 79 | -8 | 1,714 | 0.1% | 1.64B | 1 |
+| 170 | TowerVideo 2B | EU | UTTER consortium | [utter-project](https://huggingface.co/utter-project) | 79 | -5 | 1,209 | 0.1% | 3.02B | 1 |
+| 171 | EuroLLM-22B (Preview base) | EU | utter-project | [utter-project](https://huggingface.co/utter-project) | 77 | -7 | 2,679 | 0.1% | — | 1 |
+| 172 | CroissantCool v0.2 | FR | CroissantLLM consortium | [croissantllm](https://huggingface.co/croissantllm) | 69 | -7 | 14,877 | 0.1% | 1.35B | 1 |
+| 173 | TowerVideo 9B | EU | UTTER consortium | [utter-project](https://huggingface.co/utter-project) | 63 | +1 | 545 | 0.1% | 9.66B | 1 |
+| 174 | Salamandra VL 7B (2512) | ES | Barcelona Supercomputing Center | [BSC-LT](https://huggingface.co/BSC-LT) | 62 | -3 | 2,161 | 0.1% | 8.90B | 1 |
 | 175 | GPT-SW3 20B | SE | AI Sweden | [AI-Sweden-Models](https://huggingface.co/AI-Sweden-Models) | 58 | 0 | 142,028 | 0.0% | 20.92B | 5 |
-| 176 | Velvet2 3B Vision | IT | Almawave | [AlmawaveLabs](https://huggingface.co/AlmawaveLabs) | 57 | 0 | 131 | 0.1% | 4.33B | 1 |
-| 177 | Salamandra 7B Vision | ES | Barcelona Supercomputing Center | [BSC-LT](https://huggingface.co/BSC-LT) | 47 | -1 | 3,763 | 0.0% | 8.19B | 1 |
-| 178 | Flor 6.3B | ES | BSC-LT | [BSC-LT](https://huggingface.co/BSC-LT) | 43 | 0 | 664 | 0.0% | 6.25B | 2 |
-| 179 | PLLuM 12B (2508) | PL | CYFRAGOVPL / PLLuM consortium | [CYFRAGOVPL](https://huggingface.co/CYFRAGOVPL) | 43 | +1 | 422 | 0.0% | 12.25B | 1 |
-| 180 | NorwAI Magistral 24B reasoning | NO | NorwAI / NTNU | [NorwAI](https://huggingface.co/NorwAI) | 41 | -3 | 547,933 | 0.0% | 23.85B | 1 |
-| 181 | Velvet2 3B Speech | IT | Almawave | [AlmawaveLabs](https://huggingface.co/AlmawaveLabs) | 37 | +2 | 241 | 0.0% | 4.55B | 1 |
-| 182 | Soofi S Base | DE | Soofi Project | [Soofi-Project](https://huggingface.co/Soofi-Project) | 35 | +27 | 1,544 | 0.0% | 31.58B | 2 |
-| 183 | Llama-PLLuM 8B (2508) | PL | CYFRAGOVPL / PLLuM consortium | [CYFRAGOVPL](https://huggingface.co/CYFRAGOVPL) | 26 | 0 | 1,489 | 0.0% | 8.03B | 1 |
-| 184 | Maestrale Chat v0.1 | IT | mii-llm | [mii-llm](https://huggingface.co/mii-llm) | 25 | -1 | 179 | 0.0% | 7.24B | 1 |
-| 185 | CroissantCool v0.1 | FR | CroissantLLM consortium | [croissantllm](https://huggingface.co/croissantllm) | 22 | -1 | 627 | 0.0% | 1.35B | 1 |
-| 186 | GPT-SW3 1.3B | SE | AI Sweden | [AI-Sweden-Models](https://huggingface.co/AI-Sweden-Models) | 10 | +2 | 306,793 | 0.0% | 1.47B | 4 |
-| 187 | PLLuM 12B nc (2507) | PL | CYFRAGOVPL / PLLuM consortium | [CYFRAGOVPL](https://huggingface.co/CYFRAGOVPL) | 10 | 0 | 6,181 | 0.0% | 12.25B | 3 |
+| 176 | Velvet2 3B Vision | IT | Almawave | [AlmawaveLabs](https://huggingface.co/AlmawaveLabs) | 55 | -2 | 133 | 0.1% | 4.33B | 1 |
+| 177 | Flor 6.3B | ES | BSC-LT | [BSC-LT](https://huggingface.co/BSC-LT) | 47 | +4 | 670 | 0.0% | 6.25B | 2 |
+| 178 | NorwAI Magistral 24B reasoning | NO | NorwAI / NTNU | [NorwAI](https://huggingface.co/NorwAI) | 47 | +3 | 547,939 | 0.0% | 23.85B | 1 |
+| 179 | Salamandra 7B Vision | ES | Barcelona Supercomputing Center | [BSC-LT](https://huggingface.co/BSC-LT) | 46 | -2 | 3,766 | 0.0% | 8.19B | 1 |
+| 180 | PLLuM 12B (2508) | PL | CYFRAGOVPL / PLLuM consortium | [CYFRAGOVPL](https://huggingface.co/CYFRAGOVPL) | 42 | 0 | 423 | 0.0% | 12.25B | 1 |
+| 181 | Soofi S Base | DE | Soofi Project | [Soofi-Project](https://huggingface.co/Soofi-Project) | 37 | +29 | 1,546 | 0.0% | 31.58B | 2 |
+| 182 | Velvet2 3B Speech | IT | Almawave | [AlmawaveLabs](https://huggingface.co/AlmawaveLabs) | 37 | +2 | 241 | 0.0% | 4.55B | 1 |
+| 183 | Llama-PLLuM 8B (2508) | PL | CYFRAGOVPL / PLLuM consortium | [CYFRAGOVPL](https://huggingface.co/CYFRAGOVPL) | 26 | 0 | 1,491 | 0.0% | 8.03B | 1 |
+| 184 | Maestrale Chat v0.1 | IT | mii-llm | [mii-llm](https://huggingface.co/mii-llm) | 26 | 0 | 180 | 0.0% | 7.24B | 1 |
+| 185 | CroissantCool v0.1 | FR | CroissantLLM consortium | [croissantllm](https://huggingface.co/croissantllm) | 23 | 0 | 628 | 0.0% | 1.35B | 1 |
+| 186 | PLLuM 12B nc (2507) | PL | CYFRAGOVPL / PLLuM consortium | [CYFRAGOVPL](https://huggingface.co/CYFRAGOVPL) | 10 | 0 | 6,181 | 0.0% | 12.25B | 3 |
+| 187 | GPT-SW3 1.3B | SE | AI Sweden | [AI-Sweden-Models](https://huggingface.co/AI-Sweden-Models) | 8 | 0 | 306,793 | 0.0% | 1.47B | 4 |
 | 188 | GPT-SW3 126M | SE | AI Sweden | [AI-Sweden-Models](https://huggingface.co/AI-Sweden-Models) | 4 | +3 | 893,766 | 0.0% | 186.1M | 4 |
-| 189 | GPT-SW3 6.7B v2 | SE | AI Sweden | [AI-Sweden-Models](https://huggingface.co/AI-Sweden-Models) | 4 | 0 | 262,851 | 0.0% | 7.11B | 5 |
-| 190 | NorwAI Mixtral-8x7B | NO | NorwAI / NTNU | [NorwAI](https://huggingface.co/NorwAI) | 4 | +1 | 2,176 | 0.0% | 47.00B | 2 |
-| 191 | GPT-SW3 6.7B | SE | AI Sweden | [AI-Sweden-Models](https://huggingface.co/AI-Sweden-Models) | 3 | 0 | 68,909 | 0.0% | 7.11B | 1 |
-| 192 | GPT-SW3 40B | SE | AI Sweden | [AI-Sweden-Models](https://huggingface.co/AI-Sweden-Models) | 2 | 0 | 59,798 | 0.0% | 39.93B | 2 |
-| 193 | Emma 5 Boost | IT | mii-llm | [mii-llm](https://huggingface.co/mii-llm) | 0 | 0 | 8 | 0.0% | 1.39B | 1 |
-| 194 | GPT-SW3 356M | SE | AI Sweden | [AI-Sweden-Models](https://huggingface.co/AI-Sweden-Models) | 0 | 0 | 334,511 | 0.0% | 470.6M | 4 |
+| 189 | NorwAI Mixtral-8x7B | NO | NorwAI / NTNU | [NorwAI](https://huggingface.co/NorwAI) | 4 | +1 | 2,176 | 0.0% | 47.00B | 2 |
+| 190 | GPT-SW3 6.7B | SE | AI Sweden | [AI-Sweden-Models](https://huggingface.co/AI-Sweden-Models) | 3 | 0 | 68,909 | 0.0% | 7.11B | 1 |
+| 191 | GPT-SW3 40B | SE | AI Sweden | [AI-Sweden-Models](https://huggingface.co/AI-Sweden-Models) | 2 | 0 | 59,798 | 0.0% | 39.93B | 2 |
+| 192 | Emma 5 Boost | IT | mii-llm | [mii-llm](https://huggingface.co/mii-llm) | 0 | 0 | 8 | 0.0% | 1.39B | 1 |
+| 193 | GPT-SW3 356M | SE | AI Sweden | [AI-Sweden-Models](https://huggingface.co/AI-Sweden-Models) | 0 | 0 | 334,511 | 0.0% | 470.6M | 4 |
+| 194 | GPT-SW3 6.7B v2 | SE | AI Sweden | [AI-Sweden-Models](https://huggingface.co/AI-Sweden-Models) | 0 | -4 | 262,851 | 0.0% | 7.11B | 5 |
 | 195 | Kolibri-1 | DE | Aleph Alpha | [Aleph-Alpha](https://huggingface.co/Aleph-Alpha) | 0 | 0 | 0 | 0.0% | — | 0 |
 | 196 | NorwAI Llama2-7B | NO | NorwAI / NTNU | [NorwAI](https://huggingface.co/NorwAI) | 0 | 0 | 65,548 | 0.0% | 7.03B | 1 |
 | 197 | OpenEuroLLM Prelude SFT Excellent v0.1 | EU | OpenEuroLLM | [openeurollm](https://huggingface.co/openeurollm) | 0 | 0 | 0 | 0.0% | — | 0 |
@@ -240,34 +240,34 @@ Same downloads, aggregated across every model version an organization publishes.
 
 | Rank | Organization | Developer | Country | Downloads (30d) | All-time | Models | Momentum |
 | ---: | --- | --- | :---: | ---: | ---: | ---: | ---: |
-| 1 | [mistralai](https://huggingface.co/mistralai) | Mistral AI | FR | 7,038,448 | 308,740,206 | 27 | 2.3% |
-| 2 | [speakleash](https://huggingface.co/speakleash) | SpeakLeash / ACK Cyfronet AGH | PL | 166,730 | 6,702,941 | 14 | 2.5% |
-| 3 | [cjvt](https://huggingface.co/cjvt) | CJVT UL (Center za jezikovne vire in tehnologije, University of Ljubljana) | SI | 149,627 | 613,460 | 7 | 21.0% |
-| 4 | [Soofi-Project](https://huggingface.co/Soofi-Project) | Soofi Project | DE | 91,701 | 116,274 | 4 | 42.4% |
-| 5 | [swiss-ai](https://huggingface.co/swiss-ai) | swiss-ai | CH | 63,203 | 6,163,851 | 7 | 1.0% |
-| 6 | [utter-project](https://huggingface.co/utter-project) | utter-project | EU | 53,786 | 2,745,647 | 18 | 1.9% |
-| 7 | [BSC-LT](https://huggingface.co/BSC-LT) | BSC-LT | ES | 37,325 | 1,488,856 | 10 | 2.3% |
-| 8 | [INSAIT-Institute](https://huggingface.co/INSAIT-Institute) | INSAIT | UA | 20,378 | 591,559 | 13 | 2.9% |
-| 9 | [sapienzanlp](https://huggingface.co/sapienzanlp) | SapienzaNLP | IT | 19,943 | 614,325 | 5 | 2.8% |
-| 10 | [PleIAs](https://huggingface.co/PleIAs) | PleIAs | FR | 16,273 | 1,340,611 | 6 | 1.1% |
-| 11 | [mii-llm](https://huggingface.co/mii-llm) | mii-llm | IT | 11,646 | 383,774 | 13 | 2.4% |
-| 12 | [openGPT-X](https://huggingface.co/openGPT-X) | openGPT-X | DE | 10,079 | 871,763 | 3 | 1.0% |
-| 13 | [openeurollm](https://huggingface.co/openeurollm) | openeurollm | EU | 9,228 | 88,151 | 4 | 4.9% |
-| 14 | [LumiOpen](https://huggingface.co/LumiOpen) | LumiOpen | FI | 7,739 | 460,879 | 6 | 1.4% |
-| 15 | [AlmawaveLabs](https://huggingface.co/AlmawaveLabs) | Almawave | IT | 5,805 | 166,164 | 5 | 2.2% |
-| 16 | [ilsp](https://huggingface.co/ilsp) | ILSP | GR | 5,577 | 210,299 | 3 | 1.8% |
-| 17 | [domyn](https://huggingface.co/domyn) | Domyn | IT | 4,765 | 18,322 | 2 | 4.0% |
-| 18 | [LeoLM](https://huggingface.co/LeoLM) | LeoLM | DE | 4,334 | 1,167,834 | 4 | 0.3% |
-| 19 | [OPI-PG](https://huggingface.co/OPI-PG) | OPI-PG | PL | 4,158 | 499,945 | 3 | 0.7% |
-| 20 | [occiglot](https://huggingface.co/occiglot) | occiglot | EU | 3,933 | 705,141 | 2 | 0.5% |
-| 21 | [CYFRAGOVPL](https://huggingface.co/CYFRAGOVPL) | CYFRAGOVPL / PLLuM consortium | PL | 3,888 | 407,184 | 12 | 0.8% |
-| 22 | [Aleph-Alpha](https://huggingface.co/Aleph-Alpha) | Aleph Alpha | DE | 3,218 | 85,349 | 2 | 1.7% |
-| 23 | [TildeAI](https://huggingface.co/TildeAI) | Tilde | LV | 2,972 | 109,705 | 2 | 1.4% |
-| 24 | [AI-Sweden-Models](https://huggingface.co/AI-Sweden-Models) | AI Sweden | SE | 2,921 | 2,167,967 | 9 | 0.1% |
-| 25 | [Voicelab](https://huggingface.co/Voicelab) | Voicelab | PL | 2,843 | 665,740 | 2 | 0.4% |
-| 26 | [croissantllm](https://huggingface.co/croissantllm) | croissantllm | FR | 2,646 | 173,798 | 4 | 1.0% |
-| 27 | [lightonai](https://huggingface.co/lightonai) | LightOn / Inria | FR | 776 | 94,653 | 7 | 0.4% |
-| 28 | [NorwAI](https://huggingface.co/NorwAI) | NorwAI / NTNU | NO | 159 | 727,439 | 4 | 0.0% |
+| 1 | [mistralai](https://huggingface.co/mistralai) | Mistral AI | FR | 7,118,299 | 309,011,240 | 27 | 2.3% |
+| 2 | [speakleash](https://huggingface.co/speakleash) | SpeakLeash / ACK Cyfronet AGH | PL | 162,890 | 6,706,630 | 14 | 2.4% |
+| 3 | [cjvt](https://huggingface.co/cjvt) | CJVT UL (Center za jezikovne vire in tehnologije, University of Ljubljana) | SI | 155,098 | 619,351 | 7 | 21.6% |
+| 4 | [Soofi-Project](https://huggingface.co/Soofi-Project) | Soofi Project | DE | 95,338 | 119,911 | 4 | 43.4% |
+| 5 | [swiss-ai](https://huggingface.co/swiss-ai) | swiss-ai | CH | 62,333 | 6,165,936 | 7 | 1.0% |
+| 6 | [utter-project](https://huggingface.co/utter-project) | utter-project | EU | 52,335 | 2,747,082 | 18 | 1.8% |
+| 7 | [BSC-LT](https://huggingface.co/BSC-LT) | BSC-LT | ES | 34,371 | 1,490,050 | 10 | 2.2% |
+| 8 | [INSAIT-Institute](https://huggingface.co/INSAIT-Institute) | INSAIT | UA | 21,327 | 592,823 | 13 | 3.1% |
+| 9 | [sapienzanlp](https://huggingface.co/sapienzanlp) | SapienzaNLP | IT | 19,915 | 614,942 | 5 | 2.8% |
+| 10 | [PleIAs](https://huggingface.co/PleIAs) | PleIAs | FR | 15,070 | 1,340,878 | 6 | 1.0% |
+| 11 | [openGPT-X](https://huggingface.co/openGPT-X) | openGPT-X | DE | 11,829 | 873,704 | 3 | 1.2% |
+| 12 | [mii-llm](https://huggingface.co/mii-llm) | mii-llm | IT | 11,629 | 384,128 | 13 | 2.4% |
+| 13 | [openeurollm](https://huggingface.co/openeurollm) | openeurollm | EU | 9,081 | 88,367 | 4 | 4.8% |
+| 14 | [LumiOpen](https://huggingface.co/LumiOpen) | LumiOpen | FI | 6,762 | 461,070 | 6 | 1.2% |
+| 15 | [AlmawaveLabs](https://huggingface.co/AlmawaveLabs) | Almawave | IT | 5,784 | 166,346 | 5 | 2.2% |
+| 16 | [ilsp](https://huggingface.co/ilsp) | ILSP | GR | 5,558 | 210,517 | 3 | 1.8% |
+| 17 | [LeoLM](https://huggingface.co/LeoLM) | LeoLM | DE | 5,114 | 1,168,665 | 4 | 0.4% |
+| 18 | [domyn](https://huggingface.co/domyn) | Domyn | IT | 4,635 | 18,525 | 2 | 3.9% |
+| 19 | [Aleph-Alpha](https://huggingface.co/Aleph-Alpha) | Aleph Alpha | DE | 4,167 | 86,308 | 2 | 2.2% |
+| 20 | [OPI-PG](https://huggingface.co/OPI-PG) | OPI-PG | PL | 4,008 | 499,980 | 3 | 0.7% |
+| 21 | [occiglot](https://huggingface.co/occiglot) | occiglot | EU | 3,899 | 705,240 | 2 | 0.5% |
+| 22 | [CYFRAGOVPL](https://huggingface.co/CYFRAGOVPL) | CYFRAGOVPL / PLLuM consortium | PL | 3,787 | 407,259 | 12 | 0.7% |
+| 23 | [TildeAI](https://huggingface.co/TildeAI) | Tilde | LV | 2,885 | 109,740 | 2 | 1.4% |
+| 24 | [Voicelab](https://huggingface.co/Voicelab) | Voicelab | PL | 2,738 | 665,760 | 2 | 0.4% |
+| 25 | [croissantllm](https://huggingface.co/croissantllm) | croissantllm | FR | 2,648 | 173,868 | 4 | 1.0% |
+| 26 | [AI-Sweden-Models](https://huggingface.co/AI-Sweden-Models) | AI Sweden | SE | 2,459 | 2,168,036 | 9 | 0.1% |
+| 27 | [lightonai](https://huggingface.co/lightonai) | LightOn / Inria | FR | 748 | 94,671 | 7 | 0.4% |
+| 28 | [NorwAI](https://huggingface.co/NorwAI) | NorwAI / NTNU | NO | 165 | 727,445 | 4 | 0.0% |
 
 ### By best single model
 
@@ -275,33 +275,33 @@ Ranked by each organization's single highest-downloading model (no summing acros
 
 | Rank | Organization | Best model | Downloads (30d) | All-time | Overall model rank |
 | ---: | --- | --- | ---: | ---: | ---: |
-| 1 | [mistralai](https://huggingface.co/mistralai) | Mistral 7B v0.3 | 2,377,462 | 63,176,608 | 1 |
-| 2 | [cjvt](https://huggingface.co/cjvt) | GaMS3 12B | 145,780 | 477,667 | 12 |
-| 3 | [Soofi-Project](https://huggingface.co/Soofi-Project) | Soofi S Isar Preview | 91,139 | 103,727 | 14 |
-| 4 | [speakleash](https://huggingface.co/speakleash) | Bielik-11B v3.0 | 43,067 | 4,334,933 | 18 |
-| 5 | [swiss-ai](https://huggingface.co/swiss-ai) | Apertus 8B (2509) | 27,091 | 4,723,660 | 22 |
-| 6 | [BSC-LT](https://huggingface.co/BSC-LT) | Salamandra 7B Instruct | 23,451 | 758,965 | 23 |
-| 7 | [utter-project](https://huggingface.co/utter-project) | EuroLLM-1.7B (base) | 12,446 | 261,770 | 30 |
-| 8 | [openeurollm](https://huggingface.co/openeurollm) | OpenEuroLLM Prelude-base 9B | 8,509 | 87,336 | 37 |
-| 9 | [sapienzanlp](https://huggingface.co/sapienzanlp) | Minerva 3B v1.0 | 5,546 | 144,128 | 43 |
-| 10 | [PleIAs](https://huggingface.co/PleIAs) | Baguettotron | 5,538 | 50,558 | 44 |
-| 11 | [INSAIT-Institute](https://huggingface.co/INSAIT-Institute) | MamayLM Gemma 3 4B v1.0 | 5,253 | 28,678 | 50 |
-| 12 | [ilsp](https://huggingface.co/ilsp) | Llama-Krikri 8B | 4,785 | 125,312 | 55 |
-| 13 | [mii-llm](https://huggingface.co/mii-llm) | Maestrale Chat v0.4 | 4,415 | 159,893 | 56 |
-| 14 | [openGPT-X](https://huggingface.co/openGPT-X) | Teuken 7B v0.4 (commercial) | 4,178 | 113,000 | 58 |
-| 15 | [LumiOpen](https://huggingface.co/LumiOpen) | Llama-Poro 2 8B | 3,931 | 61,066 | 60 |
-| 16 | [occiglot](https://huggingface.co/occiglot) | Occiglot 7B (bilingual) | 3,711 | 382,566 | 62 |
-| 17 | [LeoLM](https://huggingface.co/LeoLM) | LeoLM HessianAI 7B | 3,696 | 806,328 | 63 |
-| 18 | [domyn](https://huggingface.co/domyn) | Domyn Edge | 3,257 | 6,589 | 65 |
-| 19 | [Aleph-Alpha](https://huggingface.co/Aleph-Alpha) | Pharia-1-LLM-7B-control | 3,218 | 85,349 | 67 |
-| 20 | [AlmawaveLabs](https://huggingface.co/AlmawaveLabs) | Velvet 14B | 2,843 | 73,383 | 73 |
-| 21 | [AI-Sweden-Models](https://huggingface.co/AI-Sweden-Models) | AI Sweden Llama 3 8B | 2,688 | 98,249 | 77 |
-| 22 | [TildeAI](https://huggingface.co/TildeAI) | TildeOpen 30B | 2,443 | 105,363 | 79 |
-| 23 | [Voicelab](https://huggingface.co/Voicelab) | TRURL 2 13B | 1,479 | 360,444 | 91 |
-| 24 | [OPI-PG](https://huggingface.co/OPI-PG) | Qra 1B | 1,451 | 161,992 | 94 |
-| 25 | [croissantllm](https://huggingface.co/croissantllm) | CroissantLLM Base | 1,300 | 60,262 | 101 |
-| 26 | [CYFRAGOVPL](https://huggingface.co/CYFRAGOVPL) | PLLuM 12B (2412) | 1,292 | 181,501 | 102 |
-| 27 | [lightonai](https://huggingface.co/lightonai) | PAGnol small | 148 | 4,801 | 148 |
+| 1 | [mistralai](https://huggingface.co/mistralai) | Mistral 7B v0.3 | 2,387,995 | 63,248,890 | 1 |
+| 2 | [cjvt](https://huggingface.co/cjvt) | GaMS3 12B | 151,237 | 483,380 | 12 |
+| 3 | [Soofi-Project](https://huggingface.co/Soofi-Project) | Soofi S Isar Preview | 94,774 | 107,362 | 13 |
+| 4 | [speakleash](https://huggingface.co/speakleash) | Bielik-11B v3.0 | 38,853 | 4,335,391 | 18 |
+| 5 | [swiss-ai](https://huggingface.co/swiss-ai) | Apertus 8B (2509) | 26,463 | 4,724,441 | 22 |
+| 6 | [BSC-LT](https://huggingface.co/BSC-LT) | Salamandra 7B Instruct | 23,127 | 759,645 | 23 |
+| 7 | [utter-project](https://huggingface.co/utter-project) | EuroLLM-1.7B (base) | 11,672 | 262,094 | 30 |
+| 8 | [openeurollm](https://huggingface.co/openeurollm) | OpenEuroLLM Prelude-base 9B | 8,475 | 87,537 | 36 |
+| 9 | [PleIAs](https://huggingface.co/PleIAs) | Baguettotron | 5,550 | 50,659 | 43 |
+| 10 | [sapienzanlp](https://huggingface.co/sapienzanlp) | Minerva 3B v1.0 | 5,533 | 144,302 | 44 |
+| 11 | [INSAIT-Institute](https://huggingface.co/INSAIT-Institute) | MamayLM Gemma 3 4B v1.0 | 5,314 | 28,795 | 50 |
+| 12 | [openGPT-X](https://huggingface.co/openGPT-X) | Teuken 7B v0.4 (commercial) | 4,789 | 113,684 | 55 |
+| 13 | [ilsp](https://huggingface.co/ilsp) | Llama-Krikri 8B | 4,749 | 125,510 | 56 |
+| 14 | [mii-llm](https://huggingface.co/mii-llm) | Maestrale Chat v0.4 | 4,410 | 160,032 | 57 |
+| 15 | [LeoLM](https://huggingface.co/LeoLM) | LeoLM HessianAI 7B | 4,370 | 807,043 | 58 |
+| 16 | [Aleph-Alpha](https://huggingface.co/Aleph-Alpha) | Pharia-1-LLM-7B-control | 4,167 | 86,308 | 59 |
+| 17 | [occiglot](https://huggingface.co/occiglot) | Occiglot 7B (bilingual) | 3,675 | 382,661 | 62 |
+| 18 | [domyn](https://huggingface.co/domyn) | Domyn Edge | 3,202 | 6,753 | 67 |
+| 19 | [LumiOpen](https://huggingface.co/LumiOpen) | Llama-Poro 2 8B | 2,998 | 61,164 | 70 |
+| 20 | [AlmawaveLabs](https://huggingface.co/AlmawaveLabs) | Velvet 14B | 2,827 | 73,473 | 72 |
+| 21 | [TildeAI](https://huggingface.co/TildeAI) | TildeOpen 30B | 2,357 | 105,382 | 77 |
+| 22 | [AI-Sweden-Models](https://huggingface.co/AI-Sweden-Models) | AI Sweden Llama 3 8B | 2,234 | 98,317 | 78 |
+| 23 | [Voicelab](https://huggingface.co/Voicelab) | TRURL 2 13B | 1,426 | 360,453 | 93 |
+| 24 | [OPI-PG](https://huggingface.co/OPI-PG) | Qra 1B | 1,399 | 162,004 | 94 |
+| 25 | [croissantllm](https://huggingface.co/croissantllm) | CroissantLLM Base | 1,309 | 60,296 | 99 |
+| 26 | [CYFRAGOVPL](https://huggingface.co/CYFRAGOVPL) | PLLuM 12B (2412) | 1,251 | 181,516 | 101 |
+| 27 | [lightonai](https://huggingface.co/lightonai) | PAGnol small | 143 | 4,805 | 150 |
 | 28 | [NorwAI](https://huggingface.co/NorwAI) | NorwAI Mistral-7B | 114 | 111,782 | 159 |
 
 ### By momentum
@@ -310,34 +310,34 @@ Sorted by momentum (highest first). Momentum highlights orgs whose recent downlo
 
 | Momentum rank | Organization | Momentum | Downloads (30d) | All-time | Downloads rank |
 | ---: | --- | ---: | ---: | ---: | ---: |
-| 1 | [Soofi-Project](https://huggingface.co/Soofi-Project) | 42.4% | 91,701 | 116,274 | 4 |
-| 2 | [cjvt](https://huggingface.co/cjvt) | 21.0% | 149,627 | 613,460 | 3 |
-| 3 | [openeurollm](https://huggingface.co/openeurollm) | 4.9% | 9,228 | 88,151 | 13 |
-| 4 | [domyn](https://huggingface.co/domyn) | 4.0% | 4,765 | 18,322 | 17 |
-| 5 | [INSAIT-Institute](https://huggingface.co/INSAIT-Institute) | 2.9% | 20,378 | 591,559 | 8 |
-| 6 | [sapienzanlp](https://huggingface.co/sapienzanlp) | 2.8% | 19,943 | 614,325 | 9 |
-| 7 | [speakleash](https://huggingface.co/speakleash) | 2.5% | 166,730 | 6,702,941 | 2 |
-| 8 | [mii-llm](https://huggingface.co/mii-llm) | 2.4% | 11,646 | 383,774 | 11 |
-| 9 | [BSC-LT](https://huggingface.co/BSC-LT) | 2.3% | 37,325 | 1,488,856 | 7 |
-| 10 | [mistralai](https://huggingface.co/mistralai) | 2.3% | 7,038,448 | 308,740,206 | 1 |
-| 11 | [AlmawaveLabs](https://huggingface.co/AlmawaveLabs) | 2.2% | 5,805 | 166,164 | 15 |
-| 12 | [utter-project](https://huggingface.co/utter-project) | 1.9% | 53,786 | 2,745,647 | 6 |
-| 13 | [ilsp](https://huggingface.co/ilsp) | 1.8% | 5,577 | 210,299 | 16 |
-| 14 | [Aleph-Alpha](https://huggingface.co/Aleph-Alpha) | 1.7% | 3,218 | 85,349 | 22 |
-| 15 | [TildeAI](https://huggingface.co/TildeAI) | 1.4% | 2,972 | 109,705 | 23 |
-| 16 | [LumiOpen](https://huggingface.co/LumiOpen) | 1.4% | 7,739 | 460,879 | 14 |
-| 17 | [PleIAs](https://huggingface.co/PleIAs) | 1.1% | 16,273 | 1,340,611 | 10 |
-| 18 | [openGPT-X](https://huggingface.co/openGPT-X) | 1.0% | 10,079 | 871,763 | 12 |
-| 19 | [swiss-ai](https://huggingface.co/swiss-ai) | 1.0% | 63,203 | 6,163,851 | 5 |
-| 20 | [croissantllm](https://huggingface.co/croissantllm) | 1.0% | 2,646 | 173,798 | 26 |
-| 21 | [CYFRAGOVPL](https://huggingface.co/CYFRAGOVPL) | 0.8% | 3,888 | 407,184 | 21 |
-| 22 | [OPI-PG](https://huggingface.co/OPI-PG) | 0.7% | 4,158 | 499,945 | 19 |
-| 23 | [occiglot](https://huggingface.co/occiglot) | 0.5% | 3,933 | 705,141 | 20 |
-| 24 | [lightonai](https://huggingface.co/lightonai) | 0.4% | 776 | 94,653 | 27 |
-| 25 | [Voicelab](https://huggingface.co/Voicelab) | 0.4% | 2,843 | 665,740 | 25 |
-| 26 | [LeoLM](https://huggingface.co/LeoLM) | 0.3% | 4,334 | 1,167,834 | 18 |
-| 27 | [AI-Sweden-Models](https://huggingface.co/AI-Sweden-Models) | 0.1% | 2,921 | 2,167,967 | 24 |
-| 28 | [NorwAI](https://huggingface.co/NorwAI) | 0.0% | 159 | 727,439 | 28 |
+| 1 | [Soofi-Project](https://huggingface.co/Soofi-Project) | 43.4% | 95,338 | 119,911 | 4 |
+| 2 | [cjvt](https://huggingface.co/cjvt) | 21.6% | 155,098 | 619,351 | 3 |
+| 3 | [openeurollm](https://huggingface.co/openeurollm) | 4.8% | 9,081 | 88,367 | 13 |
+| 4 | [domyn](https://huggingface.co/domyn) | 3.9% | 4,635 | 18,525 | 18 |
+| 5 | [INSAIT-Institute](https://huggingface.co/INSAIT-Institute) | 3.1% | 21,327 | 592,823 | 8 |
+| 6 | [sapienzanlp](https://huggingface.co/sapienzanlp) | 2.8% | 19,915 | 614,942 | 9 |
+| 7 | [mii-llm](https://huggingface.co/mii-llm) | 2.4% | 11,629 | 384,128 | 12 |
+| 8 | [speakleash](https://huggingface.co/speakleash) | 2.4% | 162,890 | 6,706,630 | 2 |
+| 9 | [mistralai](https://huggingface.co/mistralai) | 2.3% | 7,118,299 | 309,011,240 | 1 |
+| 10 | [Aleph-Alpha](https://huggingface.co/Aleph-Alpha) | 2.2% | 4,167 | 86,308 | 19 |
+| 11 | [AlmawaveLabs](https://huggingface.co/AlmawaveLabs) | 2.2% | 5,784 | 166,346 | 15 |
+| 12 | [BSC-LT](https://huggingface.co/BSC-LT) | 2.2% | 34,371 | 1,490,050 | 7 |
+| 13 | [utter-project](https://huggingface.co/utter-project) | 1.8% | 52,335 | 2,747,082 | 6 |
+| 14 | [ilsp](https://huggingface.co/ilsp) | 1.8% | 5,558 | 210,517 | 16 |
+| 15 | [TildeAI](https://huggingface.co/TildeAI) | 1.4% | 2,885 | 109,740 | 23 |
+| 16 | [openGPT-X](https://huggingface.co/openGPT-X) | 1.2% | 11,829 | 873,704 | 11 |
+| 17 | [LumiOpen](https://huggingface.co/LumiOpen) | 1.2% | 6,762 | 461,070 | 14 |
+| 18 | [PleIAs](https://huggingface.co/PleIAs) | 1.0% | 15,070 | 1,340,878 | 10 |
+| 19 | [swiss-ai](https://huggingface.co/swiss-ai) | 1.0% | 62,333 | 6,165,936 | 5 |
+| 20 | [croissantllm](https://huggingface.co/croissantllm) | 1.0% | 2,648 | 173,868 | 25 |
+| 21 | [CYFRAGOVPL](https://huggingface.co/CYFRAGOVPL) | 0.7% | 3,787 | 407,259 | 22 |
+| 22 | [OPI-PG](https://huggingface.co/OPI-PG) | 0.7% | 4,008 | 499,980 | 20 |
+| 23 | [occiglot](https://huggingface.co/occiglot) | 0.5% | 3,899 | 705,240 | 21 |
+| 24 | [LeoLM](https://huggingface.co/LeoLM) | 0.4% | 5,114 | 1,168,665 | 17 |
+| 25 | [lightonai](https://huggingface.co/lightonai) | 0.4% | 748 | 94,671 | 27 |
+| 26 | [Voicelab](https://huggingface.co/Voicelab) | 0.4% | 2,738 | 665,760 | 24 |
+| 27 | [AI-Sweden-Models](https://huggingface.co/AI-Sweden-Models) | 0.1% | 2,459 | 2,168,036 | 26 |
+| 28 | [NorwAI](https://huggingface.co/NorwAI) | 0.0% | 165 | 727,445 | 28 |
 
 ## Notes
 
