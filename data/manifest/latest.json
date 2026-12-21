@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T21:55:52Z",
+  "generated_at": "2026-12-21T12:32:07Z",
   "config_version": 2,
   "config_path": "european-llm-hf-download-leaderboard.json",
   "config_content_hash": "sha256:700928fd6d14c8c571ad411cb5aac838cfac363ab3e9b5653cbbab47215ea80d",
@@ -33,7 +33,7 @@
     "swiss-ai",
     "utter-project"
   ],
-  "manifest_content_hash": "sha256:10e4fcb8c700009609cdb63b4b3f52a820eca05a30cd830c72bf3b088cb8b6f9",
+  "manifest_content_hash": "sha256:b81c33cc7e4969a9e5f8d5c47c30712720c2d74e133ec59617eb1ce739a82ca1",
   "rows": {
     "bielik-11b-v3.2": {
       "display_name": "Bielik-11B v3.2",
@@ -2102,9 +2102,7 @@
       "country": "EU",
       "developer": "OpenEuroLLM",
       "official_org": "openeurollm",
-      "repos": [
-        "openeurollm/prelude-long"
-      ]
+      "repos": []
     },
     "openeurollm-prelude-sft-excellent-v0.1": {
       "display_name": "OpenEuroLLM Prelude SFT Excellent v0.1",
@@ -2481,6 +2479,11 @@
       "INSAIT-Institute/BatchOnline-GRPO-1.5B",
       "INSAIT-Institute/BatchOnline-GRPO-14B",
       "INSAIT-Institute/BatchOnline-GRPO-7B",
+      "INSAIT-Institute/BgGPT-4-G4-31B",
+      "INSAIT-Institute/BgGPT-4-G4-31B-GGUF",
+      "INSAIT-Institute/BgGPT-4-G4-31B-assistant",
+      "INSAIT-Institute/BgGPT-4-Q3.8-27B",
+      "INSAIT-Institute/BgGPT-4-Q3.8-27B-GGUF",
       "INSAIT-Institute/BrokenMath-Qwen3-4B",
       "INSAIT-Institute/COM4D",
       "INSAIT-Institute/DPO-Think-1.5B",
@@ -2498,6 +2501,10 @@
       "INSAIT-Institute/GRPO-Think-7B-16k",
       "INSAIT-Institute/GRPO-Think-7B-4k",
       "INSAIT-Institute/GRPO-Think-7B-8k",
+      "INSAIT-Institute/GaussianDiT",
+      "INSAIT-Institute/GaussianDiT-B",
+      "INSAIT-Institute/GaussianDiT-L",
+      "INSAIT-Institute/GaussianVAE",
       "INSAIT-Institute/GenieRedux",
       "INSAIT-Institute/GraphWrit3R",
       "INSAIT-Institute/LADDER-Bridge-Policy",
@@ -2632,7 +2639,11 @@
       "PleIAs/celadon",
       "PleIAs/classifier_bandeaux",
       "PleIAs/journaux-lm-v1",
-      "PleIAs/ksante-colbert-small"
+      "PleIAs/ksante-colbert-small",
+      "PleIAs/medibaguette-2b-base",
+      "PleIAs/medibaguette-2b-chat",
+      "PleIAs/testo-3b",
+      "PleIAs/testo-3b-GGUF"
     ],
     "TildeAI": [
       "TildeAI/TildeOpen15B-64k-wmt26-compression-task-cs-de",
@@ -2721,6 +2732,7 @@
       "domyn/Domyn-Edge-Teacher-IF",
       "domyn/Domyn-Edge-Teacher-IF-GGUF",
       "domyn/Domyn-Edge-Teacher-IF-delooped",
+      "domyn/Domyn-Edge-Teacher-IF-delooped-GGUF",
       "domyn/Domyn-Edge-Teacher-Math",
       "domyn/Domyn-Edge-Teacher-STEM"
     ],
@@ -2896,6 +2908,8 @@
       "mistralai/Mamba-Codestral-7B-v0.1",
       "mistralai/Mathstral-7B-v0.1",
       "mistralai/Mistral-Multimodal-Embed-1B",
+      "mistralai/NemoChonk-Flash-422B-A24B-Preview",
+      "mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "mistralai/NeuralDEM",
       "mistralai/Shieldstral-1.0-3B",
       "mistralai/Timestral-123M",
@@ -2962,6 +2976,7 @@
       "openeurollm/datamix-0.7b-UltraData-Stack-v3-L2-100bt",
       "openeurollm/datamix-0.7b-aioli-init-lp2-100bt",
       "openeurollm/datamix-0.7b-aioli-init-lp4-100bt",
+      "openeurollm/datamix-0.7b-aioli-lp4_warm1_lr025-100bt",
       "openeurollm/datamix-0.7b-dolma3_dolmino_math-100bt",
       "openeurollm/datamix-0.7b-eai-taxonomy-code-w-dclm-100bt",
       "openeurollm/datamix-0.7b-en_baseline-100bt",
@@ -3013,6 +3028,7 @@
       "openeurollm/lli-0.4b-10p-fao-megacrawl-30bt",
       "openeurollm/lli-0.4b-10p-hplt3-fao-30bt",
       "openeurollm/lli-0.4b-10p-hplt3-isl-30bt",
+      "openeurollm/lli-0.4b-10p-hplt4-fao-30bt",
       "openeurollm/lli-0.4b-10p-openeurollm-fao-30bt",
       "openeurollm/lli-0.4b-3p-hplt3-fao-30bt",
       "openeurollm/lli-0.4b-baseline-30bt",
@@ -3030,11 +3046,11 @@
       "openeurollm/prelude-anneal300b-256k-rope20m-cont",
       "openeurollm/prelude-dpo-ablation-all-data",
       "openeurollm/prelude-dpo-ablation-minus-dolci-instruct",
-      "openeurollm/prelude-dpo-ablation-minus-dolci-instruct-antidegen",
       "openeurollm/prelude-dpo-ablation-minus-dolci-think",
       "openeurollm/prelude-experiments",
       "openeurollm/prelude-fo-base",
       "openeurollm/prelude-fo-sft",
+      "openeurollm/prelude-instruct-v0",
       "openeurollm/prelude-reward-models",
       "openeurollm/prelude-sft-ablation-all-data",
       "openeurollm/prelude-sft-ablation-minus-dolci-instruct",
@@ -3042,6 +3058,8 @@
       "openeurollm/prelude-sft-ablation-minus-dolci-think-gguf",
       "openeurollm/prelude-sft-ablation-minus-euromultisynth",
       "openeurollm/prelude-sft-r03",
+      "openeurollm/prelude-sft-v0.1",
+      "openeurollm/prelude-sft-v0.1-DFlash2",
       "openeurollm/prelude-wsm-merges",
       "openeurollm/tokenizer-128k",
       "openeurollm/tokenizer-128k-v2",
@@ -3050,6 +3068,8 @@
       "openeurollm/tokenizer-256k-v2"
     ],
     "sapienzanlp": [
+      "sapienzanlp/MinervaE-20B-A3B-Base",
+      "sapienzanlp/MinervaE-20B-A3B-Instruct",
       "sapienzanlp/RAED-passage-index-wikipedia",
       "sapienzanlp/RAED-retriever-e5-base-v2-wikipedia",
       "sapienzanlp/RAED-t5-large",
@@ -3141,6 +3161,8 @@
     ],
     "utter-project": [
       "utter-project/EuroFilter-v1",
+      "utter-project/EuroLLM-1.7B-2512",
+      "utter-project/EuroLLM-1.7B-Instruct-2512",
       "utter-project/SpireBase",
       "utter-project/SpireFull",
       "utter-project/SpireKMeans",
@@ -3531,7 +3553,6 @@
     "openGPT-X/Teuken-7B-instruct-research-v0.4",
     "openGPT-X/Teuken-7B-instruct-v0.6",
     "openeurollm/prelude-base",
-    "openeurollm/prelude-long",
     "sapienzanlp/Minerva-1B-base-v1.0",
     "sapienzanlp/Minerva-350M-base-v1.0",
     "sapienzanlp/Minerva-3B-base-v1.0",
