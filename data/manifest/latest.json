@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T12:32:07Z",
+  "generated_at": "2026-12-28T13:51:20Z",
   "config_version": 2,
   "config_path": "european-llm-hf-download-leaderboard.json",
   "config_content_hash": "sha256:700928fd6d14c8c571ad411cb5aac838cfac363ab3e9b5653cbbab47215ea80d",
@@ -2393,6 +2393,9 @@
       "Aleph-Alpha/umup-research-7b-bf16",
       "Aleph-Alpha/umup-research-7b-fp8"
     ],
+    "AlmawaveLabs": [
+      "AlmawaveLabs/Velvet2-12B-A2.7B"
+    ],
     "BSC-LT": [
       "BSC-LT/ALIA-40b-fc-2605",
       "BSC-LT/ALIA-40b-fc-2605-GGUF",
@@ -2532,6 +2535,9 @@
       "INSAIT-Institute/spear1-franka"
     ],
     "LumiOpen": [
+      "LumiOpen/Poro-3-35B-A3B",
+      "LumiOpen/Poro-3-35B-A3B-CPT",
+      "LumiOpen/Poro-3-35B-A3B-SFT",
       "LumiOpen/llama-hpltv2-edu-classifier-xlm-roberta-large-afr-Latn",
       "LumiOpen/llama-hpltv2-edu-classifier-xlm-roberta-large-als-Latn",
       "LumiOpen/llama-hpltv2-edu-classifier-xlm-roberta-large-ara-Arab",
@@ -2619,6 +2625,8 @@
       "PleIAs/CommonLingua",
       "PleIAs/Florence-PDF",
       "PleIAs/KaribuAI",
+      "PleIAs/Llama-3.1-8B-synth-ethics",
+      "PleIAs/Llama-3.2-1B-synth-ethics",
       "PleIAs/OCRerrcr",
       "PleIAs/OCRonos",
       "PleIAs/OCRonos-Vintage",
@@ -2634,10 +2642,16 @@
       "PleIAs/Pleias-RAG-350M",
       "PleIAs/Pleias-RAG-350M-gguf",
       "PleIAs/Pleias-SLM-RAG",
+      "PleIAs/Qwen3-0.6B-synth-ethics",
+      "PleIAs/Qwen3.5-9B-synth-ethics",
       "PleIAs/Segmentext",
       "PleIAs/Topical",
+      "PleIAs/baguettotron-2.0-tokenizer",
       "PleIAs/celadon",
       "PleIAs/classifier_bandeaux",
+      "PleIAs/gemma-3-12b-synth-ethics",
+      "PleIAs/gemma-3-1b-synth-ethics",
+      "PleIAs/gemma-3-4b-synth-ethics",
       "PleIAs/journaux-lm-v1",
       "PleIAs/ksante-colbert-small",
       "PleIAs/medibaguette-2b-base",
@@ -3042,6 +3056,7 @@
       "openeurollm/oellm-9b-256k-theta64m-prelude-anneal300b",
       "openeurollm/oellm-9b-yarn-multilingual-v2-32k",
       "openeurollm/prelude-9b-sft-v3",
+      "openeurollm/prelude-9b-sft-v3-rl",
       "openeurollm/prelude-9b-sft-v3-stage1",
       "openeurollm/prelude-anneal300b-256k-rope20m-cont",
       "openeurollm/prelude-dpo-ablation-all-data",
